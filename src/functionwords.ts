@@ -1,0 +1,18 @@
+export const FUNCTION_WORDS = new Set([
+  'a', 'an', 'the',
+  'of', 'in', 'to', 'for', 'with', 'by', 'at', 'on', 'from', 'into', 'out',
+  'up', 'as', 'than', 'about',
+  'and', 'or', 'but', 'nor', 'yet', 'so',
+  'is', 'are', 'was', 'were', 'be', 'been', 'being',
+  'has', 'have', 'had',
+  'do', 'does', 'did',
+  'will', 'shall', 'may', 'might', 'can', 'could', 'would', 'should',
+  'not', 'no',
+  'it', 'its', 'he', 'him', 'his', 'she', 'her', 'we', 'our', 'you', 'your',
+  'they', 'them', 'their', 'this', 'that', 'these', 'those',
+  'who', 'whom', 'whose', 'which', 'what', 'where', 'when', 'how', 'why',
+  'all', 'any', 'some', 'both', 'each', 'every', 'either', 'neither',
+  'such', 'same', 'own', 'other', 'another',
+  'there', 'here', 'now', 'then', 'if', 'also', 'even', 'just', 'only',
+  'my', 'me', 'i',
+]);

@@ -1,0 +1,7 @@
+node_modules/
+dist/
+raw/
+.DS_Store
+
+# Source lexicon PDFs (copyrighted, local only)
+*.pdf

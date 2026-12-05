@@ -1,0 +1,590 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+:root { --nav-h: 3rem; }
+
+body {
+  padding-bottom: var(--nav-h);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.125rem;
+  line-height: 1.9;
+  color: #1a1a1a;
+  background: #fafaf7;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Three-column layout ────────────────────────────────────────────────────── */
+
+#app {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  padding: 2.5rem 1rem 4rem;
+  gap: 0;
+}
+
+.chapter-body {
+  flex: 1;
+  min-width: 0;
+  padding: 0 1.5rem;
+}
+
+.word-list-panel {
+  width: var(--word-list-width, 270px);
+  flex-shrink: 0;
+  position: sticky;
+  top: 2rem;
+  max-height: calc(100vh - 4rem - var(--nav-h));
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #e8e8e0;
+  padding-right: 1rem;
+}
+
+/* ── Drag resizer ───────────────────────────────────────────────────────────── */
+
+.panel-resizer {
+  flex-shrink: 0;
+  width: 8px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  cursor: col-resize;
+  background: transparent;
+  transition: background 0.15s;
+}
+
+.panel-resizer::after {
+  content: '';
+  display: block;
+  width: 2px;
+  height: 100%;
+  margin: 0 auto;
+  background: transparent;
+  transition: background 0.15s;
+}
+
+.panel-resizer:hover::after,
+.panel-resizer.dragging::after {
+  background: #c8c8c0;
+}
+
+.wl-scroll {
+  overflow-y: auto;
+  flex: 1;
+  min-height: 0;
+}
+
+/* ── Chapter text ───────────────────────────────────────────────────────────── */
+
+.chapter-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0 0 0.2rem;
+}
+
+.translation-label {
+  font-size: 0.75rem;
+  color: #888;
+  margin: 0 0 1.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.verse {
+  margin: 0 0 0.4rem;
+}
+
+.verse-num {
+  font-size: 0.6rem;
+  vertical-align: super;
+  color: #aaa;
+  margin-right: 0.3rem;
+  user-select: none;
+  font-family: system-ui, sans-serif;
+}
+
+.lemma-word {
+  background-color: var(--lemma-bg, #ecebe4);
+  color: #1a1a1a;
+  border-radius: 3px;
+  padding: 0 2px;
+  cursor: pointer;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.lemma-word:hover {
+  box-shadow: inset 0 -2px 0 rgba(0, 0, 0, 0.35);
+}
+
+/* Highlight modes (set on <body data-highlight> by the nav dropdown).
+   Words stay clickable in every mode; only the color changes. */
+body[data-highlight="off"] .lemma-word,
+body[data-highlight="varied"] .lemma-word:not([data-varied]) {
+  background-color: transparent;
+}
+
+body[data-highlight="off"] .wl-item[data-wl-lemma] .wl-english,
+body[data-highlight="varied"] .wl-item[data-wl-lemma]:not([data-varied]) .wl-english {
+  background-color: transparent;
+}
+
+/* Selected lemma: keep its color, add a strong outline so every occurrence pops */
+.lemma-active {
+  box-shadow: 0 0 0 2px #1a1a1a;
+}
+
+.lemma-active:hover {
+  box-shadow: 0 0 0 2px #1a1a1a, inset 0 -2px 0 rgba(0, 0, 0, 0.35);
+}
+
+/* ── Word list panel ────────────────────────────────────────────────────────── */
+
+.wl-heading {
+  font-family: system-ui, sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #999;
+  margin: 0 0 0.75rem;
+}
+
+.wl-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.wl-item {
+  padding: 0.35rem 0.4rem;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-bottom: 1px;
+}
+
+.wl-item:hover {
+  background: #f0f0e8;
+}
+
+.wl-item--selected {
+  background: #fef3c7;
+}
+
+.wl-row1 {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+}
+
+.wl-english {
+  font-family: system-ui, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.wl-item[data-wl-lemma] .wl-english {
+  background-color: var(--lemma-bg, transparent);
+  color: #1a1a1a;
+  border-radius: 3px;
+  padding: 0 4px;
+}
+
+.wl-lemma {
+  font-family: Georgia, serif;
+  font-size: 0.85rem;
+  color: #666;
+  flex: 1;
+}
+
+.wl-kittel {
+  font-family: system-ui, sans-serif;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #1a56db;
+  margin-left: 0.2rem;
+  vertical-align: middle;
+}
+
+.wl-count {
+  font-family: system-ui, sans-serif;
+  font-size: 0.72rem;
+  color: #aaa;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.wl-row2 {
+  font-size: 0.72rem;
+  color: #888;
+  font-family: system-ui, sans-serif;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.wl-translit {
+  font-style: italic;
+  margin-right: 0.3rem;
+}
+
+.wl-gloss::before {
+  content: '· ';
+}
+
+.error {
+  color: #c00;
+  font-family: system-ui, sans-serif;
+}
+
+/* ── Bottom sheet (mobile) ──────────────────────────────────────────────────── */
+
+.bottom-sheet {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .word-list-panel,
+  .panel-resizer,
+  .minimap-col {
+    display: none;
+  }
+
+  #app {
+    padding: 1.25rem 1rem 5rem;
+  }
+
+  .chapter-body {
+    padding: 0;
+  }
+
+  .bottom-sheet {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    pointer-events: none;
+  }
+
+  .bottom-sheet.bs-open {
+    pointer-events: auto;
+  }
+
+  .bs-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0);
+    transition: background 0.25s;
+  }
+
+  .bs-open .bs-backdrop {
+    background: rgba(0, 0, 0, 0.3);
+  }
+
+  .bs-panel {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #fff;
+    border-radius: 14px 14px 0 0;
+    box-shadow: 0 -4px 24px rgba(0,0,0,0.12);
+    max-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    transform: translateY(100%);
+    transition: transform 0.28s cubic-bezier(0.32, 0.72, 0, 1);
+  }
+
+  .bs-open .bs-panel {
+    transform: translateY(0);
+  }
+
+  .bs-handle {
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    padding: 0.6rem 0 0.3rem;
+  }
+
+  .bs-handle::before {
+    content: '';
+    width: 2.5rem;
+    height: 4px;
+    border-radius: 2px;
+    background: #d0d0c8;
+  }
+
+  .bs-content {
+    overflow-y: auto;
+    padding: 0.5rem 1.25rem 2rem;
+    font-family: system-ui, sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.55;
+  }
+}
+
+/* ── Font size controls ─────────────────────────────────────────────────────── */
+
+.font-controls {
+  position: fixed;
+  top: 0.75rem;
+  right: 1rem;
+  display: flex;
+  gap: 2px;
+  z-index: 100;
+}
+
+.font-btn {
+  background: #f0f0e8;
+  border: 1px solid #d8d8d0;
+  border-radius: 4px;
+  width: 2rem;
+  height: 1.75rem;
+  cursor: pointer;
+  font-family: system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1;
+  color: #444;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.font-btn:hover {
+  background: #e4e4dc;
+}
+
+/* ── Minimap ────────────────────────────────────────────────────────────────── */
+
+.minimap-col {
+  flex-shrink: 0;
+  width: 14px;
+  position: sticky;
+  top: 2rem;
+  height: calc(100vh - 4rem - var(--nav-h));
+}
+
+.minimap {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #efefea;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.minimap-viewport {
+  position: absolute;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.07);
+  border-radius: 2px;
+  pointer-events: none;
+  transition: top 0.1s, height 0.1s;
+}
+
+.minimap-marker {
+  position: absolute;
+  left: 1px;
+  right: 1px;
+  height: 3px;
+  background: #f59e0b;
+  border-radius: 1px;
+  transform: translateY(-50%);
+}
+
+/* ── Lexicon detail panel (inline, above word list) ────────────────────────── */
+
+.lex-detail {
+  background: #fff;
+  border: 1px solid #d8d8d0;
+  border-radius: 6px;
+  padding: 0.75rem 0.85rem 0.85rem;
+  font-family: system-ui, sans-serif;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  flex-shrink: 0;
+  overflow-y: auto;
+}
+
+/* ── Horizontal panel resizer ───────────────────────────────────────────────── */
+
+.h-resizer {
+  flex-shrink: 0;
+  height: 8px;
+  cursor: row-resize;
+  background: transparent;
+  transition: background 0.15s;
+  margin: 0 -0.5rem;
+}
+
+.h-resizer::before {
+  content: '';
+  display: block;
+  height: 2px;
+  margin: 3px 0.5rem;
+  background: transparent;
+  transition: background 0.15s;
+}
+
+.h-resizer:hover::before,
+.h-resizer.dragging::before {
+  background: #c8c8c0;
+}
+
+.lex-header {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 0.4rem;
+}
+
+.lex-english {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.lex-lemma-small {
+  font-size: 0.9rem;
+  color: #555;
+  font-family: Georgia, serif;
+}
+
+.lex-translit {
+  color: #888;
+  font-style: italic;
+  font-size: 0.85rem;
+}
+
+.lex-strongs {
+  color: #999;
+  font-size: 0.75rem;
+  margin-left: auto;
+}
+
+.lex-close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #999;
+  font-size: 0.9rem;
+  padding: 0 0 0 0.25rem;
+  line-height: 1;
+}
+
+.lex-close:hover { color: #333; }
+
+.lex-badges {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 0.6rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.1rem 0.45rem;
+  border-radius: 3px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.badge-kittel {
+  background: #e8f0fe;
+  color: #1a56db;
+}
+
+.badge-bdag {
+  background: #f0fdf4;
+  color: #166534;
+}
+
+.lex-def {
+  margin: 0;
+  color: #1a1a1a;
+  line-height: 1.6;
+}
+
+.lex-sense {
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.lex-cite {
+  color: #bbb;
+  font-size: 0.82em;
+}
+
+.kittel-section {
+  margin-top: 10px;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 8px;
+}
+
+.kittel-label {
+  margin: 0 0 6px;
+  font-size: 0.78em;
+  font-weight: 600;
+  color: #1a56db;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.lex-kittel-def {
+  font-size: 0.88em;
+  color: #334155;
+}
+
+/* ── Bottom chapter navigation ──────────────────────────────────────────────── */
+
+.chapter-nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--nav-h);
+  padding-bottom: env(safe-area-inset-bottom);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: rgba(250, 250, 247, 0.96);
+  border-top: 1px solid #e8e8e0;
+  z-index: 150; /* below the mobile bottom sheet (200) */
+  font-family: system-ui, sans-serif;
+}
+
+.nav-btn {
+  background: #f0f0e8;
+  border: 1px solid #d8d8d0;
+  border-radius: 4px;
+  width: 2.25rem;
+  height: 2rem;
+  font-size: 1.25rem;
+  line-height: 1;
+  color: #444;
+  cursor: pointer;
+}
+
+.nav-btn:hover:not(:disabled) { background: #e4e4dc; }
+.nav-btn:disabled { opacity: 0.35; cursor: default; }
+
+.nav-mode { margin-left: 0.75rem; }
+
+.nav-select {
+  height: 2rem;
+  min-width: 9rem;
+  max-width: 45vw;
+  padding: 0 0.5rem;
+  border: 1px solid #d8d8d0;
+  border-radius: 4px;
+  background: #fff;
+  font: inherit;
+  font-size: 0.95rem;
+  color: #1a1a1a;
+}

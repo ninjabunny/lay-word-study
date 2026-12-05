@@ -25,7 +25,7 @@ function mountFontControls(): void {
 // Chapters available in public/data/. Add a row here after `npm run fetch-chapter`.
 const CHAPTERS: { slug: string; label: string }[] = [
   { slug: 'john-1', label: 'John 1' },
-  { slug: 'romans-8', label: 'Romans 8' },
+  ...Array.from({ length: 16 }, (_, i) => ({ slug: `romans-${i + 1}`, label: `Romans ${i + 1}` })),
 ];
 
 function currentSlug(): string {

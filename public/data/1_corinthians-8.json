@@ -48,13 +48,15 @@
           "text": "We",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": "oidamen"
+          "translit": "oidamen",
+          "parse": "Verb - Perfect Indicative Active - 1st Person Plural"
         },
         {
           "text": "know",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Indicative Active - 1st Person Plural"
         },
         {
           "text": "that",
@@ -66,19 +68,22 @@
           "text": "we",
           "strongs": "G2192",
           "lemma": "ἔχω",
-          "translit": "echomen"
+          "translit": "echomen",
+          "parse": "Verb - Present Indicative Active - 1st Person Plural"
         },
         {
           "text": "all",
           "strongs": "G2192",
           "lemma": "ἔχω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 1st Person Plural"
         },
         {
           "text": "have",
           "strongs": "G2192",
           "lemma": "ἔχω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 1st Person Plural"
         },
         {
           "text": "knowledge.",
@@ -96,13 +101,15 @@
           "text": "puffs",
           "strongs": "G5448",
           "lemma": "φυσιόω",
-          "translit": "physioi"
+          "translit": "physioi",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "up,",
           "strongs": "G5448",
           "lemma": "φυσιόω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "but",
@@ -120,13 +127,15 @@
           "text": "builds",
           "strongs": "G3618",
           "lemma": "οἰκοδομέω",
-          "translit": "oikodomei"
+          "translit": "oikodomei",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "up.",
           "strongs": "G3618",
           "lemma": "οἰκοδομέω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         }
       ],
       "text": "Now concerning things sacrificed to idols, we know that we all have knowledge. Knowledge makes arrogant, but love edifies."
@@ -156,19 +165,22 @@
           "text": "thinks",
           "strongs": "G1380",
           "lemma": "δοκέω",
-          "translit": "dokei"
+          "translit": "dokei",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "he",
           "strongs": "G1097",
           "lemma": "γινώσκω",
-          "translit": "egnōkenai"
+          "translit": "egnōkenai",
+          "parse": "Verb - Perfect Infinitive Active"
         },
         {
           "text": "knows",
           "strongs": "G1097",
           "lemma": "γινώσκω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Infinitive Active"
         },
         {
           "text": "something",
@@ -180,25 +192,29 @@
           "text": "does",
           "strongs": "G1097",
           "lemma": "γινώσκω",
-          "translit": "egnō"
+          "translit": "egnō",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "not",
           "strongs": "G1097",
           "lemma": "γινώσκω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "yet",
           "strongs": "G1097",
           "lemma": "γινώσκω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "know",
           "strongs": "G1097",
           "lemma": "γινώσκω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "as",
@@ -210,25 +226,29 @@
           "text": "he",
           "strongs": "G1163",
           "lemma": "δεῖ",
-          "translit": "dei"
+          "translit": "dei",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "ought",
           "strongs": "G1163",
           "lemma": "δεῖ",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "to",
           "strongs": "G1097",
           "lemma": "γινώσκω",
-          "translit": "gnōnai"
+          "translit": "gnōnai",
+          "parse": "Verb - Aorist Infinitive Active"
         },
         {
           "text": "know.",
           "strongs": "G1097",
           "lemma": "γινώσκω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Infinitive Active"
         }
       ],
       "text": "If anyone supposes that he knows anything, he has not yet known as he ought to know;"
@@ -264,7 +284,8 @@
           "text": "loves",
           "strongs": "G25",
           "lemma": "ἀγαπάω",
-          "translit": "agapa"
+          "translit": "agapa",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "God",
@@ -276,13 +297,15 @@
           "text": "is",
           "strongs": "G1097",
           "lemma": "γινώσκω",
-          "translit": "egnōstai"
+          "translit": "egnōstai",
+          "parse": "Verb - Perfect Indicative Middle or Passive - 3rd Person Singular"
         },
         {
           "text": "known",
           "strongs": "G1097",
           "lemma": "γινώσκω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Indicative Middle or Passive - 3rd Person Singular"
         },
         {
           "text": "by",
@@ -348,13 +371,15 @@
           "text": "We",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": "oidamen"
+          "translit": "oidamen",
+          "parse": "Verb - Perfect Indicative Active - 1st Person Plural"
         },
         {
           "text": "know",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Indicative Active - 1st Person Plural"
         },
         {
           "text": "that",
@@ -492,19 +517,22 @@
           "text": "there",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "eisin"
+          "translit": "eisin",
+          "parse": "Verb - Present Indicative Active - 3rd Person Plural"
         },
         {
           "text": "are",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Plural"
         },
         {
           "text": "so-called",
           "strongs": "G3004",
           "lemma": "λέγω",
-          "translit": "legomenoi"
+          "translit": "legomenoi",
+          "parse": "Verb - Present Participle Middle or Passive - Nominative Masculine Plural"
         },
         {
           "text": "gods,",
@@ -558,13 +586,15 @@
           "text": "there",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "eisin"
+          "translit": "eisin",
+          "parse": "Verb - Present Indicative Active - 3rd Person Plural"
         },
         {
           "text": "are",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Plural"
         },
         {
           "text": "many",
@@ -930,31 +960,36 @@
           "text": "that",
           "strongs": "G2068",
           "lemma": "ἐσθίω",
-          "translit": "esthiousin"
+          "translit": "esthiousin",
+          "parse": "Verb - Present Indicative Active - 3rd Person Plural"
         },
         {
           "text": "they",
           "strongs": "G2068",
           "lemma": "ἐσθίω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Plural"
         },
         {
           "text": "eat",
           "strongs": "G2068",
           "lemma": "ἐσθίω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Plural"
         },
         {
           "text": "such",
           "strongs": "G2068",
           "lemma": "ἐσθίω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Plural"
         },
         {
           "text": "food",
           "strongs": "G2068",
           "lemma": "ἐσθίω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Plural"
         },
         {
           "text": "as",
@@ -1032,7 +1067,8 @@
           "text": "is",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "ousa"
+          "translit": "ousa",
+          "parse": "Verb - Present Participle Active - Nominative Feminine Singular"
         },
         {
           "text": "weak,",
@@ -1044,19 +1080,22 @@
           "text": "it",
           "strongs": "G3435",
           "lemma": "μολύνω",
-          "translit": "molynetai"
+          "translit": "molynetai",
+          "parse": "Verb - Present Indicative Middle or Passive - 3rd Person Singular"
         },
         {
           "text": "is",
           "strongs": "G3435",
           "lemma": "μολύνω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Middle or Passive - 3rd Person Singular"
         },
         {
           "text": "defiled.",
           "strongs": "G3435",
           "lemma": "μολύνω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Middle or Passive - 3rd Person Singular"
         }
       ],
       "text": "However not all men have this knowledge; but some, being accustomed to the idol until now, eat [food] as if it were sacrificed to an idol; and their conscience being weak is defiled."
@@ -1080,31 +1119,36 @@
           "text": "does",
           "strongs": "G3936",
           "lemma": "παρίστημι",
-          "translit": "parastēsei"
+          "translit": "parastēsei",
+          "parse": "Verb - Future Indicative Active - 3rd Person Singular"
         },
         {
           "text": "not",
           "strongs": "G3936",
           "lemma": "παρίστημι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Future Indicative Active - 3rd Person Singular"
         },
         {
           "text": "bring",
           "strongs": "G3936",
           "lemma": "παρίστημι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Future Indicative Active - 3rd Person Singular"
         },
         {
           "text": "us",
           "strongs": "G3936",
           "lemma": "παρίστημι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Future Indicative Active - 3rd Person Singular"
         },
         {
           "text": "closer",
           "strongs": "G3936",
           "lemma": "παρίστημι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Future Indicative Active - 3rd Person Singular"
         },
         {
           "text": "to",
@@ -1122,25 +1166,29 @@
           "text": "We",
           "strongs": "G5302",
           "lemma": "ὑστερέω",
-          "translit": "hysteroumetha"
+          "translit": "hysteroumetha",
+          "parse": "Verb - Present Indicative Middle or Passive - 1st Person Plural"
         },
         {
           "text": "are",
           "strongs": "G5302",
           "lemma": "ὑστερέω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Middle or Passive - 1st Person Plural"
         },
         {
           "text": "no",
           "strongs": "G5302",
           "lemma": "ὑστερέω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Middle or Passive - 1st Person Plural"
         },
         {
           "text": "worse",
           "strongs": "G5302",
           "lemma": "ὑστερέω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Middle or Passive - 1st Person Plural"
         },
         {
           "text": "if",
@@ -1152,25 +1200,29 @@
           "text": "we",
           "strongs": "G5315",
           "lemma": "φάγω",
-          "translit": "phagōmen"
+          "translit": "phagōmen",
+          "parse": "Verb - Aorist Subjunctive Active - 1st Person Plural"
         },
         {
           "text": "do",
           "strongs": "G5315",
           "lemma": "φάγω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Subjunctive Active - 1st Person Plural"
         },
         {
           "text": "not",
           "strongs": "G5315",
           "lemma": "φάγω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Subjunctive Active - 1st Person Plural"
         },
         {
           "text": "eat,",
           "strongs": "G5315",
           "lemma": "φάγω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Subjunctive Active - 1st Person Plural"
         },
         {
           "text": "and",
@@ -1188,7 +1240,8 @@
           "text": "better",
           "strongs": "G4052",
           "lemma": "περισσεύω",
-          "translit": "perisseuomen"
+          "translit": "perisseuomen",
+          "parse": "Verb - Present Indicative Active - 1st Person Plural"
         },
         {
           "text": "if",
@@ -1200,13 +1253,15 @@
           "text": "we",
           "strongs": "G5315",
           "lemma": "φάγω",
-          "translit": "phagōmen"
+          "translit": "phagōmen",
+          "parse": "Verb - Aorist Subjunctive Active - 1st Person Plural"
         },
         {
           "text": "do.",
           "strongs": "G5315",
           "lemma": "φάγω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Subjunctive Active - 1st Person Plural"
         }
       ],
       "text": "But food will not commend us to God; we are neither the worse if we do not eat, nor the better if we do eat."
@@ -1218,13 +1273,15 @@
           "text": "Be",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": "Blepete"
+          "translit": "Blepete",
+          "parse": "Verb - Present Imperative Active - 2nd Person Plural"
         },
         {
           "text": "careful,",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Imperative Active - 2nd Person Plural"
         },
         {
           "text": "however,",
@@ -1254,19 +1311,22 @@
           "text": "does",
           "strongs": "G1096",
           "lemma": "γίνομαι",
-          "translit": "genētai"
+          "translit": "genētai",
+          "parse": "Verb - Aorist Subjunctive Middle - 3rd Person Singular"
         },
         {
           "text": "not",
           "strongs": "G1096",
           "lemma": "γίνομαι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Subjunctive Middle - 3rd Person Singular"
         },
         {
           "text": "become",
           "strongs": "G1096",
           "lemma": "γίνομαι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Subjunctive Middle - 3rd Person Singular"
         },
         {
           "text": "a",
@@ -1356,7 +1416,8 @@
           "text": "sees",
           "strongs": "G3708",
           "lemma": "ὁράω",
-          "translit": "idē"
+          "translit": "idē",
+          "parse": "Verb - Aorist Subjunctive Active - 3rd Person Singular"
         },
         {
           "text": "you",
@@ -1392,7 +1453,8 @@
           "text": "eating",
           "strongs": "G2621",
           "lemma": "κατάκειμαι",
-          "translit": "katakeimenon"
+          "translit": "katakeimenon",
+          "parse": "Verb - Present Participle Middle or Passive - Accusative Masculine Singular"
         },
         {
           "text": "in",
@@ -1440,13 +1502,15 @@
           "text": "be",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "ontos"
+          "translit": "ontos",
+          "parse": "Verb - Present Participle Active - Genitive Masculine Singular"
         },
         {
           "text": "encouraged",
           "strongs": "G3618",
           "lemma": "οἰκοδομέω",
-          "translit": "oikodomēthēsetai"
+          "translit": "oikodomēthēsetai",
+          "parse": "Verb - Future Indicative Passive - 3rd Person Singular"
         },
         {
           "text": "to",
@@ -1458,7 +1522,8 @@
           "text": "eat",
           "strongs": "G2068",
           "lemma": "ἐσθίω",
-          "translit": "esthiein"
+          "translit": "esthiein",
+          "parse": "Verb - Present Infinitive Active"
         },
         {
           "text": "food",
@@ -1512,7 +1577,8 @@
           "text": "weak",
           "strongs": "G770",
           "lemma": "ἀσθενέω",
-          "translit": "asthenōn"
+          "translit": "asthenōn",
+          "parse": "Verb - Present Participle Active - Nominative Masculine Singular"
         },
         {
           "text": "brother,",
@@ -1542,19 +1608,22 @@
           "text": "died,",
           "strongs": "G599",
           "lemma": "ἀποθνήσκω",
-          "translit": "apethanen"
+          "translit": "apethanen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "is",
           "strongs": "G622",
           "lemma": "ἀπόλλυμι",
-          "translit": "apollytai"
+          "translit": "apollytai",
+          "parse": "Verb - Present Indicative Middle or Passive - 3rd Person Singular"
         },
         {
           "text": "destroyed",
           "strongs": "G622",
           "lemma": "ἀπόλλυμι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Middle or Passive - 3rd Person Singular"
         },
         {
           "text": "by",
@@ -1584,13 +1653,15 @@
           "text": "By",
           "strongs": "G264",
           "lemma": "ἁμαρτάνω",
-          "translit": "hamartanontes"
+          "translit": "hamartanontes",
+          "parse": "Verb - Present Participle Active - Nominative Masculine Plural"
         },
         {
           "text": "sinning",
           "strongs": "G264",
           "lemma": "ἁμαρτάνω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Participle Active - Nominative Masculine Plural"
         },
         {
           "text": "against",
@@ -1638,7 +1709,8 @@
           "text": "wounding",
           "strongs": "G5180",
           "lemma": "τύπτω",
-          "translit": "typtontes"
+          "translit": "typtontes",
+          "parse": "Verb - Present Participle Active - Nominative Masculine Plural"
         },
         {
           "text": "their",
@@ -1650,7 +1722,8 @@
           "text": "weak",
           "strongs": "G770",
           "lemma": "ἀσθενέω",
-          "translit": "asthenousan"
+          "translit": "asthenousan",
+          "parse": "Verb - Present Participle Active - Accusative Feminine Singular"
         },
         {
           "text": "conscience,",
@@ -1662,13 +1735,15 @@
           "text": "you",
           "strongs": "G264",
           "lemma": "ἁμαρτάνω",
-          "translit": "hamartanete"
+          "translit": "hamartanete",
+          "parse": "Verb - Present Indicative Active - 2nd Person Plural"
         },
         {
           "text": "sin",
           "strongs": "G264",
           "lemma": "ἁμαρτάνω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 2nd Person Plural"
         },
         {
           "text": "against",
@@ -1722,7 +1797,8 @@
           "text": "causes",
           "strongs": "G4624",
           "lemma": "σκανδαλίζω",
-          "translit": "skandalizei"
+          "translit": "skandalizei",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "my",
@@ -1752,25 +1828,29 @@
           "text": "I",
           "strongs": "G5315",
           "lemma": "φάγω",
-          "translit": "phagō"
+          "translit": "phagō",
+          "parse": "Verb - Aorist Subjunctive Active - 1st Person Singular"
         },
         {
           "text": "will",
           "strongs": "G5315",
           "lemma": "φάγω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Subjunctive Active - 1st Person Singular"
         },
         {
           "text": "never",
           "strongs": "G5315",
           "lemma": "φάγω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Subjunctive Active - 1st Person Singular"
         },
         {
           "text": "eat",
           "strongs": "G5315",
           "lemma": "φάγω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Subjunctive Active - 1st Person Singular"
         },
         {
           "text": "meat",
@@ -1800,25 +1880,29 @@
           "text": "I",
           "strongs": "G4624",
           "lemma": "σκανδαλίζω",
-          "translit": "skandalisō"
+          "translit": "skandalisō",
+          "parse": "Verb - Aorist Subjunctive Active - 1st Person Singular"
         },
         {
           "text": "will",
           "strongs": "G4624",
           "lemma": "σκανδαλίζω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Subjunctive Active - 1st Person Singular"
         },
         {
           "text": "not",
           "strongs": "G4624",
           "lemma": "σκανδαλίζω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Subjunctive Active - 1st Person Singular"
         },
         {
           "text": "cause",
           "strongs": "G4624",
           "lemma": "σκανδαλίζω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Subjunctive Active - 1st Person Singular"
         },
         {
           "text": "him",

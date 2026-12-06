@@ -8,7 +8,18 @@ function tokenNode(
   colors: Map<string, string>,
   varied: Set<string>,
 ): Node {
-  if (!isHighlighted(token, lex)) return document.createTextNode(token.text);
+  const isImperative = Boolean(token.parse?.includes('Imperative'));
+
+  if (!isHighlighted(token, lex)) {
+    // Imperatives like "be" or "let" are function words in English but still
+    // need a span so the imperative mode can mark them.
+    if (!isImperative) return document.createTextNode(token.text);
+    const s = document.createElement('span');
+    s.className = 'imp-word';
+    s.title = token.parse!;
+    s.textContent = token.text;
+    return s;
+  }
 
   const span = document.createElement('span');
   span.className = 'lemma-word';
@@ -16,11 +27,13 @@ function tokenNode(
   const color = colors.get(token.lemma!);
   if (color) span.style.setProperty('--lemma-bg', color);
   if (varied.has(token.lemma!)) span.dataset.varied = '';
+  if (isImperative) span.dataset.imp = '';
 
   const entry = lex.index[token.lemma!];
   const parts: string[] = [];
   if (token.lemma) parts.push(token.lemma);
   if (entry?.t) parts.push(`(${entry.t})`);
+  if (token.parse) parts.push(`— ${token.parse}`);
   if (parts.length) span.title = parts.join(' ');
 
   span.textContent = token.text;

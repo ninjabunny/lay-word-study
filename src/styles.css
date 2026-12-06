@@ -121,10 +121,24 @@ body {
 /* Highlight modes (set on <body data-highlight> by the nav dropdown).
    Words stay clickable in every mode; only the color changes. */
 body[data-highlight="off"] .lemma-word,
-body[data-highlight="varied"] .lemma-word:not([data-varied]) {
+body[data-highlight="varied"] .lemma-word:not([data-varied]),
+body[data-highlight="imperative"] .lemma-word:not([data-imp]) {
   background-color: transparent;
 }
 
+/* Imperative mode: one warm color for every Greek imperative, so commands
+   read as a single layer. Light enough to keep #1a1a1a text ≥ 10:1. */
+body[data-highlight="imperative"] .lemma-word[data-imp],
+body[data-highlight="imperative"] .imp-word {
+  background-color: oklch(0.87 0.11 65);
+  color: #1a1a1a;
+  border-radius: 3px;
+  padding: 0 2px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+body[data-highlight="imperative"] .wl-item[data-wl-lemma] .wl-english,
 body[data-highlight="off"] .wl-item[data-wl-lemma] .wl-english,
 body[data-highlight="varied"] .wl-item[data-wl-lemma]:not([data-varied]) .wl-english {
   background-color: transparent;
@@ -574,14 +588,23 @@ body[data-highlight="varied"] .wl-item[data-wl-lemma]:not([data-varied]) .wl-eng
 .nav-btn:hover:not(:disabled) { background: #e4e4dc; }
 .nav-btn:disabled { opacity: 0.35; cursor: default; }
 
-.nav-mode { margin-left: 0.75rem; }
+.nav-mode {
+  margin-left: 0.75rem;
+  min-width: 10rem; /* fixed-ish width so the bar doesn't jump while cycling */
+  cursor: pointer;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.nav-mode:hover { background: #f0f0e8; }
 .nav-book { min-width: 8rem; }
-.nav-chapter { min-width: 3.5rem; }
+.nav-chapter { min-width: 0; width: auto; padding: 0 0.15rem 0 0.35rem; } /* sizes to the widest number */
 
 @media (max-width: 600px) {
   .chapter-nav { gap: 0.3rem; padding: 0 0.5rem; }
   .nav-select { min-width: 0; font-size: 0.85rem; }
-  .nav-mode { margin-left: 0.25rem; max-width: 30vw; }
+  .nav-mode { margin-left: 0.25rem; min-width: 0; max-width: 34vw; }
 }
 
 .nav-select {

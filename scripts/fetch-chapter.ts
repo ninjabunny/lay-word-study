@@ -51,6 +51,7 @@ interface Token {
   strongs: string | null;
   lemma: string | null;  // Greek lemma (from Strong's dictionary) — what the app keys on
   translit: string | null;
+  parse?: string;        // verbs only, e.g. "Verb - Aorist Imperative Active - 2nd Person Plural"
 }
 
 // Strong's number → Greek lemma, from the openscriptures dictionary
@@ -118,6 +119,8 @@ async function fetchBHVerse(v: number): Promise<string | null> {
   const cacheFile = join(RAW_DIR, `nasb-strongs-${slug}-${v}.html`);
   if (existsSync(cacheFile)) return readFileSync(cacheFile, 'utf-8');
 
+  // CACHE_ONLY=1 rebuilds from raw/ without network: a missing page counts as "no such verse".
+  if (process.env.CACHE_ONLY) return null;
   const url = `https://biblehub.com/strongs/${book}/${chapterNum}-${v}.htm`;
   await new Promise(r => setTimeout(r, DELAY_MS));
   const res = await fetch(url, { headers: BH_HEADERS });
@@ -156,6 +159,7 @@ function parseBHVerse(html: string): Token[] {
   const tokens: Token[] = [];
   let pendingWord: string | null = null;
   let pendingTranslit: string | null = null;
+  let pendingParse: string | null = null;
 
   leftbox.children().each((_i, el) => {
     const cls = ($(el).attr('class') ?? '').trim();
@@ -163,10 +167,14 @@ function parseBHVerse(html: string): Token[] {
     if (cls === 'word') {
       pendingWord = $(el).text().trim();
       pendingTranslit = null;
+      pendingParse = null;
     } else if (cls === 'translit') {
       const title = $(el).find('a').attr('title') ?? '';
       const tm = title.match(/^([^:]+):/);
       if (tm) pendingTranslit = tm[1].trim();
+    } else if (cls === 'parse') {
+      const p = $(el).text().trim();
+      pendingParse = p.startsWith('Verb') ? p : null;
     } else if (cls === 'str') {
       // Strong's number
       const href = $(el).find('a[href]').attr('href') ?? '';
@@ -177,10 +185,13 @@ function parseBHVerse(html: string): Token[] {
         const cleaned = cleanBHWord(pendingWord);
         const parts = cleaned.split(/\s+/).filter(Boolean);
         for (let k = 0; k < parts.length; k++) {
-          tokens.push({ text: parts[k], strongs, lemma: lemmaFor(strongs), translit: k === 0 ? pendingTranslit : null });
+          const tok: Token = { text: parts[k], strongs, lemma: lemmaFor(strongs), translit: k === 0 ? pendingTranslit : null };
+          if (pendingParse) tok.parse = pendingParse; // on every sub-word, so "make disciples" is all one verb
+          tokens.push(tok);
         }
         pendingWord = null;
         pendingTranslit = null;
+        pendingParse = null;
       }
       // No pendingWord → Greek word omitted in English translation, skip
     }

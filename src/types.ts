@@ -2,6 +2,7 @@ export interface Token {
   text: string;
   lemma: string | null;
   translit: string | null;
+  parse?: string; // verbs only, e.g. "Verb - Aorist Imperative Active - 2nd Person Plural"
 }
 
 export interface Verse {

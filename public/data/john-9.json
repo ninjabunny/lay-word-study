@@ -24,37 +24,43 @@
           "text": "Jesus",
           "strongs": "G3855",
           "lemma": "παράγω",
-          "translit": "paragōn"
+          "translit": "paragōn",
+          "parse": "Verb - Present Participle Active - Nominative Masculine Singular"
         },
         {
           "text": "was",
           "strongs": "G3855",
           "lemma": "παράγω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Participle Active - Nominative Masculine Singular"
         },
         {
           "text": "passing",
           "strongs": "G3855",
           "lemma": "παράγω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Participle Active - Nominative Masculine Singular"
         },
         {
           "text": "by,",
           "strongs": "G3855",
           "lemma": "παράγω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Participle Active - Nominative Masculine Singular"
         },
         {
           "text": "He",
           "strongs": "G3708",
           "lemma": "ὁράω",
-          "translit": "eiden"
+          "translit": "eiden",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "saw",
           "strongs": "G3708",
           "lemma": "ὁράω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "a",
@@ -114,7 +120,8 @@
           "text": "asked",
           "strongs": "G2065",
           "lemma": "ἐρωτάω",
-          "translit": "ērōtēsan"
+          "translit": "ērōtēsan",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "Him",
@@ -138,7 +145,8 @@
           "text": "sinned,",
           "strongs": "G264",
           "lemma": "ἁμαρτάνω",
-          "translit": "hēmarten"
+          "translit": "hēmarten",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "this",
@@ -180,19 +188,22 @@
           "text": "he",
           "strongs": "G1080",
           "lemma": "γεννάω",
-          "translit": "gennēthē"
+          "translit": "gennēthē",
+          "parse": "Verb - Aorist Subjunctive Passive - 3rd Person Singular"
         },
         {
           "text": "was",
           "strongs": "G1080",
           "lemma": "γεννάω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Subjunctive Passive - 3rd Person Singular"
         },
         {
           "text": "born",
           "strongs": "G1080",
           "lemma": "γεννάω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Subjunctive Passive - 3rd Person Singular"
         },
         {
           "text": "blind",
@@ -222,7 +233,8 @@
           "text": "answered,",
           "strongs": "G611",
           "lemma": "ἀποκρίνομαι",
-          "translit": "Apekrithē"
+          "translit": "Apekrithē",
+          "parse": "Verb - Aorist Indicative Passive - 3rd Person Singular"
         },
         {
           "text": "“Neither",
@@ -264,7 +276,8 @@
           "text": "sinned,",
           "strongs": "G264",
           "lemma": "ἁμαρτάνω",
-          "translit": "hēmarten"
+          "translit": "hēmarten",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "but",
@@ -324,19 +337,22 @@
           "text": "would",
           "strongs": "G5319",
           "lemma": "φανερόω",
-          "translit": "phanerōthē"
+          "translit": "phanerōthē",
+          "parse": "Verb - Aorist Subjunctive Passive - 3rd Person Singular"
         },
         {
           "text": "be",
           "strongs": "G5319",
           "lemma": "φανερόω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Subjunctive Passive - 3rd Person Singular"
         },
         {
           "text": "displayed",
           "strongs": "G5319",
           "lemma": "φανερόω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Subjunctive Passive - 3rd Person Singular"
         },
         {
           "text": "in",
@@ -366,13 +382,15 @@
           "text": "it",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "estin"
+          "translit": "estin",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "is",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "daytime,",
@@ -390,13 +408,15 @@
           "text": "must",
           "strongs": "G1163",
           "lemma": "δεῖ",
-          "translit": "dei"
+          "translit": "dei",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "do",
           "strongs": "G2038",
           "lemma": "ἐργάζομαι",
-          "translit": "ergazesthai"
+          "translit": "ergazesthai",
+          "parse": "Verb - Present Infinitive Middle or Passive"
         },
         {
           "text": "the",
@@ -432,7 +452,8 @@
           "text": "sent",
           "strongs": "G3992",
           "lemma": "πέμπω",
-          "translit": "pempsantos"
+          "translit": "pempsantos",
+          "parse": "Verb - Aorist Participle Active - Genitive Masculine Singular"
         },
         {
           "text": "Me.",
@@ -450,13 +471,15 @@
           "text": "is",
           "strongs": "G2064",
           "lemma": "ἔρχομαι",
-          "translit": "erchetai"
+          "translit": "erchetai",
+          "parse": "Verb - Present Indicative Middle or Passive - 3rd Person Singular"
         },
         {
           "text": "coming,",
           "strongs": "G2064",
           "lemma": "ἔρχομαι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Middle or Passive - 3rd Person Singular"
         },
         {
           "text": "when",
@@ -480,13 +503,15 @@
           "text": "can",
           "strongs": "G1410",
           "lemma": "δύναμαι",
-          "translit": "dynatai"
+          "translit": "dynatai",
+          "parse": "Verb - Present Indicative Middle or Passive - 3rd Person Singular"
         },
         {
           "text": "work.",
           "strongs": "G2038",
           "lemma": "ἐργάζομαι",
-          "translit": "ergazesthai"
+          "translit": "ergazesthai",
+          "parse": "Verb - Present Infinitive Middle or Passive"
         }
       ],
       "text": "'We must work the works of Him who sent Me as long as it is day; night is coming when no one can work."
@@ -504,13 +529,15 @@
           "text": "I",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "ō"
+          "translit": "ō",
+          "parse": "Verb - Present Subjunctive Active - 1st Person Singular"
         },
         {
           "text": "am",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Subjunctive Active - 1st Person Singular"
         },
         {
           "text": "in",
@@ -534,13 +561,15 @@
           "text": "I",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "eimi"
+          "translit": "eimi",
+          "parse": "Verb - Present Indicative Active - 1st Person Singular"
         },
         {
           "text": "am",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 1st Person Singular"
         },
         {
           "text": "the",
@@ -582,25 +611,29 @@
           "text": "When",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "eipōn"
+          "translit": "eipōn",
+          "parse": "Verb - Aorist Participle Active - Nominative Masculine Singular"
         },
         {
           "text": "Jesus",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Participle Active - Nominative Masculine Singular"
         },
         {
           "text": "had",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Participle Active - Nominative Masculine Singular"
         },
         {
           "text": "said",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Participle Active - Nominative Masculine Singular"
         },
         {
           "text": "this,",
@@ -612,13 +645,15 @@
           "text": "He",
           "strongs": "G4429",
           "lemma": "πτύω",
-          "translit": "eptysen"
+          "translit": "eptysen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "spat",
           "strongs": "G4429",
           "lemma": "πτύω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "on",
@@ -642,7 +677,8 @@
           "text": "made",
           "strongs": "G4160",
           "lemma": "ποιέω",
-          "translit": "epoiēsen"
+          "translit": "epoiēsen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "some",
@@ -666,7 +702,8 @@
           "text": "applied",
           "strongs": "G2025",
           "lemma": "ἐπιχρίω",
-          "translit": "epechrisen"
+          "translit": "epechrisen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "it",
@@ -714,13 +751,15 @@
           "text": "He",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "eipen"
+          "translit": "eipen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "told",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "him,",
@@ -732,13 +771,15 @@
           "text": "“Go,",
           "strongs": "G5217",
           "lemma": "ὑπάγω",
-          "translit": "Hypage"
+          "translit": "Hypage",
+          "parse": "Verb - Present Imperative Active - 2nd Person Singular"
         },
         {
           "text": "wash",
           "strongs": "G3538",
           "lemma": "νίπτω",
-          "translit": "nipsai"
+          "translit": "nipsai",
+          "parse": "Verb - Aorist Imperative Middle - 2nd Person Singular"
         },
         {
           "text": "in",
@@ -780,19 +821,22 @@
           "text": "means",
           "strongs": "G2059",
           "lemma": "ἑρμηνεύω",
-          "translit": "hermēneuetai"
+          "translit": "hermēneuetai",
+          "parse": "Verb - Present Indicative Middle or Passive - 3rd Person Singular"
         },
         {
           "text": "Sent",
           "strongs": "G649",
           "lemma": "ἀποστέλλω",
-          "translit": "Apestalmenos"
+          "translit": "Apestalmenos",
+          "parse": "Verb - Perfect Participle Middle or Passive - Nominative Masculine Singular"
         },
         {
           "text": ").",
           "strongs": "G649",
           "lemma": "ἀποστέλλω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Participle Middle or Passive - Nominative Masculine Singular"
         },
         {
           "text": "So",
@@ -804,19 +848,22 @@
           "text": "the",
           "strongs": "G565",
           "lemma": "ἀπέρχομαι",
-          "translit": "apēlthen"
+          "translit": "apēlthen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "man",
           "strongs": "G565",
           "lemma": "ἀπέρχομαι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "went",
           "strongs": "G565",
           "lemma": "ἀπέρχομαι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "and",
@@ -828,7 +875,8 @@
           "text": "washed,",
           "strongs": "G3538",
           "lemma": "νίπτω",
-          "translit": "enipsato"
+          "translit": "enipsato",
+          "parse": "Verb - Aorist Indicative Middle - 3rd Person Singular"
         },
         {
           "text": "and",
@@ -840,19 +888,22 @@
           "text": "came",
           "strongs": "G2064",
           "lemma": "ἔρχομαι",
-          "translit": "ēlthen"
+          "translit": "ēlthen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "back",
           "strongs": "G2064",
           "lemma": "ἔρχομαι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "seeing.",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": "blepōn"
+          "translit": "blepōn",
+          "parse": "Verb - Present Participle Active - Nominative Masculine Singular"
         }
       ],
       "text": "and said to him, 'Go, wash in the pool of Siloam ' (which is translated, Sent). So he went away and washed, and came [back] seeing."
@@ -906,19 +957,22 @@
           "text": "had",
           "strongs": "G2334",
           "lemma": "θεωρέω",
-          "translit": "theōrountes"
+          "translit": "theōrountes",
+          "parse": "Verb - Present Participle Active - Nominative Masculine Plural"
         },
         {
           "text": "formerly",
           "strongs": "G2334",
           "lemma": "θεωρέω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Participle Active - Nominative Masculine Plural"
         },
         {
           "text": "seen",
           "strongs": "G2334",
           "lemma": "θεωρέω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Participle Active - Nominative Masculine Plural"
         },
         {
           "text": "him",
@@ -936,25 +990,29 @@
           "text": "began",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "elegon"
+          "translit": "elegon",
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Plural"
         },
         {
           "text": "to",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Plural"
         },
         {
           "text": "ask,",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Plural"
         },
         {
           "text": "“Isn’t",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "estin"
+          "translit": "estin",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "this",
@@ -984,19 +1042,22 @@
           "text": "used",
           "strongs": "G2521",
           "lemma": "κάθημαι",
-          "translit": "kathēmenos"
+          "translit": "kathēmenos",
+          "parse": "Verb - Present Participle Middle or Passive - Nominative Masculine Singular"
         },
         {
           "text": "to",
           "strongs": "G2521",
           "lemma": "κάθημαι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Participle Middle or Passive - Nominative Masculine Singular"
         },
         {
           "text": "sit",
           "strongs": "G2521",
           "lemma": "κάθημαι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Participle Middle or Passive - Nominative Masculine Singular"
         },
         {
           "text": "and",
@@ -1008,13 +1069,15 @@
           "text": "beg",
           "strongs": "G4319",
           "lemma": "προσαιτέω",
-          "translit": "prosaitōn"
+          "translit": "prosaitōn",
+          "parse": "Verb - Present Participle Active - Nominative Masculine Singular"
         },
         {
           "text": "?",
           "strongs": "G4319",
           "lemma": "προσαιτέω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Participle Active - Nominative Masculine Singular"
         }
       ],
       "text": "Therefore the neighbors, and those who previously saw him as a beggar, were saying, 'Is not this the one who used to sit and beg?'"
@@ -1032,7 +1095,8 @@
           "text": "claimed",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "elegon"
+          "translit": "elegon",
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Plural"
         },
         {
           "text": "that",
@@ -1050,7 +1114,8 @@
           "text": "was,",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "estin"
+          "translit": "estin",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "but",
@@ -1068,7 +1133,8 @@
           "text": "said,",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "elegon"
+          "translit": "elegon",
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Plural"
         },
         {
           "text": "“No,",
@@ -1080,19 +1146,22 @@
           "text": "he",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "estin"
+          "translit": "estin",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "just",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "looks",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "like",
@@ -1128,13 +1197,15 @@
           "text": "kept",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "elegen"
+          "translit": "elegen",
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Singular"
         },
         {
           "text": "saying",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Singular"
         },
         {
           "text": "“I",
@@ -1146,19 +1217,22 @@
           "text": "am",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "eimi"
+          "translit": "eimi",
+          "parse": "Verb - Present Indicative Active - 1st Person Singular"
         },
         {
           "text": "the",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 1st Person Singular"
         },
         {
           "text": "one.",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 1st Person Singular"
         }
       ],
       "text": "Others were saying, 'This is he,' [still] others were saying, 'No, but he is like him.' He kept saying, 'I am the one.'"
@@ -1200,25 +1274,29 @@
           "text": "opened",
           "strongs": "G455",
           "lemma": "ἀνοίγω",
-          "translit": "ēneōchthēsan"
+          "translit": "ēneōchthēsan",
+          "parse": "Verb - Aorist Indicative Passive - 3rd Person Plural"
         },
         {
           "text": "?",
           "strongs": "G455",
           "lemma": "ἀνοίγω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Passive - 3rd Person Plural"
         },
         {
           "text": "they",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "Elegon"
+          "translit": "Elegon",
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Plural"
         },
         {
           "text": "asked",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Plural"
         }
       ],
       "text": "So they were saying to him, 'How then were your eyes opened?'"
@@ -1236,7 +1314,8 @@
           "text": "answered,",
           "strongs": "G611",
           "lemma": "ἀποκρίνομαι",
-          "translit": "Apekrithē"
+          "translit": "Apekrithē",
+          "parse": "Verb - Aorist Indicative Passive - 3rd Person Singular"
         },
         {
           "text": "“The",
@@ -1254,13 +1333,15 @@
           "text": "they",
           "strongs": "G3004",
           "lemma": "λέγω",
-          "translit": "legomenos"
+          "translit": "legomenos",
+          "parse": "Verb - Present Participle Middle or Passive - Nominative Masculine Singular"
         },
         {
           "text": "call",
           "strongs": "G3004",
           "lemma": "λέγω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Participle Middle or Passive - Nominative Masculine Singular"
         },
         {
           "text": "Jesus",
@@ -1272,7 +1353,8 @@
           "text": "made",
           "strongs": "G4160",
           "lemma": "ποιέω",
-          "translit": "epoiēsen"
+          "translit": "epoiēsen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "some",
@@ -1296,7 +1378,8 @@
           "text": "anointed",
           "strongs": "G2025",
           "lemma": "ἐπιχρίω",
-          "translit": "epechrisen"
+          "translit": "epechrisen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "my",
@@ -1320,13 +1403,15 @@
           "text": "He",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "eipen"
+          "translit": "eipen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "told",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "me",
@@ -1344,7 +1429,8 @@
           "text": "go",
           "strongs": "G5217",
           "lemma": "ὑπάγω",
-          "translit": "Hypage"
+          "translit": "Hypage",
+          "parse": "Verb - Present Imperative Active - 2nd Person Singular"
         },
         {
           "text": "to",
@@ -1368,7 +1454,8 @@
           "text": "wash.",
           "strongs": "G3538",
           "lemma": "νίπτω",
-          "translit": "nipsai"
+          "translit": "nipsai",
+          "parse": "Verb - Aorist Imperative Middle - 2nd Person Singular"
         },
         {
           "text": "So",
@@ -1380,13 +1467,15 @@
           "text": "I",
           "strongs": "G565",
           "lemma": "ἀπέρχομαι",
-          "translit": "apelthōn"
+          "translit": "apelthōn",
+          "parse": "Verb - Aorist Participle Active - Nominative Masculine Singular"
         },
         {
           "text": "went",
           "strongs": "G565",
           "lemma": "ἀπέρχομαι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Participle Active - Nominative Masculine Singular"
         },
         {
           "text": "and",
@@ -1398,31 +1487,36 @@
           "text": "washed",
           "strongs": "G3538",
           "lemma": "νίπτω",
-          "translit": "nipsamenos"
+          "translit": "nipsamenos",
+          "parse": "Verb - Aorist Participle Middle - Nominative Masculine Singular"
         },
         {
           "text": "and",
           "strongs": "G308",
           "lemma": "ἀναβλέπω",
-          "translit": "aneblepsa"
+          "translit": "aneblepsa",
+          "parse": "Verb - Aorist Indicative Active - 1st Person Singular"
         },
         {
           "text": "received",
           "strongs": "G308",
           "lemma": "ἀναβλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 1st Person Singular"
         },
         {
           "text": "my",
           "strongs": "G308",
           "lemma": "ἀναβλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 1st Person Singular"
         },
         {
           "text": "sight.",
           "strongs": "G308",
           "lemma": "ἀναβλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 1st Person Singular"
         }
       ],
       "text": "He answered, 'The man who is called Jesus made clay, and anointed my eyes, and said to me, 'Go to Siloam and wash'; so I went away and washed, and I received sight.'"
@@ -1440,7 +1534,8 @@
           "text": "is",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "estin"
+          "translit": "estin",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "He",
@@ -1458,49 +1553,57 @@
           "text": "they",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "eipan"
+          "translit": "eipan",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "asked",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "I",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": "oida"
+          "translit": "oida",
+          "parse": "Verb - Perfect Indicative Active - 1st Person Singular"
         },
         {
           "text": "do",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Indicative Active - 1st Person Singular"
         },
         {
           "text": "not",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Indicative Active - 1st Person Singular"
         },
         {
           "text": "know,",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Indicative Active - 1st Person Singular"
         },
         {
           "text": "he",
           "strongs": "G3004",
           "lemma": "λέγω",
-          "translit": "Legei"
+          "translit": "Legei",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "answered.",
           "strongs": "G3004",
           "lemma": "λέγω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         }
       ],
       "text": "They said to him, 'Where is He?' He said, 'I do not know.'"
@@ -1512,13 +1615,15 @@
           "text": "They",
           "strongs": "G71",
           "lemma": "ἄγω",
-          "translit": "Agousin"
+          "translit": "Agousin",
+          "parse": "Verb - Present Indicative Active - 3rd Person Plural"
         },
         {
           "text": "brought",
           "strongs": "G71",
           "lemma": "ἄγω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Plural"
         },
         {
           "text": "to",
@@ -1620,13 +1725,15 @@
           "text": "had",
           "strongs": "G4160",
           "lemma": "ποιέω",
-          "translit": "epoiēsen"
+          "translit": "epoiēsen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "made",
           "strongs": "G4160",
           "lemma": "ποιέω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "the",
@@ -1650,7 +1757,8 @@
           "text": "opened",
           "strongs": "G455",
           "lemma": "ἀνοίγω",
-          "translit": "aneōxen"
+          "translit": "aneōxen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "his",
@@ -1668,7 +1776,8 @@
           "text": "was",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "ēn"
+          "translit": "ēn",
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Singular"
         },
         {
           "text": "a",
@@ -1716,7 +1825,8 @@
           "text": "asked",
           "strongs": "G2065",
           "lemma": "ἐρωτάω",
-          "translit": "ērōtōn"
+          "translit": "ērōtōn",
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Plural"
         },
         {
           "text": "him",
@@ -1734,61 +1844,71 @@
           "text": "he",
           "strongs": "G308",
           "lemma": "ἀναβλέπω",
-          "translit": "aneblepsen"
+          "translit": "aneblepsen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "had",
           "strongs": "G308",
           "lemma": "ἀναβλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "received",
           "strongs": "G308",
           "lemma": "ἀναβλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "his",
           "strongs": "G308",
           "lemma": "ἀναβλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "sight.",
           "strongs": "G308",
           "lemma": "ἀναβλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "The",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "eipen"
+          "translit": "eipen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "man",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "answered",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "“He",
           "strongs": "G2007",
           "lemma": "ἐπιτίθημι",
-          "translit": "epethēken"
+          "translit": "epethēken",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "put",
           "strongs": "G2007",
           "lemma": "ἐπιτίθημι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "mud",
@@ -1824,13 +1944,15 @@
           "text": "I",
           "strongs": "G3538",
           "lemma": "νίπτω",
-          "translit": "enipsamēn"
+          "translit": "enipsamēn",
+          "parse": "Verb - Aorist Indicative Middle - 1st Person Singular"
         },
         {
           "text": "washed,",
           "strongs": "G3538",
           "lemma": "νίπτω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Middle - 1st Person Singular"
         },
         {
           "text": "and",
@@ -1848,19 +1970,22 @@
           "text": "I",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": "blepō"
+          "translit": "blepō",
+          "parse": "Verb - Present Indicative Active - 1st Person Singular"
         },
         {
           "text": "can",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 1st Person Singular"
         },
         {
           "text": "see.",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 1st Person Singular"
         }
       ],
       "text": "Then the Pharisees also were asking him again how he received his sight. And he said to them, 'He applied clay to my eyes, and I washed, and I see.'"
@@ -1914,7 +2039,8 @@
           "text": "said,",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "Elegon"
+          "translit": "Elegon",
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Plural"
         },
         {
           "text": "“This",
@@ -1932,7 +2058,8 @@
           "text": "is",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "estin"
+          "translit": "estin",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "not",
@@ -1962,25 +2089,29 @@
           "text": "He",
           "strongs": "G5083",
           "lemma": "τηρέω",
-          "translit": "tērei"
+          "translit": "tērei",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "does",
           "strongs": "G5083",
           "lemma": "τηρέω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "not",
           "strongs": "G5083",
           "lemma": "τηρέω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "keep",
           "strongs": "G5083",
           "lemma": "τηρέω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "the",
@@ -2010,7 +2141,8 @@
           "text": "said,",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "elegon"
+          "translit": "elegon",
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Plural"
         },
         {
           "text": "“How",
@@ -2022,7 +2154,8 @@
           "text": "can",
           "strongs": "G1410",
           "lemma": "δύναμαι",
-          "translit": "dynatai"
+          "translit": "dynatai",
+          "parse": "Verb - Present Indicative Middle or Passive - 3rd Person Singular"
         },
         {
           "text": "a",
@@ -2046,7 +2179,8 @@
           "text": "perform",
           "strongs": "G4160",
           "lemma": "ποιέω",
-          "translit": "poiein"
+          "translit": "poiein",
+          "parse": "Verb - Present Infinitive Active"
         },
         {
           "text": "such",
@@ -2076,13 +2210,15 @@
           "text": "there",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "ēn"
+          "translit": "ēn",
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Singular"
         },
         {
           "text": "was",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Singular"
         },
         {
           "text": "division",
@@ -2130,13 +2266,15 @@
           "text": "they",
           "strongs": "G3004",
           "lemma": "λέγω",
-          "translit": "legousin"
+          "translit": "legousin",
+          "parse": "Verb - Present Indicative Active - 3rd Person Plural"
         },
         {
           "text": "asked",
           "strongs": "G3004",
           "lemma": "λέγω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Plural"
         },
         {
           "text": "the",
@@ -2196,7 +2334,8 @@
           "text": "say",
           "strongs": "G3004",
           "lemma": "λέγω",
-          "translit": "legeis"
+          "translit": "legeis",
+          "parse": "Verb - Present Indicative Active - 2nd Person Singular"
         },
         {
           "text": "about",
@@ -2244,31 +2383,36 @@
           "text": "He",
           "strongs": "G455",
           "lemma": "ἀνοίγω",
-          "translit": "ēneōxen"
+          "translit": "ēneōxen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "opened",
           "strongs": "G455",
           "lemma": "ἀνοίγω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "?",
           "strongs": "G455",
           "lemma": "ἀνοίγω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "“He",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "estin"
+          "translit": "estin",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "is",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "a",
@@ -2286,19 +2430,22 @@
           "text": "the",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "eipen"
+          "translit": "eipen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "man",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "replied.",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         }
       ],
       "text": "So they said to the blind man again, 'What do you say about Him, since He opened your eyes?' And he said, 'He is a prophet.'"
@@ -2340,7 +2487,8 @@
           "text": "believe",
           "strongs": "G4100",
           "lemma": "πιστεύω",
-          "translit": "episteusan"
+          "translit": "episteusan",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "that",
@@ -2352,25 +2500,29 @@
           "text": "the",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "ēn"
+          "translit": "ēn",
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Singular"
         },
         {
           "text": "man",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Singular"
         },
         {
           "text": "had",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Singular"
         },
         {
           "text": "been",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Singular"
         },
         {
           "text": "blind",
@@ -2388,25 +2540,29 @@
           "text": "had",
           "strongs": "G308",
           "lemma": "ἀναβλέπω",
-          "translit": "aneblepsen"
+          "translit": "aneblepsen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "received",
           "strongs": "G308",
           "lemma": "ἀναβλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "his",
           "strongs": "G308",
           "lemma": "ἀναβλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "sight",
           "strongs": "G308",
           "lemma": "ἀναβλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "until",
@@ -2418,19 +2574,22 @@
           "text": "they",
           "strongs": "G5455",
           "lemma": "φωνέω",
-          "translit": "ephōnēsan"
+          "translit": "ephōnēsan",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "summoned",
           "strongs": "G5455",
           "lemma": "φωνέω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "his",
           "strongs": "G308",
           "lemma": "ἀναβλέπω",
-          "translit": "anablepsantos"
+          "translit": "anablepsantos",
+          "parse": "Verb - Aorist Participle Active - Genitive Masculine Singular"
         },
         {
           "text": "parents",
@@ -2454,13 +2613,15 @@
           "text": "asked",
           "strongs": "G2065",
           "lemma": "ἐρωτάω",
-          "translit": "ērōtēsan"
+          "translit": "ērōtēsan",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "“Is",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "estin"
+          "translit": "estin",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "this",
@@ -2502,19 +2663,22 @@
           "text": "say",
           "strongs": "G3004",
           "lemma": "λέγω",
-          "translit": "legete"
+          "translit": "legete",
+          "parse": "Verb - Present Indicative Active - 2nd Person Plural"
         },
         {
           "text": "was",
           "strongs": "G1080",
           "lemma": "γεννάω",
-          "translit": "egennēthē"
+          "translit": "egennēthē",
+          "parse": "Verb - Aorist Indicative Passive - 3rd Person Singular"
         },
         {
           "text": "born",
           "strongs": "G1080",
           "lemma": "γεννάω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Passive - 3rd Person Singular"
         },
         {
           "text": "blind",
@@ -2562,25 +2726,29 @@
           "text": "he",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": "blepei"
+          "translit": "blepei",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "can",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "now",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "see",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         }
       ],
       "text": "and questioned them, saying, 'Is this your son, who you say was born blind? Then how does he now see?'"
@@ -2604,19 +2772,22 @@
           "text": "answered",
           "strongs": "G611",
           "lemma": "ἀποκρίνομαι",
-          "translit": "Apekrithēsan"
+          "translit": "Apekrithēsan",
+          "parse": "Verb - Aorist Indicative Passive - 3rd Person Plural"
         },
         {
           "text": "“We",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": "Oidamen"
+          "translit": "Oidamen",
+          "parse": "Verb - Perfect Indicative Active - 1st Person Plural"
         },
         {
           "text": "know",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Indicative Active - 1st Person Plural"
         },
         {
           "text": "he",
@@ -2628,7 +2799,8 @@
           "text": "is",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "estin"
+          "translit": "estin",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "our",
@@ -2664,19 +2836,22 @@
           "text": "he",
           "strongs": "G1080",
           "lemma": "γεννάω",
-          "translit": "egennēthē"
+          "translit": "egennēthē",
+          "parse": "Verb - Aorist Indicative Passive - 3rd Person Singular"
         },
         {
           "text": "was",
           "strongs": "G1080",
           "lemma": "γεννάω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Passive - 3rd Person Singular"
         },
         {
           "text": "born",
           "strongs": "G1080",
           "lemma": "γεννάω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Passive - 3rd Person Singular"
         },
         {
           "text": "blind.",
@@ -2706,25 +2881,29 @@
           "text": "he",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": "blepei"
+          "translit": "blepei",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "can",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "now",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "see",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "or",
@@ -2742,7 +2921,8 @@
           "text": "opened",
           "strongs": "G455",
           "lemma": "ἀνοίγω",
-          "translit": "ēnoixen"
+          "translit": "ēnoixen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "his",
@@ -2778,13 +2958,15 @@
           "text": "know.",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": "oidamen"
+          "translit": "oidamen",
+          "parse": "Verb - Perfect Indicative Active - 1st Person Plural"
         },
         {
           "text": "Ask",
           "strongs": "G2065",
           "lemma": "ἐρωτάω",
-          "translit": "erōtēsate"
+          "translit": "erōtēsate",
+          "parse": "Verb - Aorist Imperative Active - 2nd Person Plural"
         },
         {
           "text": "him.",
@@ -2802,7 +2984,8 @@
           "text": "is",
           "strongs": "G2192",
           "lemma": "ἔχω",
-          "translit": "echei"
+          "translit": "echei",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "old",
@@ -2820,13 +3003,15 @@
           "text": "to",
           "strongs": "G2980",
           "lemma": "λαλέω",
-          "translit": "lalēsei"
+          "translit": "lalēsei",
+          "parse": "Verb - Future Indicative Active - 3rd Person Singular"
         },
         {
           "text": "speak",
           "strongs": "G2980",
           "lemma": "λαλέω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Future Indicative Active - 3rd Person Singular"
         },
         {
           "text": "for",
@@ -2862,7 +3047,8 @@
           "text": "said",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "eipan"
+          "translit": "eipan",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "this",
@@ -2880,19 +3066,22 @@
           "text": "they",
           "strongs": "G5399",
           "lemma": "φοβέω",
-          "translit": "ephobounto"
+          "translit": "ephobounto",
+          "parse": "Verb - Imperfect Indicative Middle or Passive - 3rd Person Plural"
         },
         {
           "text": "were",
           "strongs": "G5399",
           "lemma": "φοβέω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Imperfect Indicative Middle or Passive - 3rd Person Plural"
         },
         {
           "text": "afraid",
           "strongs": "G5399",
           "lemma": "φοβέω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Imperfect Indicative Middle or Passive - 3rd Person Plural"
         },
         {
           "text": "of",
@@ -2934,19 +3123,22 @@
           "text": "had",
           "strongs": "G4934",
           "lemma": "συντίθεμαι",
-          "translit": "synetetheinto"
+          "translit": "synetetheinto",
+          "parse": "Verb - Pluperfect Indicative Middle - 3rd Person Plural"
         },
         {
           "text": "already",
           "strongs": "G4934",
           "lemma": "συντίθεμαι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Pluperfect Indicative Middle - 3rd Person Plural"
         },
         {
           "text": "determined",
           "strongs": "G4934",
           "lemma": "συντίθεμαι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Pluperfect Indicative Middle - 3rd Person Plural"
         },
         {
           "text": "that",
@@ -2970,7 +3162,8 @@
           "text": "confessed",
           "strongs": "G3670",
           "lemma": "ὁμολογέω",
-          "translit": "homologēsē"
+          "translit": "homologēsē",
+          "parse": "Verb - Aorist Subjunctive Active - 3rd Person Singular"
         },
         {
           "text": "Jesus",
@@ -3000,13 +3193,15 @@
           "text": "would",
           "strongs": "G1096",
           "lemma": "γίνομαι",
-          "translit": "genētai"
+          "translit": "genētai",
+          "parse": "Verb - Aorist Subjunctive Middle - 3rd Person Singular"
         },
         {
           "text": "be",
           "strongs": "G1096",
           "lemma": "γίνομαι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Subjunctive Middle - 3rd Person Singular"
         },
         {
           "text": "put",
@@ -3078,19 +3273,22 @@
           "text": "said",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "eipan"
+          "translit": "eipan",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "“He",
           "strongs": "G2192",
           "lemma": "ἔχω",
-          "translit": "echei"
+          "translit": "echei",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "is",
           "strongs": "G2192",
           "lemma": "ἔχω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "old",
@@ -3108,7 +3306,8 @@
           "text": "Ask",
           "strongs": "G1905",
           "lemma": "ἐπερωτάω",
-          "translit": "eperōtēsate"
+          "translit": "eperōtēsate",
+          "parse": "Verb - Aorist Imperative Active - 2nd Person Plural"
         },
         {
           "text": "him.",
@@ -3150,13 +3349,15 @@
           "text": "they",
           "strongs": "G5455",
           "lemma": "φωνέω",
-          "translit": "Ephōnēsan"
+          "translit": "Ephōnēsan",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "called",
           "strongs": "G5455",
           "lemma": "φωνέω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "for",
@@ -3186,13 +3387,15 @@
           "text": "had",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "ēn"
+          "translit": "ēn",
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Singular"
         },
         {
           "text": "been",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Singular"
         },
         {
           "text": "blind",
@@ -3210,13 +3413,15 @@
           "text": "said",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "eipan"
+          "translit": "eipan",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "“Give",
           "strongs": "G1325",
           "lemma": "δίδωμι",
-          "translit": "Dos"
+          "translit": "Dos",
+          "parse": "Verb - Aorist Imperative Active - 2nd Person Singular"
         },
         {
           "text": "glory",
@@ -3252,7 +3457,8 @@
           "text": "know",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": "oidamen"
+          "translit": "oidamen",
+          "parse": "Verb - Perfect Indicative Active - 1st Person Plural"
         },
         {
           "text": "that",
@@ -3276,7 +3482,8 @@
           "text": "is",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "estin"
+          "translit": "estin",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "a",
@@ -3306,7 +3513,8 @@
           "text": "answered,",
           "strongs": "G611",
           "lemma": "ἀποκρίνομαι",
-          "translit": "Apekrithē"
+          "translit": "Apekrithē",
+          "parse": "Verb - Aorist Indicative Passive - 3rd Person Singular"
         },
         {
           "text": "“Whether",
@@ -3318,13 +3526,15 @@
           "text": "He",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "estin"
+          "translit": "estin",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "is",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "a",
@@ -3342,25 +3552,29 @@
           "text": "I",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": "oida"
+          "translit": "oida",
+          "parse": "Verb - Perfect Indicative Active - 1st Person Singular"
         },
         {
           "text": "do",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Indicative Active - 1st Person Singular"
         },
         {
           "text": "not",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Indicative Active - 1st Person Singular"
         },
         {
           "text": "know.",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Indicative Active - 1st Person Singular"
         },
         {
           "text": "There",
@@ -3390,31 +3604,36 @@
           "text": "I",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": "oida"
+          "translit": "oida",
+          "parse": "Verb - Perfect Indicative Active - 1st Person Singular"
         },
         {
           "text": "do",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Indicative Active - 1st Person Singular"
         },
         {
           "text": "know:",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Indicative Active - 1st Person Singular"
         },
         {
           "text": "I",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "ōn"
+          "translit": "ōn",
+          "parse": "Verb - Present Participle Active - Nominative Masculine Singular"
         },
         {
           "text": "was",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Participle Active - Nominative Masculine Singular"
         },
         {
           "text": "blind,",
@@ -3438,19 +3657,22 @@
           "text": "I",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": "blepō"
+          "translit": "blepō",
+          "parse": "Verb - Present Indicative Active - 1st Person Singular"
         },
         {
           "text": "see",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 1st Person Singular"
         },
         {
           "text": "!",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 1st Person Singular"
         }
       ],
       "text": "He then answered, 'Whether He is a sinner, I do not know; one thing I do know, that though I was blind, now I see.'"
@@ -3468,19 +3690,22 @@
           "text": "did",
           "strongs": "G4160",
           "lemma": "ποιέω",
-          "translit": "epoiēsen"
+          "translit": "epoiēsen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "He",
           "strongs": "G4160",
           "lemma": "ποιέω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "do",
           "strongs": "G4160",
           "lemma": "ποιέω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "to",
@@ -3504,13 +3729,15 @@
           "text": "they",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "Eipon"
+          "translit": "Eipon",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "asked",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "“How",
@@ -3522,19 +3749,22 @@
           "text": "did",
           "strongs": "G455",
           "lemma": "ἀνοίγω",
-          "translit": "ēnoixen"
+          "translit": "ēnoixen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "He",
           "strongs": "G455",
           "lemma": "ἀνοίγω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "open",
           "strongs": "G455",
           "lemma": "ἀνοίγω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "your",
@@ -3564,31 +3794,36 @@
           "text": "He",
           "strongs": "G611",
           "lemma": "ἀποκρίνομαι",
-          "translit": "Apekrithē"
+          "translit": "Apekrithē",
+          "parse": "Verb - Aorist Indicative Passive - 3rd Person Singular"
         },
         {
           "text": "replied",
           "strongs": "G611",
           "lemma": "ἀποκρίνομαι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Passive - 3rd Person Singular"
         },
         {
           "text": "“I",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "Eipon"
+          "translit": "Eipon",
+          "parse": "Verb - Aorist Indicative Active - 1st Person Singular"
         },
         {
           "text": "already",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 1st Person Singular"
         },
         {
           "text": "told",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 1st Person Singular"
         },
         {
           "text": "you",
@@ -3606,25 +3841,29 @@
           "text": "you",
           "strongs": "G191",
           "lemma": "ἀκούω",
-          "translit": "ēkousate"
+          "translit": "ēkousate",
+          "parse": "Verb - Aorist Indicative Active - 2nd Person Plural"
         },
         {
           "text": "did",
           "strongs": "G191",
           "lemma": "ἀκούω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 2nd Person Plural"
         },
         {
           "text": "not",
           "strongs": "G191",
           "lemma": "ἀκούω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 2nd Person Plural"
         },
         {
           "text": "listen.",
           "strongs": "G191",
           "lemma": "ἀκούω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 2nd Person Plural"
         },
         {
           "text": "Why",
@@ -3636,37 +3875,43 @@
           "text": "do",
           "strongs": "G2309",
           "lemma": "θέλω",
-          "translit": "thelete"
+          "translit": "thelete",
+          "parse": "Verb - Present Indicative Active - 2nd Person Plural"
         },
         {
           "text": "you",
           "strongs": "G2309",
           "lemma": "θέλω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 2nd Person Plural"
         },
         {
           "text": "want",
           "strongs": "G2309",
           "lemma": "θέλω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 2nd Person Plural"
         },
         {
           "text": "to",
           "strongs": "G191",
           "lemma": "ἀκούω",
-          "translit": "akouein"
+          "translit": "akouein",
+          "parse": "Verb - Present Infinitive Active"
         },
         {
           "text": "hear",
           "strongs": "G191",
           "lemma": "ἀκούω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Infinitive Active"
         },
         {
           "text": "it",
           "strongs": "G191",
           "lemma": "ἀκούω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Infinitive Active"
         },
         {
           "text": "again",
@@ -3702,19 +3947,22 @@
           "text": "want",
           "strongs": "G2309",
           "lemma": "θέλω",
-          "translit": "thelete"
+          "translit": "thelete",
+          "parse": "Verb - Present Indicative Active - 2nd Person Plural"
         },
         {
           "text": "to",
           "strongs": "G1096",
           "lemma": "γίνομαι",
-          "translit": "genesthai"
+          "translit": "genesthai",
+          "parse": "Verb - Aorist Infinitive Middle"
         },
         {
           "text": "become",
           "strongs": "G1096",
           "lemma": "γίνομαι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Infinitive Middle"
         },
         {
           "text": "His",
@@ -3750,25 +3998,29 @@
           "text": "they",
           "strongs": "G3058",
           "lemma": "λοιδορέω",
-          "translit": "eloidorēsan"
+          "translit": "eloidorēsan",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "heaped",
           "strongs": "G3058",
           "lemma": "λοιδορέω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "insults",
           "strongs": "G3058",
           "lemma": "λοιδορέω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "on",
           "strongs": "G3058",
           "lemma": "λοιδορέω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "him",
@@ -3786,7 +4038,8 @@
           "text": "said,",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "eipon"
+          "translit": "eipon",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "“You",
@@ -3798,7 +4051,8 @@
           "text": "are",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "ei"
+          "translit": "ei",
+          "parse": "Verb - Present Indicative Active - 2nd Person Singular"
         },
         {
           "text": "His",
@@ -3822,7 +4076,8 @@
           "text": "are",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "esmen"
+          "translit": "esmen",
+          "parse": "Verb - Present Indicative Active - 1st Person Plural"
         },
         {
           "text": "disciples",
@@ -3858,7 +4113,8 @@
           "text": "know",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": "oidamen"
+          "translit": "oidamen",
+          "parse": "Verb - Perfect Indicative Active - 1st Person Plural"
         },
         {
           "text": "that",
@@ -3876,7 +4132,8 @@
           "text": "spoke",
           "strongs": "G2980",
           "lemma": "λαλέω",
-          "translit": "lelalēken"
+          "translit": "lelalēken",
+          "parse": "Verb - Perfect Indicative Active - 3rd Person Singular"
         },
         {
           "text": "to",
@@ -3900,25 +4157,29 @@
           "text": "we",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": "oidamen"
+          "translit": "oidamen",
+          "parse": "Verb - Perfect Indicative Active - 1st Person Plural"
         },
         {
           "text": "do",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Indicative Active - 1st Person Plural"
         },
         {
           "text": "not",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Indicative Active - 1st Person Plural"
         },
         {
           "text": "know",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Indicative Active - 1st Person Plural"
         },
         {
           "text": "where",
@@ -3942,13 +4203,15 @@
           "text": "is",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "estin"
+          "translit": "estin",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "from.",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         }
       ],
       "text": "'We know that God has spoken to Moses, but as for this man, we do not know where He is from.'"
@@ -3966,7 +4229,8 @@
           "text": "is",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "estin"
+          "translit": "estin",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "remarkable",
@@ -4002,7 +4266,8 @@
           "text": "said",
           "strongs": "G611",
           "lemma": "ἀποκρίνομαι",
-          "translit": "Apekrithē"
+          "translit": "Apekrithē",
+          "parse": "Verb - Aorist Indicative Passive - 3rd Person Singular"
         },
         {
           "text": "You",
@@ -4026,7 +4291,8 @@
           "text": "know",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": "oidate"
+          "translit": "oidate",
+          "parse": "Verb - Perfect Indicative Active - 2nd Person Plural"
         },
         {
           "text": "where",
@@ -4038,19 +4304,22 @@
           "text": "He",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "estin"
+          "translit": "estin",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "is",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "from,",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "and",
@@ -4068,13 +4337,15 @@
           "text": "He",
           "strongs": "G455",
           "lemma": "ἀνοίγω",
-          "translit": "ēnoixen"
+          "translit": "ēnoixen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "opened",
           "strongs": "G455",
           "lemma": "ἀνοίγω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "my",
@@ -4098,13 +4369,15 @@
           "text": "We",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": "oidamen"
+          "translit": "oidamen",
+          "parse": "Verb - Perfect Indicative Active - 1st Person Plural"
         },
         {
           "text": "know",
           "strongs": "G1492",
           "lemma": "εἴδω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Indicative Active - 1st Person Plural"
         },
         {
           "text": "that",
@@ -4122,25 +4395,29 @@
           "text": "does",
           "strongs": "G191",
           "lemma": "ἀκούω",
-          "translit": "akouei"
+          "translit": "akouei",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "not",
           "strongs": "G191",
           "lemma": "ἀκούω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "listen",
           "strongs": "G191",
           "lemma": "ἀκούω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "to",
           "strongs": "G191",
           "lemma": "ἀκούω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "sinners,",
@@ -4158,25 +4435,29 @@
           "text": "He",
           "strongs": "G191",
           "lemma": "ἀκούω",
-          "translit": "akouei"
+          "translit": "akouei",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "does",
           "strongs": "G191",
           "lemma": "ἀκούω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "listen",
           "strongs": "G191",
           "lemma": "ἀκούω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "to",
           "strongs": "G191",
           "lemma": "ἀκούω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "the",
@@ -4218,7 +4499,8 @@
           "text": "does",
           "strongs": "G4160",
           "lemma": "ποιέω",
-          "translit": "poiē"
+          "translit": "poiē",
+          "parse": "Verb - Present Subjunctive Active - 3rd Person Singular"
         },
         {
           "text": "His",
@@ -4266,19 +4548,22 @@
           "text": "heard",
           "strongs": "G191",
           "lemma": "ἀκούω",
-          "translit": "ēkousthē"
+          "translit": "ēkousthē",
+          "parse": "Verb - Aorist Indicative Passive - 3rd Person Singular"
         },
         {
           "text": "of",
           "strongs": "G191",
           "lemma": "ἀκούω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Passive - 3rd Person Singular"
         },
         {
           "text": "opening",
           "strongs": "G455",
           "lemma": "ἀνοίγω",
-          "translit": "ēneōxen"
+          "translit": "ēneōxen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "the",
@@ -4296,25 +4581,29 @@
           "text": "of",
           "strongs": "G1080",
           "lemma": "γεννάω",
-          "translit": "gegennēmenou"
+          "translit": "gegennēmenou",
+          "parse": "Verb - Perfect Participle Middle or Passive - Genitive Masculine Singular"
         },
         {
           "text": "a",
           "strongs": "G1080",
           "lemma": "γεννάω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Participle Middle or Passive - Genitive Masculine Singular"
         },
         {
           "text": "man",
           "strongs": "G1080",
           "lemma": "γεννάω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Participle Middle or Passive - Genitive Masculine Singular"
         },
         {
           "text": "born",
           "strongs": "G1080",
           "lemma": "γεννάω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Participle Middle or Passive - Genitive Masculine Singular"
         },
         {
           "text": "blind.",
@@ -4350,7 +4639,8 @@
           "text": "were",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "ēn"
+          "translit": "ēn",
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Singular"
         },
         {
           "text": "not",
@@ -4374,19 +4664,22 @@
           "text": "He",
           "strongs": "G1410",
           "lemma": "δύναμαι",
-          "translit": "ēdynato"
+          "translit": "ēdynato",
+          "parse": "Verb - Imperfect Indicative Middle or Passive - 3rd Person Singular"
         },
         {
           "text": "could",
           "strongs": "G1410",
           "lemma": "δύναμαι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Imperfect Indicative Middle or Passive - 3rd Person Singular"
         },
         {
           "text": "do",
           "strongs": "G4160",
           "lemma": "ποιέω",
-          "translit": "poiein"
+          "translit": "poiein",
+          "parse": "Verb - Present Infinitive Active"
         },
         {
           "text": "no",
@@ -4416,13 +4709,15 @@
           "text": "They",
           "strongs": "G611",
           "lemma": "ἀποκρίνομαι",
-          "translit": "Apekrithēsan"
+          "translit": "Apekrithēsan",
+          "parse": "Verb - Aorist Indicative Passive - 3rd Person Plural"
         },
         {
           "text": "replied",
           "strongs": "G611",
           "lemma": "ἀποκρίνομαι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Passive - 3rd Person Plural"
         },
         {
           "text": "“You",
@@ -4434,13 +4729,15 @@
           "text": "were",
           "strongs": "G1080",
           "lemma": "γεννάω",
-          "translit": "egennēthēs"
+          "translit": "egennēthēs",
+          "parse": "Verb - Aorist Indicative Passive - 2nd Person Singular"
         },
         {
           "text": "born",
           "strongs": "G1080",
           "lemma": "γεννάω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Passive - 2nd Person Singular"
         },
         {
           "text": "in",
@@ -4476,13 +4773,15 @@
           "text": "are",
           "strongs": "G1321",
           "lemma": "διδάσκω",
-          "translit": "didaskeis"
+          "translit": "didaskeis",
+          "parse": "Verb - Present Indicative Active - 2nd Person Singular"
         },
         {
           "text": "instructing",
           "strongs": "G1321",
           "lemma": "διδάσκω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 2nd Person Singular"
         },
         {
           "text": "us",
@@ -4506,13 +4805,15 @@
           "text": "they",
           "strongs": "G1544",
           "lemma": "ἐκβάλλω",
-          "translit": "exebalon"
+          "translit": "exebalon",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "threw",
           "strongs": "G1544",
           "lemma": "ἐκβάλλω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "him",
@@ -4548,7 +4849,8 @@
           "text": "heard",
           "strongs": "G191",
           "lemma": "ἀκούω",
-          "translit": "Ēkousen"
+          "translit": "Ēkousen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "that",
@@ -4560,19 +4862,22 @@
           "text": "they",
           "strongs": "G1544",
           "lemma": "ἐκβάλλω",
-          "translit": "exebalon"
+          "translit": "exebalon",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "had",
           "strongs": "G1544",
           "lemma": "ἐκβάλλω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "thrown",
           "strongs": "G1544",
           "lemma": "ἐκβάλλω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "him",
@@ -4590,13 +4895,15 @@
           "text": "He",
           "strongs": "G2147",
           "lemma": "εὑρίσκω",
-          "translit": "heurōn"
+          "translit": "heurōn",
+          "parse": "Verb - Aorist Participle Active - Nominative Masculine Singular"
         },
         {
           "text": "found",
           "strongs": "G2147",
           "lemma": "εὑρίσκω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Participle Active - Nominative Masculine Singular"
         },
         {
           "text": "the",
@@ -4614,13 +4921,15 @@
           "text": "and",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "eipen"
+          "translit": "eipen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "said,",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "“Do",
@@ -4638,7 +4947,8 @@
           "text": "believe",
           "strongs": "G4100",
           "lemma": "πιστεύω",
-          "translit": "pisteueis"
+          "translit": "pisteueis",
+          "parse": "Verb - Present Indicative Active - 2nd Person Singular"
         },
         {
           "text": "in",
@@ -4692,13 +5002,15 @@
           "text": "is",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "estin"
+          "translit": "estin",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "He,",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "Sir",
@@ -4722,7 +5034,8 @@
           "text": "replied",
           "strongs": "G611",
           "lemma": "ἀποκρίνομαι",
-          "translit": "Apekrithē"
+          "translit": "Apekrithē",
+          "parse": "Verb - Aorist Indicative Passive - 3rd Person Singular"
         },
         {
           "text": "“Tell",
@@ -4752,19 +5065,22 @@
           "text": "I",
           "strongs": "G4100",
           "lemma": "πιστεύω",
-          "translit": "pisteusō"
+          "translit": "pisteusō",
+          "parse": "Verb - Aorist Subjunctive Active - 1st Person Singular"
         },
         {
           "text": "may",
           "strongs": "G4100",
           "lemma": "πιστεύω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Subjunctive Active - 1st Person Singular"
         },
         {
           "text": "believe",
           "strongs": "G4100",
           "lemma": "πιστεύω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Subjunctive Active - 1st Person Singular"
         },
         {
           "text": "in",
@@ -4788,25 +5104,29 @@
           "text": "“You",
           "strongs": "G3708",
           "lemma": "ὁράω",
-          "translit": "heōrakas"
+          "translit": "heōrakas",
+          "parse": "Verb - Perfect Indicative Active - 2nd Person Singular"
         },
         {
           "text": "have",
           "strongs": "G3708",
           "lemma": "ὁράω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Indicative Active - 2nd Person Singular"
         },
         {
           "text": "already",
           "strongs": "G3708",
           "lemma": "ὁράω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Indicative Active - 2nd Person Singular"
         },
         {
           "text": "seen",
           "strongs": "G3708",
           "lemma": "ὁράω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Perfect Indicative Active - 2nd Person Singular"
         },
         {
           "text": "Him,",
@@ -4824,7 +5144,8 @@
           "text": "answered",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "Eipen"
+          "translit": "Eipen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "“He",
@@ -4836,7 +5157,8 @@
           "text": "is",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "estin"
+          "translit": "estin",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         },
         {
           "text": "the",
@@ -4854,7 +5176,8 @@
           "text": "speaking",
           "strongs": "G2980",
           "lemma": "λαλέω",
-          "translit": "lalōn"
+          "translit": "lalōn",
+          "parse": "Verb - Present Participle Active - Nominative Masculine Singular"
         },
         {
           "text": "with",
@@ -4884,25 +5207,29 @@
           "text": "I",
           "strongs": "G4100",
           "lemma": "πιστεύω",
-          "translit": "Pisteuō"
+          "translit": "Pisteuō",
+          "parse": "Verb - Present Indicative Active - 1st Person Singular"
         },
         {
           "text": "believe,",
           "strongs": "G4100",
           "lemma": "πιστεύω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 1st Person Singular"
         },
         {
           "text": "he",
           "strongs": "G5346",
           "lemma": "φημί",
-          "translit": "ephē"
+          "translit": "ephē",
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Singular"
         },
         {
           "text": "said.",
           "strongs": "G5346",
           "lemma": "φημί",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Imperfect Indicative Active - 3rd Person Singular"
         },
         {
           "text": "And",
@@ -4914,13 +5241,15 @@
           "text": "he",
           "strongs": "G4352",
           "lemma": "προσκυνέω",
-          "translit": "prosekynēsen"
+          "translit": "prosekynēsen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "worshiped",
           "strongs": "G4352",
           "lemma": "προσκυνέω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "Jesus.",
@@ -4950,7 +5279,8 @@
           "text": "declared,",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "eipen"
+          "translit": "eipen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "“For",
@@ -4974,13 +5304,15 @@
           "text": "have",
           "strongs": "G2064",
           "lemma": "ἔρχομαι",
-          "translit": "ēlthon"
+          "translit": "ēlthon",
+          "parse": "Verb - Aorist Indicative Active - 1st Person Singular"
         },
         {
           "text": "come",
           "strongs": "G2064",
           "lemma": "ἔρχομαι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 1st Person Singular"
         },
         {
           "text": "into",
@@ -5016,25 +5348,29 @@
           "text": "the",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": "blepontes"
+          "translit": "blepontes",
+          "parse": "Verb - Present Participle Active - Nominative Masculine Plural"
         },
         {
           "text": "blind",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Participle Active - Nominative Masculine Plural"
         },
         {
           "text": "may",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": "blepōsin"
+          "translit": "blepōsin",
+          "parse": "Verb - Present Subjunctive Active - 3rd Person Plural"
         },
         {
           "text": "see",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Subjunctive Active - 3rd Person Plural"
         },
         {
           "text": "and",
@@ -5058,19 +5394,22 @@
           "text": "see",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": "blepontes"
+          "translit": "blepontes",
+          "parse": "Verb - Present Participle Active - Nominative Masculine Plural"
         },
         {
           "text": "may",
           "strongs": "G1096",
           "lemma": "γίνομαι",
-          "translit": "genōntai"
+          "translit": "genōntai",
+          "parse": "Verb - Aorist Subjunctive Middle - 3rd Person Plural"
         },
         {
           "text": "become",
           "strongs": "G1096",
           "lemma": "γίνομαι",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Subjunctive Middle - 3rd Person Plural"
         },
         {
           "text": "blind.”",
@@ -5118,7 +5457,8 @@
           "text": "were",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "ontes"
+          "translit": "ontes",
+          "parse": "Verb - Present Participle Active - Nominative Masculine Plural"
         },
         {
           "text": "with",
@@ -5136,7 +5476,8 @@
           "text": "heard",
           "strongs": "G191",
           "lemma": "ἀκούω",
-          "translit": "Ēkousan"
+          "translit": "Ēkousan",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "this,",
@@ -5154,13 +5495,15 @@
           "text": "they",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "eipon"
+          "translit": "eipon",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "asked",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Plural"
         },
         {
           "text": "Him,",
@@ -5172,7 +5515,8 @@
           "text": "“Are",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "esmen"
+          "translit": "esmen",
+          "parse": "Verb - Present Indicative Active - 1st Person Plural"
         },
         {
           "text": "we",
@@ -5214,13 +5558,15 @@
           "text": "you",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": "ēte"
+          "translit": "ēte",
+          "parse": "Verb - Imperfect Indicative Active - 2nd Person Plural"
         },
         {
           "text": "were",
           "strongs": "G1510",
           "lemma": "εἰμί",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Imperfect Indicative Active - 2nd Person Plural"
         },
         {
           "text": "blind,",
@@ -5238,31 +5584,36 @@
           "text": "replied",
           "strongs": "G2036",
           "lemma": "ἔπω",
-          "translit": "Eipen"
+          "translit": "Eipen",
+          "parse": "Verb - Aorist Indicative Active - 3rd Person Singular"
         },
         {
           "text": "“you",
           "strongs": "G2192",
           "lemma": "ἔχω",
-          "translit": "eichete"
+          "translit": "eichete",
+          "parse": "Verb - Imperfect Indicative Active - 2nd Person Plural"
         },
         {
           "text": "would",
           "strongs": "G2192",
           "lemma": "ἔχω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Imperfect Indicative Active - 2nd Person Plural"
         },
         {
           "text": "not",
           "strongs": "G2192",
           "lemma": "ἔχω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Imperfect Indicative Active - 2nd Person Plural"
         },
         {
           "text": "be",
           "strongs": "G2192",
           "lemma": "ἔχω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Imperfect Indicative Active - 2nd Person Plural"
         },
         {
           "text": "guilty",
@@ -5298,31 +5649,36 @@
           "text": "you",
           "strongs": "G3004",
           "lemma": "λέγω",
-          "translit": "legete"
+          "translit": "legete",
+          "parse": "Verb - Present Indicative Active - 2nd Person Plural"
         },
         {
           "text": "claim",
           "strongs": "G3004",
           "lemma": "λέγω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 2nd Person Plural"
         },
         {
           "text": "you",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": "Blepomen"
+          "translit": "Blepomen",
+          "parse": "Verb - Present Indicative Active - 1st Person Plural"
         },
         {
           "text": "can",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 1st Person Plural"
         },
         {
           "text": "see,",
           "strongs": "G991",
           "lemma": "βλέπω",
-          "translit": null
+          "translit": null,
+          "parse": "Verb - Present Indicative Active - 1st Person Plural"
         },
         {
           "text": "your",
@@ -5340,7 +5696,8 @@
           "text": "remains.",
           "strongs": "G3306",
           "lemma": "μένω",
-          "translit": "menei"
+          "translit": "menei",
+          "parse": "Verb - Present Indicative Active - 3rd Person Singular"
         }
       ],
       "text": "Jesus said to them, 'If you were blind, you would have no sin; but since you say, 'We see,' your sin remains."

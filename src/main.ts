@@ -51,18 +51,19 @@ function currentSlug(): string {
 
 // ── Highlight mode ────────────────────────────────────────────────────────────
 
-type HighlightMode = 'off' | 'all' | 'varied';
+type HighlightMode = 'off' | 'all' | 'varied' | 'imperative';
 const MODE_KEY = 'highlight-mode';
 const MODES: { value: HighlightMode; label: string }[] = [
-  { value: 'off', label: 'Highlights: off' },
-  { value: 'all', label: 'Highlights: all words' },
-  { value: 'varied', label: 'Highlights: hidden repetition' },
+  { value: 'off', label: 'Off' },
+  { value: 'all', label: 'All words' },
+  { value: 'varied', label: 'Hidden repetition' },
+  { value: 'imperative', label: 'Imperatives' },
 ];
 
 function loadMode(): HighlightMode {
   try {
     const m = localStorage.getItem(MODE_KEY);
-    if (m === 'off' || m === 'all' || m === 'varied') return m;
+    if (m === 'off' || m === 'all' || m === 'varied' || m === 'imperative') return m;
   } catch { /* storage unavailable */ }
   return 'all';
 }
@@ -72,16 +73,33 @@ function applyMode(mode: HighlightMode): void {
   try { localStorage.setItem(MODE_KEY, mode); } catch { /* storage unavailable */ }
 }
 
-function buildModeSelect(): HTMLSelectElement {
-  const select = document.createElement('select');
-  select.className = 'nav-select nav-mode';
-  select.setAttribute('aria-label', 'Highlight mode');
-  select.title = 'Hidden repetition: one Greek word translated by different English words';
-  const current = loadMode();
-  for (const m of MODES) select.add(new Option(m.label, m.value, false, m.value === current));
+const MODE_HINTS: Record<HighlightMode, string> = {
+  off: 'No highlighting',
+  all: 'Every word with a lexicon entry, one color per Greek word',
+  varied: 'Hidden repetition: one Greek word translated by different English words',
+  imperative: 'Greek imperative-mood verbs (commands)',
+};
+
+function buildModeButton(): HTMLButtonElement {
+  const btn = document.createElement('button');
+  btn.className = 'nav-select nav-mode';
+  let current = loadMode();
+  const show = () => {
+    const label = MODES.find(m => m.value === current)!.label;
+    btn.textContent = label;
+    btn.title = `${MODE_HINTS[current]} (click to cycle)`;
+    btn.setAttribute('aria-label', `Highlight mode: ${label}. Click for next mode.`);
+    btn.dataset.mode = current;
+  };
   applyMode(current);
-  select.addEventListener('change', () => applyMode(select.value as HighlightMode));
-  return select;
+  show();
+  btn.addEventListener('click', () => {
+    const i = MODES.findIndex(m => m.value === current);
+    current = MODES[(i + 1) % MODES.length].value;
+    applyMode(current);
+    show();
+  });
+  return btn;
 }
 
 function mountChapterNav(slug: string): void {
@@ -120,7 +138,7 @@ function mountChapterNav(slug: string): void {
   next.disabled = idx >= CHAPTERS.length - 1;
   next.addEventListener('click', () => go(CHAPTERS[idx + 1].slug));
 
-  nav.append(prev, bookSelect, chapterSelect, next, buildModeSelect());
+  nav.append(prev, bookSelect, chapterSelect, next, buildModeButton());
   document.body.appendChild(nav);
 }
 

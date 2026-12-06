@@ -1,4 +1,4 @@
-import type { Chapter, LexiconData, LexiconEntry } from './types';
+import type { Chapter, LexiconData } from './types';
 import type { Minimap } from './minimap';
 import { FUNCTION_WORDS } from './functionwords';
 
@@ -28,16 +28,6 @@ function formatDef(raw: string): string {
   s = s.replace(/\(([^()]{2,120})\)/g, '<span class="lex-cite">($1)</span>');
 
   return s;
-}
-
-function extractGloss(def: string): string {
-  const m = def.match(/\b1\s+(.{4,})/);
-  if (!m) return def.slice(0, 55).trim();
-  return m[1]
-    .replace(/\(.*$/, '')
-    .slice(0, 55)
-    .trim()
-    .replace(/[,.]$/, '');
 }
 
 function dominantEnglish(lemma: string, chapter: Chapter): string {
@@ -88,21 +78,19 @@ export function renderWordList(
   const entries: {
     lemma: string; english: string; translit: string;
     gloss: string; count: number; inKittel: boolean;
-    entry: LexiconEntry;
   }[] = [];
 
   for (const [lemma, count] of counts) {
-    const def = lex.defs[lemma];
-    if (!def) continue;
+    const def = lex.index[lemma];
+    if (!def?.b) continue;
     if (!hasContent.get(lemma)) continue;
     entries.push({
       lemma,
       english: dominantEnglish(lemma, chapter),
-      translit: def.translit,
-      gloss: extractGloss(def.def),
+      translit: def.t,
+      gloss: def.g,
       count,
-      inKittel: lex.kittel.has(lemma),
-      entry: def,
+      inKittel: Boolean(def.k),
     });
   }
 
@@ -186,9 +174,13 @@ export function renderWordList(
       .forEach(el => el.classList.remove('wl-item--selected'));
   }
 
-  function buildDefHtml(lemma: string, english: string, entry: LexiconEntry, inKittel: boolean): string {
-    const defHtml = entry.def ? formatDef(entry.def) : '<em>no definition available</em>';
-    const kittelText = lex.kittelDefs[lemma];
+  function buildDefHtml(
+    lemma: string, english: string, translit: string, inKittel: boolean,
+    full: { bdag?: string; kittel?: string } | null,
+  ): string {
+    const defHtml = !full ? '<em>loading…</em>'
+      : full.bdag ? formatDef(full.bdag) : '<em>no definition available</em>';
+    const kittelText = full?.kittel;
     const kittelHtml = kittelText
       ? kittelText.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
       : '';
@@ -196,7 +188,7 @@ export function renderWordList(
       <div class="lex-header">
         <span class="lex-english">${english || lemma}</span>
         <span class="lex-lemma-small">${lemma}</span>
-        <span class="lex-translit">${entry.translit}</span>
+        <span class="lex-translit">${translit}</span>
       </div>
       <div class="lex-badges">
         ${inKittel ? '<span class="badge badge-kittel">Kittel</span>' : ''}
@@ -207,7 +199,7 @@ export function renderWordList(
     `;
   }
 
-  function selectEntry(lemma: string, english: string, entry: LexiconEntry, inKittel: boolean, li: HTMLElement): void {
+  function selectEntry(lemma: string, english: string, translit: string, inKittel: boolean, li: HTMLElement): void {
     if (selectedLemma === lemma) {
       clearSelection();
       return;
@@ -221,9 +213,15 @@ export function renderWordList(
     minimap.show(positionMap.get(lemma) ?? []);
     li.classList.add('wl-item--selected');
 
-    const html = buildDefHtml(lemma, english, entry, inKittel);
-    detailPanel.innerHTML = html;
-    bsContent.innerHTML = html;
+    const show = (full: Parameters<typeof buildDefHtml>[4]) => {
+      const html = buildDefHtml(lemma, english, translit, inKittel, full);
+      detailPanel.innerHTML = html;
+      bsContent.innerHTML = html;
+    };
+    show(null);
+    lex.full(lemma)
+      .then(full => { if (selectedLemma === lemma) show(full); })
+      .catch(() => { if (selectedLemma === lemma) show({ bdag: '' }); });
 
     // Desktop panel
     if (detailPanel.hidden) {
@@ -265,7 +263,7 @@ export function renderWordList(
 
     li.addEventListener('click', (e) => {
       e.stopPropagation();
-      selectEntry(entry.lemma, entry.english, entry.entry, entry.inKittel, li);
+      selectEntry(entry.lemma, entry.english, entry.translit, entry.inKittel, li);
     });
 
     list.appendChild(li);
@@ -274,6 +272,6 @@ export function renderWordList(
   return (lemma: string) => {
     const entry = entries.find(e => e.lemma === lemma);
     const li = liByLemma.get(lemma);
-    if (entry && li) selectEntry(lemma, entry.english, entry.entry, entry.inKittel, li);
+    if (entry && li) selectEntry(lemma, entry.english, entry.translit, entry.inKittel, li);
   };
 }

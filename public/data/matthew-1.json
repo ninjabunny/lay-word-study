@@ -1,0 +1,3237 @@
+{
+  "reference": {
+    "book": "Matthew",
+    "chapter": 1
+  },
+  "translation": "NASB",
+  "verses": [
+    {
+      "number": 1,
+      "tokens": [
+        {
+          "text": "This",
+          "strongs": "G976",
+          "lemma": "βίβλος",
+          "translit": "Biblos"
+        },
+        {
+          "text": "is",
+          "strongs": "G976",
+          "lemma": "βίβλος",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G976",
+          "lemma": "βίβλος",
+          "translit": null
+        },
+        {
+          "text": "record",
+          "strongs": "G976",
+          "lemma": "βίβλος",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1078",
+          "lemma": "γένεσις",
+          "translit": "geneseōs"
+        },
+        {
+          "text": "the",
+          "strongs": "G1078",
+          "lemma": "γένεσις",
+          "translit": null
+        },
+        {
+          "text": "genealogy",
+          "strongs": "G1078",
+          "lemma": "γένεσις",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": "Iēsou"
+        },
+        {
+          "text": "Jesus",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": null
+        },
+        {
+          "text": "Christ,",
+          "strongs": "G5547",
+          "lemma": "Χριστός",
+          "translit": "Christou"
+        },
+        {
+          "text": "the",
+          "strongs": "G5207",
+          "lemma": "υἱός",
+          "translit": "huiou"
+        },
+        {
+          "text": "son",
+          "strongs": "G5207",
+          "lemma": "υἱός",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1138",
+          "lemma": "Δαβίδ",
+          "translit": "Dauid"
+        },
+        {
+          "text": "David,",
+          "strongs": "G1138",
+          "lemma": "Δαβίδ",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G5207",
+          "lemma": "υἱός",
+          "translit": "huiou"
+        },
+        {
+          "text": "son",
+          "strongs": "G5207",
+          "lemma": "υἱός",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G11",
+          "lemma": "Ἀβραάμ",
+          "translit": "Abraam"
+        },
+        {
+          "text": "Abraham:",
+          "strongs": "G11",
+          "lemma": "Ἀβραάμ",
+          "translit": null
+        }
+      ],
+      "text": "The record of the genealogy of Jesus the Messiah, the son of David, the son of Abraham:"
+    },
+    {
+      "number": 2,
+      "tokens": [
+        {
+          "text": "Abraham",
+          "strongs": "G11",
+          "lemma": "Ἀβραάμ",
+          "translit": "Abraam"
+        },
+        {
+          "text": "was",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Isaac,",
+          "strongs": "G2464",
+          "lemma": "Ἰσαάκ",
+          "translit": "Isaak"
+        },
+        {
+          "text": "Isaac",
+          "strongs": "G2464",
+          "lemma": "Ἰσαάκ",
+          "translit": "Isaak"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Jacob,",
+          "strongs": "G2384",
+          "lemma": "Ἰακώβ",
+          "translit": "Iakōb"
+        },
+        {
+          "text": "and",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "Jacob",
+          "strongs": "G2384",
+          "lemma": "Ἰακώβ",
+          "translit": "Iakōb"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Judah",
+          "strongs": "G2455",
+          "lemma": "Ἰούδας",
+          "translit": "Ioudan"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "his",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "brothers.",
+          "strongs": "G80",
+          "lemma": "ἀδελφός",
+          "translit": "adelphous"
+        }
+      ],
+      "text": "Abraham was the father of Isaac, Isaac the father of Jacob, and Jacob the father of Judah and his brothers."
+    },
+    {
+      "number": 3,
+      "tokens": [
+        {
+          "text": "Judah",
+          "strongs": "G2455",
+          "lemma": "Ἰούδας",
+          "translit": "Ioudas"
+        },
+        {
+          "text": "was",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Perez",
+          "strongs": "G5329",
+          "lemma": "Φάρες",
+          "translit": "Phares"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "Zerah",
+          "strongs": "G2196",
+          "lemma": "Ζαρά",
+          "translit": "Zara"
+        },
+        {
+          "text": "by",
+          "strongs": "G1537",
+          "lemma": "ἐκ",
+          "translit": "ek"
+        },
+        {
+          "text": "Tamar,",
+          "strongs": "G2283",
+          "lemma": "Θάμαρ",
+          "translit": "Thamar"
+        },
+        {
+          "text": "Perez",
+          "strongs": "G5329",
+          "lemma": "Φάρες",
+          "translit": "Phares"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Hezron,",
+          "strongs": "G2074",
+          "lemma": "Ἐσρώμ",
+          "translit": "Hesrōm"
+        },
+        {
+          "text": "and",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "Hezron",
+          "strongs": "G2074",
+          "lemma": "Ἐσρώμ",
+          "translit": "Hesrōm"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Ram.",
+          "strongs": "G689",
+          "lemma": "Ἀράμ",
+          "translit": "Aram"
+        }
+      ],
+      "text": "Judah was the father of Perez and Zerah by Tamar, Perez was the father of Hezron, and Hezron the father of Ram."
+    },
+    {
+      "number": 4,
+      "tokens": [
+        {
+          "text": "Ram",
+          "strongs": "G689",
+          "lemma": "Ἀράμ",
+          "translit": "Aram"
+        },
+        {
+          "text": "was",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Amminadab,",
+          "strongs": "G284",
+          "lemma": "Ἀμιναδάβ",
+          "translit": "Aminadab"
+        },
+        {
+          "text": "Amminadab",
+          "strongs": "G284",
+          "lemma": "Ἀμιναδάβ",
+          "translit": "Aminadab"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Nahshon,",
+          "strongs": "G3476",
+          "lemma": "Ναασσών",
+          "translit": "Naassōn"
+        },
+        {
+          "text": "and",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "Nahshon",
+          "strongs": "G3476",
+          "lemma": "Ναασσών",
+          "translit": "Naassōn"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Salmon.",
+          "strongs": "G4533",
+          "lemma": "Σαλμών",
+          "translit": "Salmōn"
+        }
+      ],
+      "text": "Ram was the father of Amminadab, Amminadab the father of Nahshon, and Nahshon the father of Salmon."
+    },
+    {
+      "number": 5,
+      "tokens": [
+        {
+          "text": "Salmon",
+          "strongs": "G4533",
+          "lemma": "Σαλμών",
+          "translit": "Salmōn"
+        },
+        {
+          "text": "was",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Boaz",
+          "strongs": "G1003",
+          "lemma": "Βοόζ",
+          "translit": "Boes"
+        },
+        {
+          "text": "by",
+          "strongs": "G1537",
+          "lemma": "ἐκ",
+          "translit": "ek"
+        },
+        {
+          "text": "Rahab,",
+          "strongs": "G4477",
+          "lemma": "Ῥαχάβ",
+          "translit": "Rhachab"
+        },
+        {
+          "text": "Boaz",
+          "strongs": "G1003",
+          "lemma": "Βοόζ",
+          "translit": "Boes"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Obed",
+          "strongs": "G5601",
+          "lemma": "Ὠβήδ",
+          "translit": "Iōbēd"
+        },
+        {
+          "text": "by",
+          "strongs": "G1537",
+          "lemma": "ἐκ",
+          "translit": "ek"
+        },
+        {
+          "text": "Ruth,",
+          "strongs": "G4503",
+          "lemma": "Ῥούθ",
+          "translit": "Rhouth"
+        },
+        {
+          "text": "Obed",
+          "strongs": "G5601",
+          "lemma": "Ὠβήδ",
+          "translit": "Iōbēd"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Jesse,",
+          "strongs": "G2421",
+          "lemma": "Ἰεσσαί",
+          "translit": "Iessai"
+        }
+      ],
+      "text": "Salmon was the father of Boaz by Rahab, Boaz was the father of Obed by Ruth, and Obed the father of Jesse."
+    },
+    {
+      "number": 6,
+      "tokens": [
+        {
+          "text": "and",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "Jesse",
+          "strongs": "G2421",
+          "lemma": "Ἰεσσαί",
+          "translit": "Iessai"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "David",
+          "strongs": "G1138",
+          "lemma": "Δαβίδ",
+          "translit": "Dauid"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "ton"
+        },
+        {
+          "text": "king.",
+          "strongs": "G935",
+          "lemma": "βασιλεύς",
+          "translit": "basilea"
+        },
+        {
+          "text": "Next:",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "David",
+          "strongs": "G1138",
+          "lemma": "Δαβίδ",
+          "translit": "Dauid"
+        },
+        {
+          "text": "was",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Solomon",
+          "strongs": "G4672",
+          "lemma": "Σολομών",
+          "translit": "Solomōna"
+        },
+        {
+          "text": "by",
+          "strongs": "G1537",
+          "lemma": "ἐκ",
+          "translit": "ek"
+        },
+        {
+          "text": "Uriah’s",
+          "strongs": "G3774",
+          "lemma": "Οὐρίας",
+          "translit": "Ouriou"
+        },
+        {
+          "text": "wife,",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēs"
+        }
+      ],
+      "text": "Jesse was the father of David the king. David was the father of Solomon by Bathsheba who had been the wife of Uriah."
+    },
+    {
+      "number": 7,
+      "tokens": [
+        {
+          "text": "Solomon",
+          "strongs": "G4672",
+          "lemma": "Σολομών",
+          "translit": "Solomōn"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Rehoboam,",
+          "strongs": "G4497",
+          "lemma": "Ῥοβοάμ",
+          "translit": "Rhoboam"
+        },
+        {
+          "text": "Rehoboam",
+          "strongs": "G4497",
+          "lemma": "Ῥοβοάμ",
+          "translit": "Rhoboam"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Abijah,",
+          "strongs": "G7",
+          "lemma": "Ἀβιά",
+          "translit": "Abia"
+        },
+        {
+          "text": "and",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "Abijah",
+          "strongs": "G7",
+          "lemma": "Ἀβιά",
+          "translit": "Abia"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Asa.",
+          "strongs": "G760",
+          "lemma": "Ἀσά",
+          "translit": "Asaph"
+        }
+      ],
+      "text": "Solomon was the father of Rehoboam, Rehoboam the father of Abijah, and Abijah the father of Asa."
+    },
+    {
+      "number": 8,
+      "tokens": [
+        {
+          "text": "Asa",
+          "strongs": "G760",
+          "lemma": "Ἀσά",
+          "translit": "Asaph"
+        },
+        {
+          "text": "was",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Jehoshaphat,",
+          "strongs": "G2498",
+          "lemma": "Ἰωσαφάτ",
+          "translit": "Iōsaphat"
+        },
+        {
+          "text": "Jehoshaphat",
+          "strongs": "G2498",
+          "lemma": "Ἰωσαφάτ",
+          "translit": "Iōsaphat"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Joram,",
+          "strongs": "G2496",
+          "lemma": "Ἰωράμ",
+          "translit": "Iōram"
+        },
+        {
+          "text": "and",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "Joram",
+          "strongs": "G2496",
+          "lemma": "Ἰωράμ",
+          "translit": "Iōram"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Uzziah.",
+          "strongs": "G3604",
+          "lemma": "Ὀζίας",
+          "translit": "Ozian"
+        }
+      ],
+      "text": "Asa was the father of Jehoshaphat, Jehoshaphat the father of Joram, and Joram the father of Uzziah."
+    },
+    {
+      "number": 9,
+      "tokens": [
+        {
+          "text": "Uzziah",
+          "strongs": "G3604",
+          "lemma": "Ὀζίας",
+          "translit": "Ozias"
+        },
+        {
+          "text": "was",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Jotham,",
+          "strongs": "G2488",
+          "lemma": "Ἰωάθαμ",
+          "translit": "Iōatham"
+        },
+        {
+          "text": "Jotham",
+          "strongs": "G2488",
+          "lemma": "Ἰωάθαμ",
+          "translit": "Iōatham"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Ahaz,",
+          "strongs": "G881",
+          "lemma": "Ἀχάζ",
+          "translit": "Achaz"
+        },
+        {
+          "text": "and",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "Ahaz",
+          "strongs": "G881",
+          "lemma": "Ἀχάζ",
+          "translit": "Achaz"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Hezekiah.",
+          "strongs": "G1478",
+          "lemma": "Ἐζεκίας",
+          "translit": "Hezekian"
+        }
+      ],
+      "text": "Uzziah was the father of Jotham, Jotham the father of Ahaz, and Ahaz the father of Hezekiah."
+    },
+    {
+      "number": 10,
+      "tokens": [
+        {
+          "text": "Hezekiah",
+          "strongs": "G1478",
+          "lemma": "Ἐζεκίας",
+          "translit": "Hezekias"
+        },
+        {
+          "text": "was",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Manasseh,",
+          "strongs": "G3128",
+          "lemma": "Μανασσῆς",
+          "translit": "Manassē"
+        },
+        {
+          "text": "Manasseh",
+          "strongs": "G3128",
+          "lemma": "Μανασσῆς",
+          "translit": "Manassēs"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Amos,",
+          "strongs": "G301",
+          "lemma": "Ἀμώς",
+          "translit": "Amōs"
+        },
+        {
+          "text": "Amos",
+          "strongs": "G301",
+          "lemma": "Ἀμώς",
+          "translit": "Amōs"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Josiah,",
+          "strongs": "G2502",
+          "lemma": "Ἰωσίας",
+          "translit": "Iōsian"
+        }
+      ],
+      "text": "Hezekiah was the father of Manasseh, Manasseh the father of Amon, and Amon the father of Josiah."
+    },
+    {
+      "number": 11,
+      "tokens": [
+        {
+          "text": "and",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "Josiah",
+          "strongs": "G2502",
+          "lemma": "Ἰωσίας",
+          "translit": "Iōsias"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Jeconiah",
+          "strongs": "G2423",
+          "lemma": "Ἰεχονίας",
+          "translit": "Iechonian"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "his",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "brothers",
+          "strongs": "G80",
+          "lemma": "ἀδελφός",
+          "translit": "adelphous"
+        },
+        {
+          "text": "at",
+          "strongs": "G1909",
+          "lemma": "ἐπί",
+          "translit": "epi"
+        },
+        {
+          "text": "the",
+          "strongs": "G1909",
+          "lemma": "ἐπί",
+          "translit": null
+        },
+        {
+          "text": "time",
+          "strongs": "G1909",
+          "lemma": "ἐπί",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēs"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "exile",
+          "strongs": "G3350",
+          "lemma": "μετοικεσία",
+          "translit": "metoikesias"
+        },
+        {
+          "text": "to",
+          "strongs": "G897",
+          "lemma": "Βαβυλών",
+          "translit": "Babylōnos"
+        },
+        {
+          "text": "Babylon.",
+          "strongs": "G897",
+          "lemma": "Βαβυλών",
+          "translit": null
+        }
+      ],
+      "text": "Josiah became the father of Jeconiah and his brothers, at the time of the deportation to Babylon."
+    },
+    {
+      "number": 12,
+      "tokens": [
+        {
+          "text": "After",
+          "strongs": "G3326",
+          "lemma": "μετά",
+          "translit": "Meta"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēn"
+        },
+        {
+          "text": "exile",
+          "strongs": "G3350",
+          "lemma": "μετοικεσία",
+          "translit": "metoikesian"
+        },
+        {
+          "text": "to",
+          "strongs": "G897",
+          "lemma": "Βαβυλών",
+          "translit": "Babylōnos"
+        },
+        {
+          "text": "Babylon:",
+          "strongs": "G897",
+          "lemma": "Βαβυλών",
+          "translit": null
+        },
+        {
+          "text": "Jeconiah",
+          "strongs": "G2423",
+          "lemma": "Ἰεχονίας",
+          "translit": "Iechonias"
+        },
+        {
+          "text": "was",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Shealtiel,",
+          "strongs": "G4528",
+          "lemma": "Σαλαθιήλ",
+          "translit": "Salathiēl"
+        },
+        {
+          "text": "Shealtiel",
+          "strongs": "G4528",
+          "lemma": "Σαλαθιήλ",
+          "translit": "Salathiēl"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Zerubbabel,",
+          "strongs": "G2216",
+          "lemma": "Ζοροβάβελ",
+          "translit": "Zorobabel"
+        }
+      ],
+      "text": "After the deportation to Babylon: Jeconiah became the father of Shealtiel, and Shealtiel the father of Zerubbabel."
+    },
+    {
+      "number": 13,
+      "tokens": [
+        {
+          "text": "Zerubbabel",
+          "strongs": "G2216",
+          "lemma": "Ζοροβάβελ",
+          "translit": "Zorobabel"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Abiud,",
+          "strongs": "G10",
+          "lemma": "Ἀβιούδ",
+          "translit": "Abioud"
+        },
+        {
+          "text": "Abiud",
+          "strongs": "G10",
+          "lemma": "Ἀβιούδ",
+          "translit": "Abioud"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Eliakim,",
+          "strongs": "G1662",
+          "lemma": "Ἐλιακείμ",
+          "translit": "Eliakim"
+        },
+        {
+          "text": "and",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "Eliakim",
+          "strongs": "G1662",
+          "lemma": "Ἐλιακείμ",
+          "translit": "Eliakim"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Azor.",
+          "strongs": "G107",
+          "lemma": "Ἀζώρ",
+          "translit": "Azōr"
+        }
+      ],
+      "text": "Zerubbabel was the father of Abihud, Abihud the father of Eliakim, and Eliakim the father of Azor."
+    },
+    {
+      "number": 14,
+      "tokens": [
+        {
+          "text": "Azor",
+          "strongs": "G107",
+          "lemma": "Ἀζώρ",
+          "translit": "Azōr"
+        },
+        {
+          "text": "was",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Zadok,",
+          "strongs": "G4524",
+          "lemma": "Σαδώκ",
+          "translit": "Sadōk"
+        },
+        {
+          "text": "Zadok",
+          "strongs": "G4524",
+          "lemma": "Σαδώκ",
+          "translit": "Sadōk"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Achim,",
+          "strongs": "G885",
+          "lemma": "Ἀχείμ",
+          "translit": "Achim"
+        },
+        {
+          "text": "and",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "Achim",
+          "strongs": "G885",
+          "lemma": "Ἀχείμ",
+          "translit": "Achim"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Eliud.",
+          "strongs": "G1664",
+          "lemma": "Ἐλιούδ",
+          "translit": "Elioud"
+        }
+      ],
+      "text": "Azor was the father of Zadok, Zadok the father of Achim, and Achim the father of Eliud."
+    },
+    {
+      "number": 15,
+      "tokens": [
+        {
+          "text": "Eliud",
+          "strongs": "G1664",
+          "lemma": "Ἐλιούδ",
+          "translit": "Elioud"
+        },
+        {
+          "text": "was",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Eleazar,",
+          "strongs": "G1648",
+          "lemma": "Ἐλεάζαρ",
+          "translit": "Eleazar"
+        },
+        {
+          "text": "Eleazar",
+          "strongs": "G1648",
+          "lemma": "Ἐλεάζαρ",
+          "translit": "Eleazar"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Matthan,",
+          "strongs": "G3157",
+          "lemma": "Ματθάν",
+          "translit": "Matthan"
+        },
+        {
+          "text": "Matthan",
+          "strongs": "G3157",
+          "lemma": "Ματθάν",
+          "translit": "Matthan"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Jacob,",
+          "strongs": "G2384",
+          "lemma": "Ἰακώβ",
+          "translit": "Iakōb"
+        }
+      ],
+      "text": "Eliud was the father of Eleazar, Eleazar the father of Matthan, and Matthan the father of Jacob."
+    },
+    {
+      "number": 16,
+      "tokens": [
+        {
+          "text": "and",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "Jacob",
+          "strongs": "G2384",
+          "lemma": "Ἰακώβ",
+          "translit": "Iakōb"
+        },
+        {
+          "text": "the",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēsen"
+        },
+        {
+          "text": "father",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Joseph,",
+          "strongs": "G2501",
+          "lemma": "Ἰωσήφ",
+          "translit": "Iōsēph"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "ton"
+        },
+        {
+          "text": "husband",
+          "strongs": "G435",
+          "lemma": "ἀνήρ",
+          "translit": "andra"
+        },
+        {
+          "text": "of",
+          "strongs": "G3137",
+          "lemma": "Μαρία",
+          "translit": "Marias"
+        },
+        {
+          "text": "Mary,",
+          "strongs": "G3137",
+          "lemma": "Μαρία",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1537",
+          "lemma": "ἐκ",
+          "translit": "ex"
+        },
+        {
+          "text": "whom",
+          "strongs": "G3739",
+          "lemma": "ὅς",
+          "translit": "hēs"
+        },
+        {
+          "text": "was",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēthē"
+        },
+        {
+          "text": "born",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "Jesus,",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": "Iēsous"
+        },
+        {
+          "text": "who",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "ho"
+        },
+        {
+          "text": "is",
+          "strongs": "G3004",
+          "lemma": "λέγω",
+          "translit": "legomenos"
+        },
+        {
+          "text": "called",
+          "strongs": "G3004",
+          "lemma": "λέγω",
+          "translit": null
+        },
+        {
+          "text": "Christ.",
+          "strongs": "G5547",
+          "lemma": "Χριστός",
+          "translit": "Christos"
+        }
+      ],
+      "text": "Jacob was the father of Joseph the husband of Mary, by whom Jesus was born, who is called the Messiah."
+    },
+    {
+      "number": 17,
+      "tokens": [
+        {
+          "text": "In",
+          "strongs": "G3956",
+          "lemma": "πᾶς",
+          "translit": "Pasai"
+        },
+        {
+          "text": "all,",
+          "strongs": "G3956",
+          "lemma": "πᾶς",
+          "translit": null
+        },
+        {
+          "text": "then,",
+          "strongs": "G3767",
+          "lemma": "οὖν",
+          "translit": "oun"
+        },
+        {
+          "text": "there",
+          "strongs": "G1180",
+          "lemma": "δεκατέσσαρες",
+          "translit": "dekatessares"
+        },
+        {
+          "text": "were",
+          "strongs": "G1180",
+          "lemma": "δεκατέσσαρες",
+          "translit": null
+        },
+        {
+          "text": "fourteen",
+          "strongs": "G1180",
+          "lemma": "δεκατέσσαρες",
+          "translit": null
+        },
+        {
+          "text": "generations",
+          "strongs": "G1074",
+          "lemma": "γενεά",
+          "translit": "geneai"
+        },
+        {
+          "text": "from",
+          "strongs": "G575",
+          "lemma": "ἀπό",
+          "translit": "apo"
+        },
+        {
+          "text": "Abraham",
+          "strongs": "G11",
+          "lemma": "Ἀβραάμ",
+          "translit": "Abraam"
+        },
+        {
+          "text": "to",
+          "strongs": "G2193",
+          "lemma": "ἕως",
+          "translit": "heōs"
+        },
+        {
+          "text": "David,",
+          "strongs": "G1138",
+          "lemma": "Δαβίδ",
+          "translit": "Dauid"
+        },
+        {
+          "text": "fourteen",
+          "strongs": "G1180",
+          "lemma": "δεκατέσσαρες",
+          "translit": "dekatessares"
+        },
+        {
+          "text": "from",
+          "strongs": "G575",
+          "lemma": "ἀπό",
+          "translit": "apo"
+        },
+        {
+          "text": "David",
+          "strongs": "G1138",
+          "lemma": "Δαβίδ",
+          "translit": "Dauid"
+        },
+        {
+          "text": "to",
+          "strongs": "G2193",
+          "lemma": "ἕως",
+          "translit": "heōs"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēs"
+        },
+        {
+          "text": "exile",
+          "strongs": "G3350",
+          "lemma": "μετοικεσία",
+          "translit": "metoikesias"
+        },
+        {
+          "text": "to",
+          "strongs": "G897",
+          "lemma": "Βαβυλών",
+          "translit": "Babylōnos"
+        },
+        {
+          "text": "Babylon,",
+          "strongs": "G897",
+          "lemma": "Βαβυλών",
+          "translit": null
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "fourteen",
+          "strongs": "G1180",
+          "lemma": "δεκατέσσαρες",
+          "translit": "dekatessares"
+        },
+        {
+          "text": "from",
+          "strongs": "G575",
+          "lemma": "ἀπό",
+          "translit": "apo"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēs"
+        },
+        {
+          "text": "exile",
+          "strongs": "G3350",
+          "lemma": "μετοικεσία",
+          "translit": "metoikesias"
+        },
+        {
+          "text": "to",
+          "strongs": "G2193",
+          "lemma": "ἕως",
+          "translit": "heōs"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tou"
+        },
+        {
+          "text": "Christ.",
+          "strongs": "G5547",
+          "lemma": "Χριστός",
+          "translit": "Christou"
+        }
+      ],
+      "text": "So all the generations from Abraham to David are fourteen generations; from David to the deportation to Babylon, fourteen generations; and from the deportation to Babylon to the Messiah, fourteen generations."
+    },
+    {
+      "number": 18,
+      "tokens": [
+        {
+          "text": "This",
+          "strongs": "G3779",
+          "lemma": "οὕτω",
+          "translit": "houtōs"
+        },
+        {
+          "text": "is",
+          "strongs": "G3779",
+          "lemma": "οὕτω",
+          "translit": null
+        },
+        {
+          "text": "how",
+          "strongs": "G3779",
+          "lemma": "οὕτω",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "hē"
+        },
+        {
+          "text": "birth",
+          "strongs": "G1078",
+          "lemma": "γένεσις",
+          "translit": "genesis"
+        },
+        {
+          "text": "of",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": "Iēsou"
+        },
+        {
+          "text": "Jesus",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": null
+        },
+        {
+          "text": "Christ",
+          "strongs": "G5547",
+          "lemma": "Χριστός",
+          "translit": "Christou"
+        },
+        {
+          "text": "came",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "ēn"
+        },
+        {
+          "text": "about",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "mother",
+          "strongs": "G3384",
+          "lemma": "μήτηρ",
+          "translit": "mētros"
+        },
+        {
+          "text": "Mary",
+          "strongs": "G3137",
+          "lemma": "Μαρία",
+          "translit": "Marias"
+        },
+        {
+          "text": "was",
+          "strongs": "G3423",
+          "lemma": "μνηστεύω",
+          "translit": "mnēsteutheisēs"
+        },
+        {
+          "text": "pledged",
+          "strongs": "G3423",
+          "lemma": "μνηστεύω",
+          "translit": null
+        },
+        {
+          "text": "in",
+          "strongs": "G3423",
+          "lemma": "μνηστεύω",
+          "translit": null
+        },
+        {
+          "text": "marriage",
+          "strongs": "G3423",
+          "lemma": "μνηστεύω",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G2501",
+          "lemma": "Ἰωσήφ",
+          "translit": "Iōsēph"
+        },
+        {
+          "text": "Joseph,",
+          "strongs": "G2501",
+          "lemma": "Ἰωσήφ",
+          "translit": null
+        },
+        {
+          "text": "but",
+          "strongs": "G2228",
+          "lemma": "ἤ",
+          "translit": "ē"
+        },
+        {
+          "text": "before",
+          "strongs": "G4250",
+          "lemma": "πρίν",
+          "translit": "prin"
+        },
+        {
+          "text": "they",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autous"
+        },
+        {
+          "text": "came",
+          "strongs": "G4905",
+          "lemma": "συνέρχομαι",
+          "translit": "synelthein"
+        },
+        {
+          "text": "together,",
+          "strongs": "G4905",
+          "lemma": "συνέρχομαι",
+          "translit": null
+        },
+        {
+          "text": "she",
+          "strongs": "G2147",
+          "lemma": "εὑρίσκω",
+          "translit": "heurethē"
+        },
+        {
+          "text": "was",
+          "strongs": "G2147",
+          "lemma": "εὑρίσκω",
+          "translit": null
+        },
+        {
+          "text": "found",
+          "strongs": "G2147",
+          "lemma": "εὑρίσκω",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G2192",
+          "lemma": "ἔχω",
+          "translit": "echousa"
+        },
+        {
+          "text": "be",
+          "strongs": "G2192",
+          "lemma": "ἔχω",
+          "translit": null
+        },
+        {
+          "text": "with",
+          "strongs": "G2192",
+          "lemma": "ἔχω",
+          "translit": null
+        },
+        {
+          "text": "Child",
+          "strongs": "G2192",
+          "lemma": "ἔχω",
+          "translit": null
+        },
+        {
+          "text": "through",
+          "strongs": "G1537",
+          "lemma": "ἐκ",
+          "translit": "ek"
+        },
+        {
+          "text": "the",
+          "strongs": "G40",
+          "lemma": "ἅγιος",
+          "translit": "hagiou"
+        },
+        {
+          "text": "Holy",
+          "strongs": "G40",
+          "lemma": "ἅγιος",
+          "translit": null
+        },
+        {
+          "text": "Spirit.",
+          "strongs": "G4151",
+          "lemma": "πνεῦμα",
+          "translit": "pneumatos"
+        }
+      ],
+      "text": "Now the birth of Jesus Christ was as follows: when His mother Mary had been betrothed to Joseph, before they came together she was found to be with child by the Holy Spirit."
+    },
+    {
+      "number": 19,
+      "tokens": [
+        {
+          "text": "Because",
+          "strongs": "G2501",
+          "lemma": "Ἰωσήφ",
+          "translit": "Iōsēph"
+        },
+        {
+          "text": "Joseph",
+          "strongs": "G2501",
+          "lemma": "Ἰωσήφ",
+          "translit": null
+        },
+        {
+          "text": "her",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autēs"
+        },
+        {
+          "text": "husband,",
+          "strongs": "G435",
+          "lemma": "ἀνήρ",
+          "translit": "anēr"
+        },
+        {
+          "text": "a",
+          "strongs": "G1342",
+          "lemma": "δίκαιος",
+          "translit": "dikaios"
+        },
+        {
+          "text": "righteous",
+          "strongs": "G1342",
+          "lemma": "δίκαιος",
+          "translit": null
+        },
+        {
+          "text": "man,",
+          "strongs": "G1342",
+          "lemma": "δίκαιος",
+          "translit": null
+        },
+        {
+          "text": "was",
+          "strongs": "G2309",
+          "lemma": "θέλω",
+          "translit": "thelōn"
+        },
+        {
+          "text": "unwilling",
+          "strongs": "G2309",
+          "lemma": "θέλω",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G1165",
+          "lemma": "δειγματίζω",
+          "translit": "deigmatisai"
+        },
+        {
+          "text": "disgrace",
+          "strongs": "G1165",
+          "lemma": "δειγματίζω",
+          "translit": null
+        },
+        {
+          "text": "her",
+          "strongs": "G1165",
+          "lemma": "δειγματίζω",
+          "translit": null
+        },
+        {
+          "text": "publicly,",
+          "strongs": "G1165",
+          "lemma": "δειγματίζω",
+          "translit": null
+        },
+        {
+          "text": "he",
+          "strongs": "G1014",
+          "lemma": "βούλομαι",
+          "translit": "eboulēthē"
+        },
+        {
+          "text": "resolved",
+          "strongs": "G1014",
+          "lemma": "βούλομαι",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G630",
+          "lemma": "ἀπολύω",
+          "translit": "apolysai"
+        },
+        {
+          "text": "divorce",
+          "strongs": "G630",
+          "lemma": "ἀπολύω",
+          "translit": null
+        },
+        {
+          "text": "her",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autēn"
+        },
+        {
+          "text": "quietly.",
+          "strongs": "G2977",
+          "lemma": "λάθρα",
+          "translit": "lathra"
+        }
+      ],
+      "text": "And Joseph her husband, being a righteous man and not wanting to disgrace her, planned to send her away secretly."
+    },
+    {
+      "number": 20,
+      "tokens": [
+        {
+          "text": "But",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "after",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "he",
+          "strongs": "G1760",
+          "lemma": "ἐνθυμέομαι",
+          "translit": "enthymēthentos"
+        },
+        {
+          "text": "had",
+          "strongs": "G1760",
+          "lemma": "ἐνθυμέομαι",
+          "translit": null
+        },
+        {
+          "text": "pondered",
+          "strongs": "G1760",
+          "lemma": "ἐνθυμέομαι",
+          "translit": null
+        },
+        {
+          "text": "these",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": "Tauta"
+        },
+        {
+          "text": "things,",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": null
+        },
+        {
+          "text": "an",
+          "strongs": "G32",
+          "lemma": "ἄγγελος",
+          "translit": "angelos"
+        },
+        {
+          "text": "angel",
+          "strongs": "G32",
+          "lemma": "ἄγγελος",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G2962",
+          "lemma": "κύριος",
+          "translit": "Kyriou"
+        },
+        {
+          "text": "the",
+          "strongs": "G2962",
+          "lemma": "κύριος",
+          "translit": null
+        },
+        {
+          "text": "Lord",
+          "strongs": "G2962",
+          "lemma": "κύριος",
+          "translit": null
+        },
+        {
+          "text": "appeared",
+          "strongs": "G5316",
+          "lemma": "φαίνω",
+          "translit": "ephanē"
+        },
+        {
+          "text": "to",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autō"
+        },
+        {
+          "text": "him",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": null
+        },
+        {
+          "text": "in",
+          "strongs": "G2596",
+          "lemma": "κατά",
+          "translit": "kat’"
+        },
+        {
+          "text": "a",
+          "strongs": "G3677",
+          "lemma": "ὄναρ",
+          "translit": "onar"
+        },
+        {
+          "text": "dream",
+          "strongs": "G3677",
+          "lemma": "ὄναρ",
+          "translit": null
+        },
+        {
+          "text": "and",
+          "strongs": "G3004",
+          "lemma": "λέγω",
+          "translit": "legōn"
+        },
+        {
+          "text": "said,",
+          "strongs": "G3004",
+          "lemma": "λέγω",
+          "translit": null
+        },
+        {
+          "text": "“Joseph,",
+          "strongs": "G2501",
+          "lemma": "Ἰωσήφ",
+          "translit": "Iōsēph"
+        },
+        {
+          "text": "son",
+          "strongs": "G5207",
+          "lemma": "υἱός",
+          "translit": "huios"
+        },
+        {
+          "text": "of",
+          "strongs": "G1138",
+          "lemma": "Δαβίδ",
+          "translit": "Dauid"
+        },
+        {
+          "text": "David,",
+          "strongs": "G1138",
+          "lemma": "Δαβίδ",
+          "translit": null
+        },
+        {
+          "text": "do",
+          "strongs": "G5399",
+          "lemma": "φοβέω",
+          "translit": "phobēthēs"
+        },
+        {
+          "text": "not",
+          "strongs": "G5399",
+          "lemma": "φοβέω",
+          "translit": null
+        },
+        {
+          "text": "be",
+          "strongs": "G5399",
+          "lemma": "φοβέω",
+          "translit": null
+        },
+        {
+          "text": "afraid",
+          "strongs": "G5399",
+          "lemma": "φοβέω",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G3880",
+          "lemma": "παραλαμβάνω",
+          "translit": "paralabein"
+        },
+        {
+          "text": "take",
+          "strongs": "G3880",
+          "lemma": "παραλαμβάνω",
+          "translit": null
+        },
+        {
+          "text": "Mary",
+          "strongs": "G3137",
+          "lemma": "Μαρία",
+          "translit": "Marian"
+        },
+        {
+          "text": "as",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēn"
+        },
+        {
+          "text": "your",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "sou"
+        },
+        {
+          "text": "wife,",
+          "strongs": "G1135",
+          "lemma": "γυνή",
+          "translit": "gynaika"
+        },
+        {
+          "text": "for",
+          "strongs": "G1063",
+          "lemma": "γάρ",
+          "translit": "gar"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "to"
+        },
+        {
+          "text": "One",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "conceived",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "gennēthen"
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "her",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autē"
+        },
+        {
+          "text": "is",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "from",
+          "strongs": "G1537",
+          "lemma": "ἐκ",
+          "translit": "ek"
+        },
+        {
+          "text": "the",
+          "strongs": "G40",
+          "lemma": "ἅγιος",
+          "translit": "Hagiou"
+        },
+        {
+          "text": "Holy",
+          "strongs": "G40",
+          "lemma": "ἅγιος",
+          "translit": null
+        },
+        {
+          "text": "Spirit.",
+          "strongs": "G4151",
+          "lemma": "πνεῦμα",
+          "translit": "Pneumatos"
+        }
+      ],
+      "text": "But when he had considered this, behold, an angel of the Lord appeared to him in a dream, saying, 'Joseph, son of David, do not be afraid to take Mary as your wife; for the Child who has been conceived in her is of the Holy Spirit."
+    },
+    {
+      "number": 21,
+      "tokens": [
+        {
+          "text": "She",
+          "strongs": "G5088",
+          "lemma": "τίκτω",
+          "translit": "texetai"
+        },
+        {
+          "text": "will",
+          "strongs": "G5088",
+          "lemma": "τίκτω",
+          "translit": null
+        },
+        {
+          "text": "give",
+          "strongs": "G5088",
+          "lemma": "τίκτω",
+          "translit": null
+        },
+        {
+          "text": "birth",
+          "strongs": "G5088",
+          "lemma": "τίκτω",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G5088",
+          "lemma": "τίκτω",
+          "translit": null
+        },
+        {
+          "text": "a",
+          "strongs": "G5207",
+          "lemma": "υἱός",
+          "translit": "huion"
+        },
+        {
+          "text": "son,",
+          "strongs": "G5207",
+          "lemma": "υἱός",
+          "translit": null
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "you",
+          "strongs": "G2564",
+          "lemma": "καλέω",
+          "translit": "kaleseis"
+        },
+        {
+          "text": "shall",
+          "strongs": "G2564",
+          "lemma": "καλέω",
+          "translit": null
+        },
+        {
+          "text": "give",
+          "strongs": "G2564",
+          "lemma": "καλέω",
+          "translit": null
+        },
+        {
+          "text": "Him",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "to"
+        },
+        {
+          "text": "name",
+          "strongs": "G3686",
+          "lemma": "ὄνομα",
+          "translit": "onoma"
+        },
+        {
+          "text": "Jesus,",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": "Iēsoun"
+        },
+        {
+          "text": "because",
+          "strongs": "G1063",
+          "lemma": "γάρ",
+          "translit": "gar"
+        },
+        {
+          "text": "He",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autos"
+        },
+        {
+          "text": "will",
+          "strongs": "G4982",
+          "lemma": "σώζω",
+          "translit": "sōsei"
+        },
+        {
+          "text": "save",
+          "strongs": "G4982",
+          "lemma": "σώζω",
+          "translit": null
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "people",
+          "strongs": "G2992",
+          "lemma": "λαός",
+          "translit": "laon"
+        },
+        {
+          "text": "from",
+          "strongs": "G575",
+          "lemma": "ἀπό",
+          "translit": "apo"
+        },
+        {
+          "text": "their",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autōn"
+        },
+        {
+          "text": "sins.",
+          "strongs": "G266",
+          "lemma": "ἁμαρτία",
+          "translit": "hamartiōn"
+        }
+      ],
+      "text": "'She will bear a Son; and you shall call His name Jesus, for He will save His people from their sins.'"
+    },
+    {
+      "number": 22,
+      "tokens": [
+        {
+          "text": "All",
+          "strongs": "G3650",
+          "lemma": "ὅλος",
+          "translit": "holon"
+        },
+        {
+          "text": "this",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": "Touto"
+        },
+        {
+          "text": "took",
+          "strongs": "G1096",
+          "lemma": "γίνομαι",
+          "translit": "gegonen"
+        },
+        {
+          "text": "place",
+          "strongs": "G1096",
+          "lemma": "γίνομαι",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G2443",
+          "lemma": "ἵνα",
+          "translit": "hina"
+        },
+        {
+          "text": "fulfill",
+          "strongs": "G4137",
+          "lemma": "πληρόω",
+          "translit": "plērōthē"
+        },
+        {
+          "text": "what",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "to"
+        },
+        {
+          "text": "the",
+          "strongs": "G2962",
+          "lemma": "κύριος",
+          "translit": "Kyriou"
+        },
+        {
+          "text": "Lord",
+          "strongs": "G2962",
+          "lemma": "κύριος",
+          "translit": null
+        },
+        {
+          "text": "had",
+          "strongs": "G2046",
+          "lemma": "ἐρέω",
+          "translit": "rhēthen"
+        },
+        {
+          "text": "said",
+          "strongs": "G2046",
+          "lemma": "ἐρέω",
+          "translit": null
+        },
+        {
+          "text": "through",
+          "strongs": "G1223",
+          "lemma": "διά",
+          "translit": "dia"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tou"
+        },
+        {
+          "text": "prophet",
+          "strongs": "G4396",
+          "lemma": "προφήτης",
+          "translit": "prophētou"
+        }
+      ],
+      "text": "Now all this took place to fulfill what was spoken by the Lord through the prophet:"
+    },
+    {
+      "number": 23,
+      "tokens": [
+        {
+          "text": "“Behold,",
+          "strongs": "G2400",
+          "lemma": "ἰδού",
+          "translit": "Idou"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "hē"
+        },
+        {
+          "text": "virgin",
+          "strongs": "G3933",
+          "lemma": "παρθένος",
+          "translit": "parthenos"
+        },
+        {
+          "text": "will",
+          "strongs": "G2192",
+          "lemma": "ἔχω",
+          "translit": "hexei"
+        },
+        {
+          "text": "be",
+          "strongs": "G2192",
+          "lemma": "ἔχω",
+          "translit": null
+        },
+        {
+          "text": "with",
+          "strongs": "G2192",
+          "lemma": "ἔχω",
+          "translit": null
+        },
+        {
+          "text": "child",
+          "strongs": "G2192",
+          "lemma": "ἔχω",
+          "translit": null
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "will",
+          "strongs": "G5088",
+          "lemma": "τίκτω",
+          "translit": "texetai"
+        },
+        {
+          "text": "give",
+          "strongs": "G5088",
+          "lemma": "τίκτω",
+          "translit": null
+        },
+        {
+          "text": "birth",
+          "strongs": "G5088",
+          "lemma": "τίκτω",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G5088",
+          "lemma": "τίκτω",
+          "translit": null
+        },
+        {
+          "text": "a",
+          "strongs": "G5207",
+          "lemma": "υἱός",
+          "translit": "huion"
+        },
+        {
+          "text": "son,",
+          "strongs": "G5207",
+          "lemma": "υἱός",
+          "translit": null
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "they",
+          "strongs": "G2564",
+          "lemma": "καλέω",
+          "translit": "kalesousin"
+        },
+        {
+          "text": "will",
+          "strongs": "G2564",
+          "lemma": "καλέω",
+          "translit": null
+        },
+        {
+          "text": "call",
+          "strongs": "G2564",
+          "lemma": "καλέω",
+          "translit": null
+        },
+        {
+          "text": "Him",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "Immanuel”",
+          "strongs": "G1694",
+          "lemma": "Ἐμμανουήλ",
+          "translit": "Emmanouēl"
+        },
+        {
+          "text": "(",
+          "strongs": "G3739",
+          "lemma": "ὅς",
+          "translit": "ho"
+        },
+        {
+          "text": "which",
+          "strongs": "G3739",
+          "lemma": "ὅς",
+          "translit": null
+        },
+        {
+          "text": "means",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "“God",
+          "strongs": "G2316",
+          "lemma": "θεός",
+          "translit": "Theos"
+        },
+        {
+          "text": "with",
+          "strongs": "G3326",
+          "lemma": "μετά",
+          "translit": "Meth’"
+        },
+        {
+          "text": "us",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "hēmōn"
+        }
+      ],
+      "text": "'BEHOLD, THE VIRGIN SHALL BE WITH CHILD AND SHALL BEAR A SON, AND THEY SHALL CALL HIS NAME IMMANUEL,' which translated means, 'GOD WITH US.'"
+    },
+    {
+      "number": 24,
+      "tokens": [
+        {
+          "text": "When",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "Joseph",
+          "strongs": "G2501",
+          "lemma": "Ἰωσήφ",
+          "translit": "Iōsēph"
+        },
+        {
+          "text": "woke",
+          "strongs": "G1453",
+          "lemma": "ἐγείρω",
+          "translit": "Egertheis"
+        },
+        {
+          "text": "up",
+          "strongs": "G1453",
+          "lemma": "ἐγείρω",
+          "translit": null
+        },
+        {
+          "text": "he",
+          "strongs": "G4160",
+          "lemma": "ποιέω",
+          "translit": "epoiēsen"
+        },
+        {
+          "text": "did",
+          "strongs": "G4160",
+          "lemma": "ποιέω",
+          "translit": null
+        },
+        {
+          "text": "as",
+          "strongs": "G5613",
+          "lemma": "ὡς",
+          "translit": "hōs"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "ho"
+        },
+        {
+          "text": "angel",
+          "strongs": "G32",
+          "lemma": "ἄγγελος",
+          "translit": "angelos"
+        },
+        {
+          "text": "of",
+          "strongs": "G2962",
+          "lemma": "κύριος",
+          "translit": "Kyriou"
+        },
+        {
+          "text": "the",
+          "strongs": "G2962",
+          "lemma": "κύριος",
+          "translit": null
+        },
+        {
+          "text": "Lord",
+          "strongs": "G2962",
+          "lemma": "κύριος",
+          "translit": null
+        },
+        {
+          "text": "had",
+          "strongs": "G4367",
+          "lemma": "προστάσσω",
+          "translit": "prosetaxen"
+        },
+        {
+          "text": "commanded",
+          "strongs": "G4367",
+          "lemma": "προστάσσω",
+          "translit": null
+        },
+        {
+          "text": "him,",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autō"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "embraced",
+          "strongs": "G3880",
+          "lemma": "παραλαμβάνω",
+          "translit": "parelaben"
+        },
+        {
+          "text": "Mary",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēn"
+        },
+        {
+          "text": "as",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "his",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "wife.",
+          "strongs": "G1135",
+          "lemma": "γυνή",
+          "translit": "gynaika"
+        }
+      ],
+      "text": "And Joseph awoke from his sleep and did as the angel of the Lord commanded him, and took [Mary] as his wife,"
+    },
+    {
+      "number": 25,
+      "tokens": [
+        {
+          "text": "But",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "he",
+          "strongs": "G1097",
+          "lemma": "γινώσκω",
+          "translit": "eginōsken"
+        },
+        {
+          "text": "had",
+          "strongs": "G1097",
+          "lemma": "γινώσκω",
+          "translit": null
+        },
+        {
+          "text": "no",
+          "strongs": "G1097",
+          "lemma": "γινώσκω",
+          "translit": null
+        },
+        {
+          "text": "union",
+          "strongs": "G1097",
+          "lemma": "γινώσκω",
+          "translit": null
+        },
+        {
+          "text": "with",
+          "strongs": "G1097",
+          "lemma": "γινώσκω",
+          "translit": null
+        },
+        {
+          "text": "her",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autēn"
+        },
+        {
+          "text": "until",
+          "strongs": "G2193",
+          "lemma": "ἕως",
+          "translit": "heōs"
+        },
+        {
+          "text": "she",
+          "strongs": "G5088",
+          "lemma": "τίκτω",
+          "translit": "eteken"
+        },
+        {
+          "text": "gave",
+          "strongs": "G5088",
+          "lemma": "τίκτω",
+          "translit": null
+        },
+        {
+          "text": "birth",
+          "strongs": "G5088",
+          "lemma": "τίκτω",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G5088",
+          "lemma": "τίκτω",
+          "translit": null
+        },
+        {
+          "text": "a",
+          "strongs": "G5207",
+          "lemma": "υἱός",
+          "translit": "huion"
+        },
+        {
+          "text": "Son.",
+          "strongs": "G5207",
+          "lemma": "υἱός",
+          "translit": null
+        },
+        {
+          "text": "And",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "he",
+          "strongs": "G2564",
+          "lemma": "καλέω",
+          "translit": "ekalesen"
+        },
+        {
+          "text": "gave",
+          "strongs": "G2564",
+          "lemma": "καλέω",
+          "translit": null
+        },
+        {
+          "text": "Him",
+          "strongs": "G2564",
+          "lemma": "καλέω",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G2564",
+          "lemma": "καλέω",
+          "translit": null
+        },
+        {
+          "text": "name",
+          "strongs": "G2564",
+          "lemma": "καλέω",
+          "translit": null
+        },
+        {
+          "text": "Jesus.",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": "Iēsoun"
+        }
+      ],
+      "text": "but kept her a virgin until she gave birth to a Son; and he called His name Jesus."
+    }
+  ]
+}

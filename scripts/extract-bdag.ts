@@ -4,7 +4,7 @@
  * Strong's number present in our chapter data.
  *
  * Requires: pdftotext (brew install poppler)
- * Output:   public/data/bdag-defs.json
+ * Output:   lexicon/bdag-defs.json
  *
  * Usage: npm run extract-bdag
  */
@@ -20,8 +20,8 @@ const ROOT = join(__dirname, '..');
 const PDF_PATH = join(ROOT, 'A Greek-English Lexicon of the - Bauer, Walter & Danker, Freder_10226.pdf');
 const RAW_DIR = join(ROOT, 'raw');
 const TEXT_CACHE = join(RAW_DIR, 'bdag-full.txt');
-const STRONGS_PATH = join(ROOT, 'public', 'data', 'strongs-defs.json');
-const OUTPUT_PATH = join(ROOT, 'public', 'data', 'bdag-defs.json');
+const STRONGS_PATH = join(ROOT, 'lexicon', 'strongs-defs.json');
+const OUTPUT_PATH = join(ROOT, 'lexicon', 'bdag-defs.json');
 
 mkdirSync(RAW_DIR, { recursive: true });
 

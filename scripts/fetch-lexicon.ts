@@ -3,7 +3,7 @@
  * Downloads the openscriptures Strong's Greek dictionary (CC-BY-SA, public domain)
  * and saves a trimmed version for only the Strong's numbers in our chapter JSON files.
  *
- * Outputs: public/data/strongs-defs.json
+ * Outputs: lexicon/strongs-defs.json
  *
  * Usage: npm run fetch-lexicon
  */
@@ -20,7 +20,7 @@ mkdirSync(RAW_DIR, { recursive: true });
 mkdirSync(DATA_DIR, { recursive: true });
 
 const CACHE_PATH = join(RAW_DIR, 'strongs-greek-dictionary.js');
-const OUTPUT_PATH = join(DATA_DIR, 'strongs-defs.json');
+const OUTPUT_PATH = join(ROOT, 'lexicon', 'strongs-defs.json');
 
 // ── Download ──────────────────────────────────────────────────────────────────
 

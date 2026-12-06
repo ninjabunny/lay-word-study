@@ -5,7 +5,7 @@ import { FUNCTION_WORDS } from './functionwords';
 export function isHighlighted(token: Token, lex: LexiconData): boolean {
   if (!token.lemma) return false;
   if (FUNCTION_WORDS.has(token.text.toLowerCase().replace(/[^a-z]/g, ''))) return false;
-  return Boolean(lex.defs[token.lemma] || lex.kittel.has(token.lemma));
+  return token.lemma in lex.index;
 }
 
 // Golden-angle hue steps keep consecutive lemmas far apart on the color wheel;

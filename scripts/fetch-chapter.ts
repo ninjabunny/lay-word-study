@@ -98,7 +98,7 @@ async function fetchBolls(): Promise<Record<number, string>> {
     const data = JSON.parse(readFileSync(cacheFile, 'utf-8')) as { verse: number; text: string }[];
     return Object.fromEntries(data.map(v => [v.verse, v.text]));
   }
-  const bookNum = BOOK_NUMBERS[book];
+  const bookNum = BOOK_NUMBERS[book.replace(/_/g, '')];
   if (!bookNum) {
     console.warn(`Book "${book}" not in BOOK_NUMBERS — bolls.life text will be empty.`);
     return {};
@@ -191,8 +191,9 @@ function parseBHVerse(html: string): Token[] {
 
 // ── Main ──────────────────────────────────────────────────────────────────────
 
+// "1_corinthians" → "1 Corinthians"
 function capitalize(s: string): string {
-  return s.charAt(0).toUpperCase() + s.slice(1);
+  return s.split('_').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
 }
 
 // Fetch bolls.life NASB 2020 verse texts (stored as reference)

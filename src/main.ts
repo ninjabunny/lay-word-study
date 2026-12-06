@@ -1,5 +1,6 @@
 import './styles.css';
-import type { Chapter, LexiconData, LexiconEntry } from './types';
+import type { Chapter, LexiconData, LexIndexEntry, FullEntry } from './types';
+import { shardOf } from './shard';
 import { renderChapter } from './render';
 import { renderWordList } from './wordlist';
 import { Minimap } from './minimap';
@@ -22,15 +23,30 @@ function mountFontControls(): void {
   document.body.appendChild(bar);
 }
 
-// Chapters available in public/data/. Add a row here after `npm run fetch-chapter`.
-const CHAPTERS: { slug: string; label: string }[] = [
-  { slug: 'john-1', label: 'John 1' },
-  ...Array.from({ length: 16 }, (_, i) => ({ slug: `romans-${i + 1}`, label: `Romans ${i + 1}` })),
+// New Testament books in canonical order: [file slug, display name, chapter count].
+// Chapter files live at public/data/<slug>-<n>.json (built by scripts/fetch-nt.sh).
+const BOOKS: [string, string, number][] = [
+  ['matthew', 'Matthew', 28], ['mark', 'Mark', 16], ['luke', 'Luke', 24], ['john', 'John', 21],
+  ['acts', 'Acts', 28], ['romans', 'Romans', 16], ['1_corinthians', '1 Corinthians', 16],
+  ['2_corinthians', '2 Corinthians', 13], ['galatians', 'Galatians', 6], ['ephesians', 'Ephesians', 6],
+  ['philippians', 'Philippians', 4], ['colossians', 'Colossians', 4],
+  ['1_thessalonians', '1 Thessalonians', 5], ['2_thessalonians', '2 Thessalonians', 3],
+  ['1_timothy', '1 Timothy', 6], ['2_timothy', '2 Timothy', 4], ['titus', 'Titus', 3],
+  ['philemon', 'Philemon', 1], ['hebrews', 'Hebrews', 13], ['james', 'James', 5],
+  ['1_peter', '1 Peter', 5], ['2_peter', '2 Peter', 3], ['1_john', '1 John', 5],
+  ['2_john', '2 John', 1], ['3_john', '3 John', 1], ['jude', 'Jude', 1], ['revelation', 'Revelation', 22],
 ];
+
+const CHAPTERS: { slug: string; label: string; book: string; n: number }[] = BOOKS.flatMap(
+  ([book, name, count]) => Array.from({ length: count }, (_, i) => ({
+    slug: `${book}-${i + 1}`, label: `${name} ${i + 1}`, book, n: i + 1,
+  })),
+);
+const DEFAULT_SLUG = 'john-1';
 
 function currentSlug(): string {
   const h = decodeURIComponent(location.hash.slice(1));
-  return CHAPTERS.some(c => c.slug === h) ? h : CHAPTERS[0].slug;
+  return CHAPTERS.some(c => c.slug === h) ? h : DEFAULT_SLUG;
 }
 
 // ── Highlight mode ────────────────────────────────────────────────────────────
@@ -82,11 +98,20 @@ function mountChapterNav(slug: string): void {
   prev.disabled = idx <= 0;
   prev.addEventListener('click', () => go(CHAPTERS[idx - 1].slug));
 
-  const select = document.createElement('select');
-  select.className = 'nav-select';
-  select.setAttribute('aria-label', 'Chapter');
-  for (const c of CHAPTERS) select.add(new Option(c.label, c.slug, false, c.slug === slug));
-  select.addEventListener('change', () => go(select.value));
+  const cur = CHAPTERS[idx];
+
+  const bookSelect = document.createElement('select');
+  bookSelect.className = 'nav-select nav-book';
+  bookSelect.setAttribute('aria-label', 'Book');
+  for (const [b, name] of BOOKS) bookSelect.add(new Option(name, b, false, b === cur.book));
+  bookSelect.addEventListener('change', () => go(`${bookSelect.value}-1`));
+
+  const chapterSelect = document.createElement('select');
+  chapterSelect.className = 'nav-select nav-chapter';
+  chapterSelect.setAttribute('aria-label', 'Chapter');
+  const count = BOOKS.find(([b]) => b === cur.book)![2];
+  for (let n = 1; n <= count; n++) chapterSelect.add(new Option(String(n), String(n), false, n === cur.n));
+  chapterSelect.addEventListener('change', () => go(`${cur.book}-${chapterSelect.value}`));
 
   const next = document.createElement('button');
   next.className = 'nav-btn';
@@ -95,7 +120,7 @@ function mountChapterNav(slug: string): void {
   next.disabled = idx >= CHAPTERS.length - 1;
   next.addEventListener('click', () => go(CHAPTERS[idx + 1].slug));
 
-  nav.append(prev, select, next, buildModeSelect());
+  nav.append(prev, bookSelect, chapterSelect, next, buildModeSelect());
   document.body.appendChild(nav);
 }
 
@@ -111,27 +136,32 @@ async function main(): Promise<void> {
   const app = document.getElementById('app')!;
 
   try {
-    const [chapterRes, defsRes, kittelRes, kittelDefsRes] = await Promise.all([
+    const [chapterRes, indexRes] = await Promise.all([
       fetch(`./data/${slug}.json`),
-      fetch('./data/bdag-defs.json'),
-      fetch('./data/kittel-lemmas.json'),
-      fetch('./data/kittel-defs.json'),
+      fetch('./data/lex-index.json'),
     ]);
-
     if (!chapterRes.ok) throw new Error(`chapter HTTP ${chapterRes.status}`);
-    if (!defsRes.ok) throw new Error(`bdag-defs HTTP ${defsRes.status}`);
-    if (!kittelRes.ok) throw new Error(`kittel-lemmas HTTP ${kittelRes.status}`);
-    if (!kittelDefsRes.ok) throw new Error(`kittel-defs HTTP ${kittelDefsRes.status}`);
+    if (!indexRes.ok) throw new Error(`lex-index HTTP ${indexRes.status}`);
 
     const chapter = await chapterRes.json() as Chapter;
-    const defs = await defsRes.json() as Record<string, LexiconEntry>;
-    const kittelArr = await kittelRes.json() as string[];
-    const kittelDefs = await kittelDefsRes.json() as Record<string, string>;
+    const index = await indexRes.json() as Record<string, LexIndexEntry>;
 
+    const shardCache = new Map<string, Promise<Record<string, FullEntry>>>();
     const lex: LexiconData = {
-      defs,
-      kittel: new Set(kittelArr),
-      kittelDefs,
+      index,
+      full: (lemma) => {
+        const name = shardOf(lemma);
+        let p = shardCache.get(name);
+        if (!p) {
+          p = fetch(`./data/lex/${name}.json`).then(r => {
+            if (!r.ok) throw new Error(`lex shard HTTP ${r.status}`);
+            return r.json();
+          });
+          p.catch(() => shardCache.delete(name)); // allow retry
+          shardCache.set(name, p);
+        }
+        return p.then(s => s[lemma] ?? {});
+      },
     };
 
     const wordListEl = document.createElement('div');

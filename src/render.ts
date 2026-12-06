@@ -17,10 +17,10 @@ function tokenNode(
   if (color) span.style.setProperty('--lemma-bg', color);
   if (varied.has(token.lemma!)) span.dataset.varied = '';
 
-  const entry = lex.defs[token.lemma!];
+  const entry = lex.index[token.lemma!];
   const parts: string[] = [];
   if (token.lemma) parts.push(token.lemma);
-  if (entry?.translit) parts.push(`(${entry.translit})`);
+  if (entry?.t) parts.push(`(${entry.t})`);
   if (parts.length) span.title = parts.join(' ');
 
   span.textContent = token.text;

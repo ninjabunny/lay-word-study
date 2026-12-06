@@ -9,7 +9,10 @@
     "fetch-chapter": "tsx scripts/fetch-chapter.ts",
     "fetch-lexicon": "tsx scripts/fetch-lexicon.ts",
     "extract-bdag": "tsx scripts/extract-bdag.ts",
-    "extract-kittel": "tsx scripts/extract-kittel.ts"
+    "extract-kittel": "tsx scripts/extract-kittel.ts",
+    "build-lex": "tsx scripts/build-lex.ts",
+    "add-kittel-candidates": "tsx scripts/add-kittel-candidates.ts",
+    "rebuild-lex": "npm run fetch-lexicon && npm run extract-bdag && npm run add-kittel-candidates && npm run extract-kittel && npm run build-lex"
   },
   "devDependencies": {
     "cheerio": "^1.0.0",

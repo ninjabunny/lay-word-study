@@ -1,0 +1,3003 @@
+{
+  "reference": {
+    "book": "Ephesians",
+    "chapter": 1
+  },
+  "translation": "NASB",
+  "verses": [
+    {
+      "number": 1,
+      "tokens": [
+        {
+          "text": "Paul,",
+          "strongs": "G3972",
+          "lemma": "Παῦλος",
+          "translit": "Paulos"
+        },
+        {
+          "text": "an",
+          "strongs": "G652",
+          "lemma": "ἀπόστολος",
+          "translit": "apostolos"
+        },
+        {
+          "text": "apostle",
+          "strongs": "G652",
+          "lemma": "ἀπόστολος",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G5547",
+          "lemma": "Χριστός",
+          "translit": "Christou"
+        },
+        {
+          "text": "Christ",
+          "strongs": "G5547",
+          "lemma": "Χριστός",
+          "translit": null
+        },
+        {
+          "text": "Jesus",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": "Iēsou"
+        },
+        {
+          "text": "by",
+          "strongs": "G1223",
+          "lemma": "διά",
+          "translit": "dia"
+        },
+        {
+          "text": "the",
+          "strongs": "G2307",
+          "lemma": "θέλημα",
+          "translit": "thelēmatos"
+        },
+        {
+          "text": "will",
+          "strongs": "G2307",
+          "lemma": "θέλημα",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G2316",
+          "lemma": "θεός",
+          "translit": "Theou"
+        },
+        {
+          "text": "God,",
+          "strongs": "G2316",
+          "lemma": "θεός",
+          "translit": null
+        },
+        {
+          "text": "To",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "Tois"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "saints",
+          "strongs": "G40",
+          "lemma": "ἅγιος",
+          "translit": "hagiois"
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "Ephesus,",
+          "strongs": "G2181",
+          "lemma": "Ἔφεσος",
+          "translit": "Ephesō"
+        },
+        {
+          "text": "the",
+          "strongs": "G4103",
+          "lemma": "πιστός",
+          "translit": "pistois"
+        },
+        {
+          "text": "faithful",
+          "strongs": "G4103",
+          "lemma": "πιστός",
+          "translit": null
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "Christ",
+          "strongs": "G5547",
+          "lemma": "Χριστός",
+          "translit": "Christō"
+        },
+        {
+          "text": "Jesus:",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": "Iēsou"
+        }
+      ],
+      "text": "Paul, an apostle of Christ Jesus by the will of God, To the saints who are at Ephesus and [who are] faithful in Christ Jesus:"
+    },
+    {
+      "number": 2,
+      "tokens": [
+        {
+          "text": "Grace",
+          "strongs": "G5485",
+          "lemma": "χάρις",
+          "translit": "Charis"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "peace",
+          "strongs": "G1515",
+          "lemma": "εἰρήνη",
+          "translit": "eirēnē"
+        },
+        {
+          "text": "to",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "hymin"
+        },
+        {
+          "text": "you",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": null
+        },
+        {
+          "text": "from",
+          "strongs": "G575",
+          "lemma": "ἀπό",
+          "translit": "apo"
+        },
+        {
+          "text": "God",
+          "strongs": "G2316",
+          "lemma": "θεός",
+          "translit": "Theou"
+        },
+        {
+          "text": "our",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "hēmōn"
+        },
+        {
+          "text": "Father",
+          "strongs": "G3962",
+          "lemma": "πατήρ",
+          "translit": "Patros"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "the",
+          "strongs": "G2962",
+          "lemma": "κύριος",
+          "translit": "Kyriou"
+        },
+        {
+          "text": "Lord",
+          "strongs": "G2962",
+          "lemma": "κύριος",
+          "translit": null
+        },
+        {
+          "text": "Jesus",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": "Iēsou"
+        },
+        {
+          "text": "Christ.",
+          "strongs": "G5547",
+          "lemma": "Χριστός",
+          "translit": "Christou"
+        }
+      ],
+      "text": "Grace to you and peace from God our Father and the Lord Jesus Christ."
+    },
+    {
+      "number": 3,
+      "tokens": [
+        {
+          "text": "Blessed",
+          "strongs": "G2128",
+          "lemma": "εὐλογητός",
+          "translit": "Eulogētos"
+        },
+        {
+          "text": "be",
+          "strongs": "G2128",
+          "lemma": "εὐλογητός",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "ho"
+        },
+        {
+          "text": "God",
+          "strongs": "G2316",
+          "lemma": "θεός",
+          "translit": "Theos"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "Father",
+          "strongs": "G3962",
+          "lemma": "πατήρ",
+          "translit": "Patēr"
+        },
+        {
+          "text": "of",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "hēmōn"
+        },
+        {
+          "text": "our",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": null
+        },
+        {
+          "text": "Lord",
+          "strongs": "G2962",
+          "lemma": "κύριος",
+          "translit": "Kyriou"
+        },
+        {
+          "text": "Jesus",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": "Iēsou"
+        },
+        {
+          "text": "Christ,",
+          "strongs": "G5547",
+          "lemma": "Χριστός",
+          "translit": "Christou"
+        },
+        {
+          "text": "who",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "ho"
+        },
+        {
+          "text": "has",
+          "strongs": "G2127",
+          "lemma": "εὐλογέω",
+          "translit": "eulogēsas"
+        },
+        {
+          "text": "blessed",
+          "strongs": "G2127",
+          "lemma": "εὐλογέω",
+          "translit": null
+        },
+        {
+          "text": "us",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "hēmas"
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "Christ",
+          "strongs": "G5547",
+          "lemma": "Χριστός",
+          "translit": "Christō"
+        },
+        {
+          "text": "with",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "every",
+          "strongs": "G3956",
+          "lemma": "πᾶς",
+          "translit": "pasē"
+        },
+        {
+          "text": "spiritual",
+          "strongs": "G4152",
+          "lemma": "πνευματικός",
+          "translit": "pneumatikē"
+        },
+        {
+          "text": "blessing",
+          "strongs": "G2129",
+          "lemma": "εὐλογία",
+          "translit": "eulogia"
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tois"
+        },
+        {
+          "text": "heavenly",
+          "strongs": "G2032",
+          "lemma": "ἐπουράνιος",
+          "translit": "epouraniois"
+        },
+        {
+          "text": "realms.",
+          "strongs": "G2032",
+          "lemma": "ἐπουράνιος",
+          "translit": null
+        }
+      ],
+      "text": "Blessed [be] the God and Father of our Lord Jesus Christ, who has blessed us with every spiritual blessing in the heavenly [places] in Christ,"
+    },
+    {
+      "number": 4,
+      "tokens": [
+        {
+          "text": "For",
+          "strongs": "G2531",
+          "lemma": "καθώς",
+          "translit": "kathōs"
+        },
+        {
+          "text": "He",
+          "strongs": "G1586",
+          "lemma": "ἐκλέγομαι",
+          "translit": "exelexato"
+        },
+        {
+          "text": "chose",
+          "strongs": "G1586",
+          "lemma": "ἐκλέγομαι",
+          "translit": null
+        },
+        {
+          "text": "us",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "hēmas"
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "Him",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autō"
+        },
+        {
+          "text": "before",
+          "strongs": "G4253",
+          "lemma": "πρό",
+          "translit": "pro"
+        },
+        {
+          "text": "the",
+          "strongs": "G2602",
+          "lemma": "καταβολή",
+          "translit": "katabolēs"
+        },
+        {
+          "text": "foundation",
+          "strongs": "G2602",
+          "lemma": "καταβολή",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G2889",
+          "lemma": "κόσμος",
+          "translit": "kosmou"
+        },
+        {
+          "text": "the",
+          "strongs": "G2889",
+          "lemma": "κόσμος",
+          "translit": null
+        },
+        {
+          "text": "world",
+          "strongs": "G2889",
+          "lemma": "κόσμος",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "einai"
+        },
+        {
+          "text": "be",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        },
+        {
+          "text": "holy",
+          "strongs": "G40",
+          "lemma": "ἅγιος",
+          "translit": "hagious"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "blameless",
+          "strongs": "G299",
+          "lemma": "ἄμωμος",
+          "translit": "amōmous"
+        },
+        {
+          "text": "in",
+          "strongs": "G2714",
+          "lemma": "κατενώπιον",
+          "translit": "katenōpion"
+        },
+        {
+          "text": "His",
+          "strongs": "G2714",
+          "lemma": "κατενώπιον",
+          "translit": null
+        },
+        {
+          "text": "presence",
+          "strongs": "G2714",
+          "lemma": "κατενώπιον",
+          "translit": null
+        },
+        {
+          "text": "In",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "love",
+          "strongs": "G26",
+          "lemma": "ἀγάπη",
+          "translit": "agapē"
+        }
+      ],
+      "text": "just as He chose us in Him before the foundation of the world, that we would be holy and blameless before Him. In love"
+    },
+    {
+      "number": 5,
+      "tokens": [
+        {
+          "text": "He",
+          "strongs": "G4309",
+          "lemma": "προορίζω",
+          "translit": "proorisas"
+        },
+        {
+          "text": "predestined",
+          "strongs": "G4309",
+          "lemma": "προορίζω",
+          "translit": null
+        },
+        {
+          "text": "us",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "hēmas"
+        },
+        {
+          "text": "for",
+          "strongs": "G1519",
+          "lemma": "εἰς",
+          "translit": "eis"
+        },
+        {
+          "text": "adoption",
+          "strongs": "G5206",
+          "lemma": "υἱοθεσία",
+          "translit": "huiothesian"
+        },
+        {
+          "text": "as",
+          "strongs": "G5206",
+          "lemma": "υἱοθεσία",
+          "translit": null
+        },
+        {
+          "text": "His",
+          "strongs": "G5206",
+          "lemma": "υἱοθεσία",
+          "translit": null
+        },
+        {
+          "text": "sons",
+          "strongs": "G5206",
+          "lemma": "υἱοθεσία",
+          "translit": null
+        },
+        {
+          "text": "through",
+          "strongs": "G1223",
+          "lemma": "διά",
+          "translit": "dia"
+        },
+        {
+          "text": "Jesus",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": "Iēsou"
+        },
+        {
+          "text": "Christ,",
+          "strongs": "G5547",
+          "lemma": "Χριστός",
+          "translit": "Christou"
+        },
+        {
+          "text": "according",
+          "strongs": "G2596",
+          "lemma": "κατά",
+          "translit": "kata"
+        },
+        {
+          "text": "to",
+          "strongs": "G2596",
+          "lemma": "κατά",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēn"
+        },
+        {
+          "text": "good",
+          "strongs": "G2107",
+          "lemma": "εὐδοκία",
+          "translit": "eudokian"
+        },
+        {
+          "text": "pleasure",
+          "strongs": "G2107",
+          "lemma": "εὐδοκία",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tou"
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "will,",
+          "strongs": "G2307",
+          "lemma": "θέλημα",
+          "translit": "thelēmatos"
+        }
+      ],
+      "text": "He predestined us to adoption as sons through Jesus Christ to Himself, according to the kind intention of His will,"
+    },
+    {
+      "number": 6,
+      "tokens": [
+        {
+          "text": "to",
+          "strongs": "G1519",
+          "lemma": "εἰς",
+          "translit": "eis"
+        },
+        {
+          "text": "the",
+          "strongs": "G1868",
+          "lemma": "ἔπαινος",
+          "translit": "epainon"
+        },
+        {
+          "text": "praise",
+          "strongs": "G1868",
+          "lemma": "ἔπαινος",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēs"
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "glorious",
+          "strongs": "G1391",
+          "lemma": "δόξα",
+          "translit": "doxēs"
+        },
+        {
+          "text": "grace,",
+          "strongs": "G5485",
+          "lemma": "χάρις",
+          "translit": "charitos"
+        },
+        {
+          "text": "which",
+          "strongs": "G3739",
+          "lemma": "ὅς",
+          "translit": "hēs"
+        },
+        {
+          "text": "He",
+          "strongs": "G5487",
+          "lemma": "χαριτόω",
+          "translit": "echaritōsen"
+        },
+        {
+          "text": "has",
+          "strongs": "G5487",
+          "lemma": "χαριτόω",
+          "translit": null
+        },
+        {
+          "text": "freely",
+          "strongs": "G5487",
+          "lemma": "χαριτόω",
+          "translit": null
+        },
+        {
+          "text": "given",
+          "strongs": "G5487",
+          "lemma": "χαριτόω",
+          "translit": null
+        },
+        {
+          "text": "us",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "hēmas"
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tō"
+        },
+        {
+          "text": "Beloved",
+          "strongs": "G25",
+          "lemma": "ἀγαπάω",
+          "translit": "Ēgapēmenō"
+        },
+        {
+          "text": "One.",
+          "strongs": "G25",
+          "lemma": "ἀγαπάω",
+          "translit": null
+        }
+      ],
+      "text": "to the praise of the glory of His grace, which He freely bestowed on us in the Beloved."
+    },
+    {
+      "number": 7,
+      "tokens": [
+        {
+          "text": "In",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "Him",
+          "strongs": "G3739",
+          "lemma": "ὅς",
+          "translit": "hō"
+        },
+        {
+          "text": "we",
+          "strongs": "G2192",
+          "lemma": "ἔχω",
+          "translit": "echomen"
+        },
+        {
+          "text": "have",
+          "strongs": "G2192",
+          "lemma": "ἔχω",
+          "translit": null
+        },
+        {
+          "text": "redemption",
+          "strongs": "G629",
+          "lemma": "ἀπολύτρωσις",
+          "translit": "apolytrōsin"
+        },
+        {
+          "text": "through",
+          "strongs": "G1223",
+          "lemma": "διά",
+          "translit": "dia"
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "blood,",
+          "strongs": "G129",
+          "lemma": "αἷμα",
+          "translit": "haimatos"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēn"
+        },
+        {
+          "text": "forgiveness",
+          "strongs": "G859",
+          "lemma": "ἄφεσις",
+          "translit": "aphesin"
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tōn"
+        },
+        {
+          "text": "our",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "trespasses,",
+          "strongs": "G3900",
+          "lemma": "παράπτωμα",
+          "translit": "paraptōmatōn"
+        },
+        {
+          "text": "according",
+          "strongs": "G2596",
+          "lemma": "κατά",
+          "translit": "kata"
+        },
+        {
+          "text": "to",
+          "strongs": "G2596",
+          "lemma": "κατά",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "to"
+        },
+        {
+          "text": "riches",
+          "strongs": "G4149",
+          "lemma": "πλοῦτος",
+          "translit": "ploutos"
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēs"
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "grace,",
+          "strongs": "G5485",
+          "lemma": "χάρις",
+          "translit": "charitos"
+        }
+      ],
+      "text": "In Him we have redemption through His blood, the forgiveness of our trespasses, according to the riches of His grace"
+    },
+    {
+      "number": 8,
+      "tokens": [
+        {
+          "text": "that",
+          "strongs": "G3739",
+          "lemma": "ὅς",
+          "translit": "hēs"
+        },
+        {
+          "text": "He",
+          "strongs": "G4052",
+          "lemma": "περισσεύω",
+          "translit": "eperisseusen"
+        },
+        {
+          "text": "lavished",
+          "strongs": "G4052",
+          "lemma": "περισσεύω",
+          "translit": null
+        },
+        {
+          "text": "on",
+          "strongs": "G1519",
+          "lemma": "εἰς",
+          "translit": "eis"
+        },
+        {
+          "text": "us",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "hēmas"
+        },
+        {
+          "text": "with",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "all",
+          "strongs": "G3956",
+          "lemma": "πᾶς",
+          "translit": "pasē"
+        },
+        {
+          "text": "wisdom",
+          "strongs": "G4678",
+          "lemma": "σοφία",
+          "translit": "sophia"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "understanding.",
+          "strongs": "G5428",
+          "lemma": "φρόνησις",
+          "translit": "phronēsei"
+        }
+      ],
+      "text": "which He lavished on us. In all wisdom and insight"
+    },
+    {
+      "number": 9,
+      "tokens": [
+        {
+          "text": "And",
+          "strongs": "G1107",
+          "lemma": "γνωρίζω",
+          "translit": "gnōrisas"
+        },
+        {
+          "text": "He",
+          "strongs": "G1107",
+          "lemma": "γνωρίζω",
+          "translit": null
+        },
+        {
+          "text": "has",
+          "strongs": "G1107",
+          "lemma": "γνωρίζω",
+          "translit": null
+        },
+        {
+          "text": "made",
+          "strongs": "G1107",
+          "lemma": "γνωρίζω",
+          "translit": null
+        },
+        {
+          "text": "known",
+          "strongs": "G1107",
+          "lemma": "γνωρίζω",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "hēmin"
+        },
+        {
+          "text": "us",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "to"
+        },
+        {
+          "text": "mystery",
+          "strongs": "G3466",
+          "lemma": "μυστήριον",
+          "translit": "mystērion"
+        },
+        {
+          "text": "of",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": null
+        },
+        {
+          "text": "will",
+          "strongs": "G2307",
+          "lemma": "θέλημα",
+          "translit": "thelēmatos"
+        },
+        {
+          "text": "according",
+          "strongs": "G2596",
+          "lemma": "κατά",
+          "translit": "kata"
+        },
+        {
+          "text": "to",
+          "strongs": "G2596",
+          "lemma": "κατά",
+          "translit": null
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "good",
+          "strongs": "G2107",
+          "lemma": "εὐδοκία",
+          "translit": "eudokian"
+        },
+        {
+          "text": "pleasure,",
+          "strongs": "G2107",
+          "lemma": "εὐδοκία",
+          "translit": null
+        },
+        {
+          "text": "which",
+          "strongs": "G3739",
+          "lemma": "ὅς",
+          "translit": "hēn"
+        },
+        {
+          "text": "He",
+          "strongs": "G4388",
+          "lemma": "προτίθεμαι",
+          "translit": "proetheto"
+        },
+        {
+          "text": "purposed",
+          "strongs": "G4388",
+          "lemma": "προτίθεμαι",
+          "translit": null
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "Christ",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autō"
+        }
+      ],
+      "text": "He made known to us the mystery of His will, according to His kind intention which He purposed in Him"
+    },
+    {
+      "number": 10,
+      "tokens": [
+        {
+          "text": "as",
+          "strongs": "G1519",
+          "lemma": "εἰς",
+          "translit": "eis"
+        },
+        {
+          "text": "a",
+          "strongs": "G3622",
+          "lemma": "οἰκονομία",
+          "translit": "oikonomian"
+        },
+        {
+          "text": "plan",
+          "strongs": "G3622",
+          "lemma": "οἰκονομία",
+          "translit": null
+        },
+        {
+          "text": "for",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tou"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "fullness",
+          "strongs": "G4138",
+          "lemma": "πλήρωμα",
+          "translit": "plērōmatos"
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tōn"
+        },
+        {
+          "text": "time,",
+          "strongs": "G2540",
+          "lemma": "καιρός",
+          "translit": "kairōn"
+        },
+        {
+          "text": "to",
+          "strongs": "G346",
+          "lemma": "ἀνακεφαλαίομαι",
+          "translit": "anakephalaiōsasthai"
+        },
+        {
+          "text": "bring",
+          "strongs": "G346",
+          "lemma": "ἀνακεφαλαίομαι",
+          "translit": null
+        },
+        {
+          "text": "all",
+          "strongs": "G3956",
+          "lemma": "πᾶς",
+          "translit": "panta"
+        },
+        {
+          "text": "things",
+          "strongs": "G3956",
+          "lemma": "πᾶς",
+          "translit": null
+        },
+        {
+          "text": "in",
+          "strongs": "G1909",
+          "lemma": "ἐπί",
+          "translit": "epi"
+        },
+        {
+          "text": "heaven",
+          "strongs": "G3772",
+          "lemma": "οὐρανός",
+          "translit": "ouranois"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "on",
+          "strongs": "G1909",
+          "lemma": "ἐπί",
+          "translit": "epi"
+        },
+        {
+          "text": "earth",
+          "strongs": "G1093",
+          "lemma": "γῆ",
+          "translit": "gēs"
+        },
+        {
+          "text": "together",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": null
+        },
+        {
+          "text": "Christ",
+          "strongs": "G5547",
+          "lemma": "Χριστός",
+          "translit": "Christō"
+        }
+      ],
+      "text": "with a view to an administration suitable to the fullness of the times, [that is], the summing up of all things in Christ, things in the heavens and things on the earth. In Him"
+    },
+    {
+      "number": 11,
+      "tokens": [
+        {
+          "text": "In",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "Him",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autō"
+        },
+        {
+          "text": "we",
+          "strongs": "G2820",
+          "lemma": "κληρόω",
+          "translit": "eklērōthēmen"
+        },
+        {
+          "text": "were",
+          "strongs": "G2820",
+          "lemma": "κληρόω",
+          "translit": null
+        },
+        {
+          "text": "also",
+          "strongs": "G2820",
+          "lemma": "κληρόω",
+          "translit": null
+        },
+        {
+          "text": "chosen",
+          "strongs": "G2820",
+          "lemma": "κληρόω",
+          "translit": null
+        },
+        {
+          "text": "as",
+          "strongs": "G2820",
+          "lemma": "κληρόω",
+          "translit": null
+        },
+        {
+          "text": "God’s",
+          "strongs": "G2820",
+          "lemma": "κληρόω",
+          "translit": null
+        },
+        {
+          "text": "own,",
+          "strongs": "G2820",
+          "lemma": "κληρόω",
+          "translit": null
+        },
+        {
+          "text": "having",
+          "strongs": "G4309",
+          "lemma": "προορίζω",
+          "translit": "prooristhentes"
+        },
+        {
+          "text": "been",
+          "strongs": "G4309",
+          "lemma": "προορίζω",
+          "translit": null
+        },
+        {
+          "text": "predestined",
+          "strongs": "G4309",
+          "lemma": "προορίζω",
+          "translit": null
+        },
+        {
+          "text": "according",
+          "strongs": "G2596",
+          "lemma": "κατά",
+          "translit": "kata"
+        },
+        {
+          "text": "to",
+          "strongs": "G2596",
+          "lemma": "κατά",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G4286",
+          "lemma": "πρόθεσις",
+          "translit": "prothesin"
+        },
+        {
+          "text": "plan",
+          "strongs": "G4286",
+          "lemma": "πρόθεσις",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tou"
+        },
+        {
+          "text": "Him",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "who",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "works",
+          "strongs": "G1754",
+          "lemma": "ἐνεργέω",
+          "translit": "energountos"
+        },
+        {
+          "text": "out",
+          "strongs": "G1754",
+          "lemma": "ἐνεργέω",
+          "translit": null
+        },
+        {
+          "text": "everything",
+          "strongs": "G3956",
+          "lemma": "πᾶς",
+          "translit": "panta"
+        },
+        {
+          "text": "by",
+          "strongs": "G2596",
+          "lemma": "κατά",
+          "translit": "kata"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēn"
+        },
+        {
+          "text": "counsel",
+          "strongs": "G1012",
+          "lemma": "βουλή",
+          "translit": "boulēn"
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tou"
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "will,",
+          "strongs": "G2307",
+          "lemma": "θέλημα",
+          "translit": "thelēmatos"
+        }
+      ],
+      "text": "also we have obtained an inheritance, having been predestined according to His purpose who works all things after the counsel of His will,"
+    },
+    {
+      "number": 12,
+      "tokens": [
+        {
+          "text": "in",
+          "strongs": "G1519",
+          "lemma": "εἰς",
+          "translit": "eis"
+        },
+        {
+          "text": "order",
+          "strongs": "G1519",
+          "lemma": "εἰς",
+          "translit": null
+        },
+        {
+          "text": "that",
+          "strongs": "G1519",
+          "lemma": "εἰς",
+          "translit": null
+        },
+        {
+          "text": "we,",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "hēmas"
+        },
+        {
+          "text": "who",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tous"
+        },
+        {
+          "text": "were",
+          "strongs": "G4276",
+          "lemma": "προελπίζω",
+          "translit": "proēlpikotas"
+        },
+        {
+          "text": "the",
+          "strongs": "G4276",
+          "lemma": "προελπίζω",
+          "translit": null
+        },
+        {
+          "text": "first",
+          "strongs": "G4276",
+          "lemma": "προελπίζω",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G4276",
+          "lemma": "προελπίζω",
+          "translit": null
+        },
+        {
+          "text": "hope",
+          "strongs": "G4276",
+          "lemma": "προελπίζω",
+          "translit": null
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "Christ,",
+          "strongs": "G5547",
+          "lemma": "Χριστός",
+          "translit": "Christō"
+        },
+        {
+          "text": "would",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "einai"
+        },
+        {
+          "text": "be",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        },
+        {
+          "text": "for",
+          "strongs": "G1519",
+          "lemma": "εἰς",
+          "translit": "eis"
+        },
+        {
+          "text": "the",
+          "strongs": "G1868",
+          "lemma": "ἔπαινος",
+          "translit": "epainon"
+        },
+        {
+          "text": "praise",
+          "strongs": "G1868",
+          "lemma": "ἔπαινος",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": null
+        },
+        {
+          "text": "glory.",
+          "strongs": "G1391",
+          "lemma": "δόξα",
+          "translit": "doxēs"
+        }
+      ],
+      "text": "to the end that we who were the first to hope in Christ would be to the praise of His glory."
+    },
+    {
+      "number": 13,
+      "tokens": [
+        {
+          "text": "And",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "Him,",
+          "strongs": "G3739",
+          "lemma": "ὅς",
+          "translit": "hō"
+        },
+        {
+          "text": "having",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": "akousantes"
+        },
+        {
+          "text": "heard",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": null
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "believed",
+          "strongs": "G4100",
+          "lemma": "πιστεύω",
+          "translit": "pisteusantes"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "ton"
+        },
+        {
+          "text": "word",
+          "strongs": "G3056",
+          "lemma": "λόγος",
+          "translit": "logon"
+        },
+        {
+          "text": "of",
+          "strongs": "G225",
+          "lemma": "ἀλήθεια",
+          "translit": "alētheias"
+        },
+        {
+          "text": "truth—",
+          "strongs": "G225",
+          "lemma": "ἀλήθεια",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "to"
+        },
+        {
+          "text": "gospel",
+          "strongs": "G2098",
+          "lemma": "εὐαγγέλιον",
+          "translit": "euangelion"
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēs"
+        },
+        {
+          "text": "your",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "hymōn"
+        },
+        {
+          "text": "salvation—",
+          "strongs": "G4991",
+          "lemma": "σωτηρία",
+          "translit": "sōtērias"
+        },
+        {
+          "text": "you",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "hymeis"
+        },
+        {
+          "text": "were",
+          "strongs": "G4972",
+          "lemma": "σφραγίζω",
+          "translit": "esphragisthēte"
+        },
+        {
+          "text": "sealed",
+          "strongs": "G4972",
+          "lemma": "σφραγίζω",
+          "translit": null
+        },
+        {
+          "text": "with",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tō"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tō"
+        },
+        {
+          "text": "promised",
+          "strongs": "G1860",
+          "lemma": "ἐπαγγελία",
+          "translit": "epangelias"
+        },
+        {
+          "text": "Holy",
+          "strongs": "G40",
+          "lemma": "ἅγιος",
+          "translit": "Hagiō"
+        },
+        {
+          "text": "Spirit",
+          "strongs": "G4151",
+          "lemma": "πνεῦμα",
+          "translit": "Pneumati"
+        }
+      ],
+      "text": "In Him, you also, after listening to the message of truth, the gospel of your salvation-- having also believed, you were sealed in Him with the Holy Spirit of promise,"
+    },
+    {
+      "number": 14,
+      "tokens": [
+        {
+          "text": "who",
+          "strongs": "G3739",
+          "lemma": "ὅς",
+          "translit": "ho"
+        },
+        {
+          "text": "is",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "the",
+          "strongs": "G728",
+          "lemma": "ἀῤῥαβών",
+          "translit": "arrabōn"
+        },
+        {
+          "text": "pledge",
+          "strongs": "G728",
+          "lemma": "ἀῤῥαβών",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "hēmōn"
+        },
+        {
+          "text": "our",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": null
+        },
+        {
+          "text": "inheritance",
+          "strongs": "G2817",
+          "lemma": "κληρονομία",
+          "translit": "klēronomias"
+        },
+        {
+          "text": "until",
+          "strongs": "G1519",
+          "lemma": "εἰς",
+          "translit": "eis"
+        },
+        {
+          "text": "the",
+          "strongs": "G629",
+          "lemma": "ἀπολύτρωσις",
+          "translit": "apolytrōsin"
+        },
+        {
+          "text": "redemption",
+          "strongs": "G629",
+          "lemma": "ἀπολύτρωσις",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēs"
+        },
+        {
+          "text": "those",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "who",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "are",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "God’s",
+          "strongs": "G4047",
+          "lemma": "περιποίησις",
+          "translit": "peripoiēseōs"
+        },
+        {
+          "text": "possession,",
+          "strongs": "G4047",
+          "lemma": "περιποίησις",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G1519",
+          "lemma": "εἰς",
+          "translit": "eis"
+        },
+        {
+          "text": "the",
+          "strongs": "G1868",
+          "lemma": "ἔπαινος",
+          "translit": "epainon"
+        },
+        {
+          "text": "praise",
+          "strongs": "G1868",
+          "lemma": "ἔπαινος",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēs"
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "glory.",
+          "strongs": "G1391",
+          "lemma": "δόξα",
+          "translit": "doxēs"
+        }
+      ],
+      "text": "who is given as a pledge of our inheritance, with a view to the redemption of [God's own] possession, to the praise of His glory."
+    },
+    {
+      "number": 15,
+      "tokens": [
+        {
+          "text": "For",
+          "strongs": "G1223",
+          "lemma": "διά",
+          "translit": "Dia"
+        },
+        {
+          "text": "this",
+          "strongs": "G1223",
+          "lemma": "διά",
+          "translit": null
+        },
+        {
+          "text": "reason",
+          "strongs": "G1223",
+          "lemma": "διά",
+          "translit": null
+        },
+        {
+          "text": "ever",
+          "strongs": "G2504",
+          "lemma": "κἀγώ",
+          "translit": "kagō"
+        },
+        {
+          "text": "since",
+          "strongs": "G2504",
+          "lemma": "κἀγώ",
+          "translit": null
+        },
+        {
+          "text": "I",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": "akousas"
+        },
+        {
+          "text": "heard",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": null
+        },
+        {
+          "text": "about",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": null
+        },
+        {
+          "text": "your",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "hymas"
+        },
+        {
+          "text": "faith",
+          "strongs": "G4102",
+          "lemma": "πίστις",
+          "translit": "pistin"
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tō"
+        },
+        {
+          "text": "Lord",
+          "strongs": "G2962",
+          "lemma": "κύριος",
+          "translit": "Kyriō"
+        },
+        {
+          "text": "Jesus",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": "Iēsou"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "your",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēn"
+        },
+        {
+          "text": "love",
+          "strongs": "G26",
+          "lemma": "ἀγάπη",
+          "translit": "agapēn"
+        },
+        {
+          "text": "for",
+          "strongs": "G1519",
+          "lemma": "εἰς",
+          "translit": "eis"
+        },
+        {
+          "text": "all",
+          "strongs": "G3956",
+          "lemma": "πᾶς",
+          "translit": "pantas"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tous"
+        },
+        {
+          "text": "saints,",
+          "strongs": "G40",
+          "lemma": "ἅγιος",
+          "translit": "hagious"
+        }
+      ],
+      "text": "For this reason I too, having heard of the faith in the Lord Jesus which [exists] among you and your love for all the saints,"
+    },
+    {
+      "number": 16,
+      "tokens": [
+        {
+          "text": "I",
+          "strongs": "G3756",
+          "lemma": "οὐ",
+          "translit": "ou"
+        },
+        {
+          "text": "have",
+          "strongs": "G3756",
+          "lemma": "οὐ",
+          "translit": null
+        },
+        {
+          "text": "not",
+          "strongs": "G3756",
+          "lemma": "οὐ",
+          "translit": null
+        },
+        {
+          "text": "stopped",
+          "strongs": "G3973",
+          "lemma": "παύω",
+          "translit": "pauomai"
+        },
+        {
+          "text": "giving",
+          "strongs": "G2168",
+          "lemma": "εὐχαριστέω",
+          "translit": "eucharistōn"
+        },
+        {
+          "text": "thanks",
+          "strongs": "G2168",
+          "lemma": "εὐχαριστέω",
+          "translit": null
+        },
+        {
+          "text": "for",
+          "strongs": "G5228",
+          "lemma": "ὑπέρ",
+          "translit": "hyper"
+        },
+        {
+          "text": "you,",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "hymōn"
+        },
+        {
+          "text": "remembering",
+          "strongs": "G3417",
+          "lemma": "μνεία",
+          "translit": "mneian"
+        },
+        {
+          "text": "you",
+          "strongs": "G3417",
+          "lemma": "μνεία",
+          "translit": null
+        },
+        {
+          "text": "in",
+          "strongs": "G1909",
+          "lemma": "ἐπί",
+          "translit": "epi"
+        },
+        {
+          "text": "my",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "mou"
+        },
+        {
+          "text": "prayers",
+          "strongs": "G4335",
+          "lemma": "προσευχή",
+          "translit": "proseuchōn"
+        }
+      ],
+      "text": "do not cease giving thanks for you, while making mention [of you] in my prayers;"
+    },
+    {
+      "number": 17,
+      "tokens": [
+        {
+          "text": "and",
+          "strongs": "G2443",
+          "lemma": "ἵνα",
+          "translit": "hina"
+        },
+        {
+          "text": "asking",
+          "strongs": "G2443",
+          "lemma": "ἵνα",
+          "translit": null
+        },
+        {
+          "text": "that",
+          "strongs": "G2443",
+          "lemma": "ἵνα",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "ho"
+        },
+        {
+          "text": "God",
+          "strongs": "G2316",
+          "lemma": "θεός",
+          "translit": "Theos"
+        },
+        {
+          "text": "of",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "hēmōn"
+        },
+        {
+          "text": "our",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": null
+        },
+        {
+          "text": "Lord",
+          "strongs": "G2962",
+          "lemma": "κύριος",
+          "translit": "Kyriou"
+        },
+        {
+          "text": "Jesus",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": "Iēsou"
+        },
+        {
+          "text": "Christ,",
+          "strongs": "G5547",
+          "lemma": "Χριστός",
+          "translit": "Christou"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "ho"
+        },
+        {
+          "text": "glorious",
+          "strongs": "G1391",
+          "lemma": "δόξα",
+          "translit": "doxēs"
+        },
+        {
+          "text": "Father,",
+          "strongs": "G3962",
+          "lemma": "πατήρ",
+          "translit": "Patēr"
+        },
+        {
+          "text": "may",
+          "strongs": "G1325",
+          "lemma": "δίδωμι",
+          "translit": "dōē"
+        },
+        {
+          "text": "give",
+          "strongs": "G1325",
+          "lemma": "δίδωμι",
+          "translit": null
+        },
+        {
+          "text": "you",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "hymin"
+        },
+        {
+          "text": "a",
+          "strongs": "G4151",
+          "lemma": "πνεῦμα",
+          "translit": "pneuma"
+        },
+        {
+          "text": "spirit",
+          "strongs": "G4151",
+          "lemma": "πνεῦμα",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G4678",
+          "lemma": "σοφία",
+          "translit": "sophias"
+        },
+        {
+          "text": "wisdom",
+          "strongs": "G4678",
+          "lemma": "σοφία",
+          "translit": null
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "revelation",
+          "strongs": "G602",
+          "lemma": "ἀποκάλυψις",
+          "translit": "apokalypseōs"
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "your",
+          "strongs": "G1922",
+          "lemma": "ἐπίγνωσις",
+          "translit": "epignōsei"
+        },
+        {
+          "text": "knowledge",
+          "strongs": "G1922",
+          "lemma": "ἐπίγνωσις",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "Him.",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": null
+        }
+      ],
+      "text": "that the God of our Lord Jesus Christ, the Father of glory, may give to you a spirit of wisdom and of revelation in the knowledge of Him."
+    },
+    {
+      "number": 18,
+      "tokens": [
+        {
+          "text": "I",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tous"
+        },
+        {
+          "text": "ask",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "that",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "eyes",
+          "strongs": "G3788",
+          "lemma": "ὀφθαλμός",
+          "translit": "ophthalmous"
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēs"
+        },
+        {
+          "text": "your",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "hymōn"
+        },
+        {
+          "text": "heart",
+          "strongs": "G2588",
+          "lemma": "καρδία",
+          "translit": "kardias"
+        },
+        {
+          "text": "may",
+          "strongs": "G5461",
+          "lemma": "φωτίζω",
+          "translit": "pephōtismenous"
+        },
+        {
+          "text": "be",
+          "strongs": "G5461",
+          "lemma": "φωτίζω",
+          "translit": null
+        },
+        {
+          "text": "enlightened,",
+          "strongs": "G5461",
+          "lemma": "φωτίζω",
+          "translit": null
+        },
+        {
+          "text": "so",
+          "strongs": "G1519",
+          "lemma": "εἰς",
+          "translit": "eis"
+        },
+        {
+          "text": "that",
+          "strongs": "G1519",
+          "lemma": "εἰς",
+          "translit": null
+        },
+        {
+          "text": "you",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "hymas"
+        },
+        {
+          "text": "may",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": "eidenai"
+        },
+        {
+          "text": "know",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "hē"
+        },
+        {
+          "text": "hope",
+          "strongs": "G1680",
+          "lemma": "ἐλπίς",
+          "translit": "elpis"
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēs"
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "calling,",
+          "strongs": "G2821",
+          "lemma": "κλῆσις",
+          "translit": "klēseōs"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "ho"
+        },
+        {
+          "text": "riches",
+          "strongs": "G4149",
+          "lemma": "πλοῦτος",
+          "translit": "ploutos"
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēs"
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "glorious",
+          "strongs": "G1391",
+          "lemma": "δόξα",
+          "translit": "doxēs"
+        },
+        {
+          "text": "inheritance",
+          "strongs": "G2817",
+          "lemma": "κληρονομία",
+          "translit": "klēronomias"
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tois"
+        },
+        {
+          "text": "saints,",
+          "strongs": "G40",
+          "lemma": "ἅγιος",
+          "translit": "hagiois"
+        }
+      ],
+      "text": "[I pray that] the eyes of your heart may be enlightened, so that you will know what is the hope of His calling, what are the riches of the glory of His inheritance in the saints,"
+    },
+    {
+      "number": 19,
+      "tokens": [
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "to"
+        },
+        {
+          "text": "surpassing",
+          "strongs": "G5235",
+          "lemma": "ὑπερβάλλω",
+          "translit": "hyperballon"
+        },
+        {
+          "text": "greatness",
+          "strongs": "G3174",
+          "lemma": "μέγεθος",
+          "translit": "megethos"
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēs"
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "power",
+          "strongs": "G1411",
+          "lemma": "δύναμις",
+          "translit": "dynameōs"
+        },
+        {
+          "text": "to",
+          "strongs": "G1519",
+          "lemma": "εἰς",
+          "translit": "eis"
+        },
+        {
+          "text": "us",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "hēmas"
+        },
+        {
+          "text": "who",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tous"
+        },
+        {
+          "text": "believe.",
+          "strongs": "G4100",
+          "lemma": "πιστεύω",
+          "translit": "pisteuontas"
+        },
+        {
+          "text": "He",
+          "strongs": "G2596",
+          "lemma": "κατά",
+          "translit": "kata"
+        },
+        {
+          "text": "displayed",
+          "strongs": "G2596",
+          "lemma": "κατά",
+          "translit": null
+        },
+        {
+          "text": "this",
+          "strongs": "G2596",
+          "lemma": "κατά",
+          "translit": null
+        },
+        {
+          "text": "power",
+          "strongs": "G2596",
+          "lemma": "κατά",
+          "translit": null
+        },
+        {
+          "text": "in",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēn"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "working",
+          "strongs": "G1753",
+          "lemma": "ἐνέργεια",
+          "translit": "energeian"
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēs"
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "mighty",
+          "strongs": "G2479",
+          "lemma": "ἰσχύς",
+          "translit": "ischyos"
+        },
+        {
+          "text": "strength,",
+          "strongs": "G2904",
+          "lemma": "κράτος",
+          "translit": "kratous"
+        }
+      ],
+      "text": "and what is the surpassing greatness of His power toward us who believe. [These are] in accordance with the working of the strength of His might"
+    },
+    {
+      "number": 20,
+      "tokens": [
+        {
+          "text": "which",
+          "strongs": "G3739",
+          "lemma": "ὅς",
+          "translit": "hēn"
+        },
+        {
+          "text": "He",
+          "strongs": "G1754",
+          "lemma": "ἐνεργέω",
+          "translit": "enērgēken"
+        },
+        {
+          "text": "exerted",
+          "strongs": "G1754",
+          "lemma": "ἐνεργέω",
+          "translit": null
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "Christ",
+          "strongs": "G5547",
+          "lemma": "Χριστός",
+          "translit": "Christō"
+        },
+        {
+          "text": "when",
+          "strongs": "G1453",
+          "lemma": "ἐγείρω",
+          "translit": "egeiras"
+        },
+        {
+          "text": "He",
+          "strongs": "G1453",
+          "lemma": "ἐγείρω",
+          "translit": null
+        },
+        {
+          "text": "raised",
+          "strongs": "G1453",
+          "lemma": "ἐγείρω",
+          "translit": null
+        },
+        {
+          "text": "Him",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "auton"
+        },
+        {
+          "text": "from",
+          "strongs": "G1537",
+          "lemma": "ἐκ",
+          "translit": "ek"
+        },
+        {
+          "text": "the",
+          "strongs": "G3498",
+          "lemma": "νεκρός",
+          "translit": "nekrōn"
+        },
+        {
+          "text": "dead",
+          "strongs": "G3498",
+          "lemma": "νεκρός",
+          "translit": null
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "seated",
+          "strongs": "G2523",
+          "lemma": "καθίζω",
+          "translit": "kathisas"
+        },
+        {
+          "text": "Him",
+          "strongs": "G2523",
+          "lemma": "καθίζω",
+          "translit": null
+        },
+        {
+          "text": "at",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "right",
+          "strongs": "G1188",
+          "lemma": "δεξιός",
+          "translit": "dexia"
+        },
+        {
+          "text": "hand",
+          "strongs": "G1188",
+          "lemma": "δεξιός",
+          "translit": null
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tois"
+        },
+        {
+          "text": "heavenly",
+          "strongs": "G2032",
+          "lemma": "ἐπουράνιος",
+          "translit": "epouraniois"
+        },
+        {
+          "text": "realms,",
+          "strongs": "G2032",
+          "lemma": "ἐπουράνιος",
+          "translit": null
+        }
+      ],
+      "text": "which He brought about in Christ, when He raised Him from the dead and seated Him at His right hand in the heavenly [places],"
+    },
+    {
+      "number": 21,
+      "tokens": [
+        {
+          "text": "far",
+          "strongs": "G5231",
+          "lemma": "ὑπεράνω",
+          "translit": "hyperanō"
+        },
+        {
+          "text": "above",
+          "strongs": "G5231",
+          "lemma": "ὑπεράνω",
+          "translit": null
+        },
+        {
+          "text": "all",
+          "strongs": "G3956",
+          "lemma": "πᾶς",
+          "translit": "pasēs"
+        },
+        {
+          "text": "rule",
+          "strongs": "G746",
+          "lemma": "ἀρχή",
+          "translit": "archēs"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "authority,",
+          "strongs": "G1849",
+          "lemma": "ἐξουσία",
+          "translit": "exousias"
+        },
+        {
+          "text": "power",
+          "strongs": "G1411",
+          "lemma": "δύναμις",
+          "translit": "dynameōs"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "dominion,",
+          "strongs": "G2963",
+          "lemma": "κυριότης",
+          "translit": "kyriotētos"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "every",
+          "strongs": "G3956",
+          "lemma": "πᾶς",
+          "translit": "pantos"
+        },
+        {
+          "text": "name",
+          "strongs": "G3686",
+          "lemma": "ὄνομα",
+          "translit": "onomatos"
+        },
+        {
+          "text": "that",
+          "strongs": "G3687",
+          "lemma": "ὀνομάζω",
+          "translit": "onomazomenou"
+        },
+        {
+          "text": "is",
+          "strongs": "G3687",
+          "lemma": "ὀνομάζω",
+          "translit": null
+        },
+        {
+          "text": "named,",
+          "strongs": "G3687",
+          "lemma": "ὀνομάζω",
+          "translit": null
+        },
+        {
+          "text": "not",
+          "strongs": "G3756",
+          "lemma": "οὐ",
+          "translit": "ou"
+        },
+        {
+          "text": "only",
+          "strongs": "G3440",
+          "lemma": "μόνον",
+          "translit": "monon"
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "this",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": "toutō"
+        },
+        {
+          "text": "age,",
+          "strongs": "G165",
+          "lemma": "αἰών",
+          "translit": "aiōni"
+        },
+        {
+          "text": "but",
+          "strongs": "G235",
+          "lemma": "ἀλλά",
+          "translit": "alla"
+        },
+        {
+          "text": "also",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tō"
+        },
+        {
+          "text": "one",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G3195",
+          "lemma": "μέλλω",
+          "translit": "mellonti"
+        },
+        {
+          "text": "come.",
+          "strongs": "G3195",
+          "lemma": "μέλλω",
+          "translit": null
+        }
+      ],
+      "text": "far above all rule and authority and power and dominion, and every name that is named, not only in this age but also in the one to come."
+    },
+    {
+      "number": 22,
+      "tokens": [
+        {
+          "text": "And",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "God",
+          "strongs": "G5293",
+          "lemma": "ὑποτάσσω",
+          "translit": "hypetaxen"
+        },
+        {
+          "text": "put",
+          "strongs": "G5293",
+          "lemma": "ὑποτάσσω",
+          "translit": null
+        },
+        {
+          "text": "everything",
+          "strongs": "G3956",
+          "lemma": "πᾶς",
+          "translit": "panta"
+        },
+        {
+          "text": "under",
+          "strongs": "G5259",
+          "lemma": "ὑπό",
+          "translit": "hypo"
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "feet",
+          "strongs": "G4228",
+          "lemma": "πούς",
+          "translit": "podas"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "made",
+          "strongs": "G1325",
+          "lemma": "δίδωμι",
+          "translit": "edōken"
+        },
+        {
+          "text": "Him",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "auton"
+        },
+        {
+          "text": "head",
+          "strongs": "G2776",
+          "lemma": "κεφαλή",
+          "translit": "kephalēn"
+        },
+        {
+          "text": "over",
+          "strongs": "G5228",
+          "lemma": "ὑπέρ",
+          "translit": "hyper"
+        },
+        {
+          "text": "everything",
+          "strongs": "G3956",
+          "lemma": "πᾶς",
+          "translit": "panta"
+        },
+        {
+          "text": "for",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tē"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "church,",
+          "strongs": "G1577",
+          "lemma": "ἐκκλησία",
+          "translit": "ekklēsia"
+        }
+      ],
+      "text": "And He put all things in subjection under His feet, and gave Him as head over all things to the church,"
+    },
+    {
+      "number": 23,
+      "tokens": [
+        {
+          "text": "which",
+          "strongs": "G3748",
+          "lemma": "ὅστις",
+          "translit": "hētis"
+        },
+        {
+          "text": "is",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "body,",
+          "strongs": "G4983",
+          "lemma": "σῶμα",
+          "translit": "sōma"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "to"
+        },
+        {
+          "text": "fullness",
+          "strongs": "G4138",
+          "lemma": "πλήρωμα",
+          "translit": "plērōma"
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tou"
+        },
+        {
+          "text": "Him",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "who",
+          "strongs": "G4137",
+          "lemma": "πληρόω",
+          "translit": "plēroumenou"
+        },
+        {
+          "text": "fills",
+          "strongs": "G4137",
+          "lemma": "πληρόω",
+          "translit": null
+        },
+        {
+          "text": "all",
+          "strongs": "G3956",
+          "lemma": "πᾶς",
+          "translit": "panta"
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "all.",
+          "strongs": "G3956",
+          "lemma": "πᾶς",
+          "translit": "pasin"
+        }
+      ],
+      "text": "which is His body, the fullness of Him who fills all in all."
+    }
+  ]
+}

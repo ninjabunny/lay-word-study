@@ -575,6 +575,14 @@ body[data-highlight="varied"] .wl-item[data-wl-lemma]:not([data-varied]) .wl-eng
 .nav-btn:disabled { opacity: 0.35; cursor: default; }
 
 .nav-mode { margin-left: 0.75rem; }
+.nav-book { min-width: 8rem; }
+.nav-chapter { min-width: 3.5rem; }
+
+@media (max-width: 600px) {
+  .chapter-nav { gap: 0.3rem; padding: 0 0.5rem; }
+  .nav-select { min-width: 0; font-size: 0.85rem; }
+  .nav-mode { margin-left: 0.25rem; max-width: 30vw; }
+}
 
 .nav-select {
   height: 2rem;

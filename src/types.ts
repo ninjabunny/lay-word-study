@@ -15,14 +15,20 @@ export interface Chapter {
   verses: Verse[];
 }
 
-export interface LexiconEntry {
-  lemma: string;
-  translit: string;
-  def: string;
+/** One row of public/data/lex-index.json (keys kept short — the file covers the whole NT). */
+export interface LexIndexEntry {
+  t: string;  // transliteration
+  g: string;  // short gloss (from BDAG sense 1)
+  b?: 1;      // has a BDAG entry
+  k?: 1;      // has a Kittel/TDNT entry
+}
+
+export interface FullEntry {
+  bdag?: string;
+  kittel?: string;
 }
 
 export interface LexiconData {
-  defs: Record<string, LexiconEntry>; // keyed by Greek lemma e.g. "λόγος"
-  kittel: Set<string>;                // Greek lemmas with Kittel/TDNT entries
-  kittelDefs: Record<string, string>; // lemma → Kittel definition text
+  index: Record<string, LexIndexEntry>;          // keyed by Greek lemma e.g. "λόγος"
+  full: (lemma: string) => Promise<FullEntry>;   // full definitions, fetched lazily by shard
 }

@@ -1,0 +1,5349 @@
+{
+  "reference": {
+    "book": "John",
+    "chapter": 9
+  },
+  "translation": "NASB",
+  "verses": [
+    {
+      "number": 1,
+      "tokens": [
+        {
+          "text": "Now",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "Kai"
+        },
+        {
+          "text": "as",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": null
+        },
+        {
+          "text": "Jesus",
+          "strongs": "G3855",
+          "lemma": "παράγω",
+          "translit": "paragōn"
+        },
+        {
+          "text": "was",
+          "strongs": "G3855",
+          "lemma": "παράγω",
+          "translit": null
+        },
+        {
+          "text": "passing",
+          "strongs": "G3855",
+          "lemma": "παράγω",
+          "translit": null
+        },
+        {
+          "text": "by,",
+          "strongs": "G3855",
+          "lemma": "παράγω",
+          "translit": null
+        },
+        {
+          "text": "He",
+          "strongs": "G3708",
+          "lemma": "ὁράω",
+          "translit": "eiden"
+        },
+        {
+          "text": "saw",
+          "strongs": "G3708",
+          "lemma": "ὁράω",
+          "translit": null
+        },
+        {
+          "text": "a",
+          "strongs": "G444",
+          "lemma": "ἄνθρωπος",
+          "translit": "anthrōpon"
+        },
+        {
+          "text": "man",
+          "strongs": "G444",
+          "lemma": "ἄνθρωπος",
+          "translit": null
+        },
+        {
+          "text": "blind",
+          "strongs": "G5185",
+          "lemma": "τυφλός",
+          "translit": "typhlon"
+        },
+        {
+          "text": "from",
+          "strongs": "G1537",
+          "lemma": "ἐκ",
+          "translit": "ek"
+        },
+        {
+          "text": "birth,",
+          "strongs": "G1079",
+          "lemma": "γενετή",
+          "translit": "genetēs"
+        }
+      ],
+      "text": "As He passed by, He saw a man blind from birth."
+    },
+    {
+      "number": 2,
+      "tokens": [
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "disciples",
+          "strongs": "G3101",
+          "lemma": "μαθητής",
+          "translit": "mathētai"
+        },
+        {
+          "text": "asked",
+          "strongs": "G2065",
+          "lemma": "ἐρωτάω",
+          "translit": "ērōtēsan"
+        },
+        {
+          "text": "Him",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "auton"
+        },
+        {
+          "text": "“Rabbi,",
+          "strongs": "G4461",
+          "lemma": "ῥαββί",
+          "translit": "Rhabbi"
+        },
+        {
+          "text": "who",
+          "strongs": "G5101",
+          "lemma": "τίς",
+          "translit": "tis"
+        },
+        {
+          "text": "sinned,",
+          "strongs": "G264",
+          "lemma": "ἁμαρτάνω",
+          "translit": "hēmarten"
+        },
+        {
+          "text": "this",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": "houtos"
+        },
+        {
+          "text": "man",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": null
+        },
+        {
+          "text": "or",
+          "strongs": "G2228",
+          "lemma": "ἤ",
+          "translit": "ē"
+        },
+        {
+          "text": "his",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "parents,",
+          "strongs": "G1118",
+          "lemma": "γονεύς",
+          "translit": "goneis"
+        },
+        {
+          "text": "that",
+          "strongs": "G2443",
+          "lemma": "ἵνα",
+          "translit": "hina"
+        },
+        {
+          "text": "he",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "gennēthē"
+        },
+        {
+          "text": "was",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "born",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "blind",
+          "strongs": "G5185",
+          "lemma": "τυφλός",
+          "translit": "typhlos"
+        },
+        {
+          "text": "?",
+          "strongs": "G5185",
+          "lemma": "τυφλός",
+          "translit": null
+        }
+      ],
+      "text": "And His disciples asked Him, 'Rabbi, who sinned, this man or his parents, that he would be born blind?'"
+    },
+    {
+      "number": 3,
+      "tokens": [
+        {
+          "text": "Jesus",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": "Iēsous"
+        },
+        {
+          "text": "answered,",
+          "strongs": "G611",
+          "lemma": "ἀποκρίνομαι",
+          "translit": "Apekrithē"
+        },
+        {
+          "text": "“Neither",
+          "strongs": "G3777",
+          "lemma": "οὔτε",
+          "translit": "Oute"
+        },
+        {
+          "text": "this",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": "houtos"
+        },
+        {
+          "text": "man",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": null
+        },
+        {
+          "text": "nor",
+          "strongs": "G3777",
+          "lemma": "οὔτε",
+          "translit": "oute"
+        },
+        {
+          "text": "his",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "parents",
+          "strongs": "G1118",
+          "lemma": "γονεύς",
+          "translit": "goneis"
+        },
+        {
+          "text": "sinned,",
+          "strongs": "G264",
+          "lemma": "ἁμαρτάνω",
+          "translit": "hēmarten"
+        },
+        {
+          "text": "but",
+          "strongs": "G235",
+          "lemma": "ἀλλά",
+          "translit": "all’"
+        },
+        {
+          "text": "this",
+          "strongs": "G2443",
+          "lemma": "ἵνα",
+          "translit": "hina"
+        },
+        {
+          "text": "happened",
+          "strongs": "G2443",
+          "lemma": "ἵνα",
+          "translit": null
+        },
+        {
+          "text": "so",
+          "strongs": "G2443",
+          "lemma": "ἵνα",
+          "translit": null
+        },
+        {
+          "text": "that",
+          "strongs": "G2443",
+          "lemma": "ἵνα",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "ta"
+        },
+        {
+          "text": "works",
+          "strongs": "G2041",
+          "lemma": "ἔργον",
+          "translit": "erga"
+        },
+        {
+          "text": "of",
+          "strongs": "G2316",
+          "lemma": "θεός",
+          "translit": "Theou"
+        },
+        {
+          "text": "God",
+          "strongs": "G2316",
+          "lemma": "θεός",
+          "translit": null
+        },
+        {
+          "text": "would",
+          "strongs": "G5319",
+          "lemma": "φανερόω",
+          "translit": "phanerōthē"
+        },
+        {
+          "text": "be",
+          "strongs": "G5319",
+          "lemma": "φανερόω",
+          "translit": null
+        },
+        {
+          "text": "displayed",
+          "strongs": "G5319",
+          "lemma": "φανερόω",
+          "translit": null
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "him.",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autō"
+        }
+      ],
+      "text": "Jesus answered, '[It was] neither [that] this man sinned, nor his parents; but [it was] so that the works of God might be displayed in him."
+    },
+    {
+      "number": 4,
+      "tokens": [
+        {
+          "text": "While",
+          "strongs": "G2193",
+          "lemma": "ἕως",
+          "translit": "heōs"
+        },
+        {
+          "text": "it",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "is",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        },
+        {
+          "text": "daytime,",
+          "strongs": "G2250",
+          "lemma": "ἡμέρα",
+          "translit": "hēmera"
+        },
+        {
+          "text": "we",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "hēmas"
+        },
+        {
+          "text": "must",
+          "strongs": "G1163",
+          "lemma": "δεῖ",
+          "translit": "dei"
+        },
+        {
+          "text": "do",
+          "strongs": "G2038",
+          "lemma": "ἐργάζομαι",
+          "translit": "ergazesthai"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "ta"
+        },
+        {
+          "text": "works",
+          "strongs": "G2041",
+          "lemma": "ἔργον",
+          "translit": "erga"
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tou"
+        },
+        {
+          "text": "Him",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "who",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "sent",
+          "strongs": "G3992",
+          "lemma": "πέμπω",
+          "translit": "pempsantos"
+        },
+        {
+          "text": "Me.",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "me"
+        },
+        {
+          "text": "Night",
+          "strongs": "G3571",
+          "lemma": "νύξ",
+          "translit": "nyx"
+        },
+        {
+          "text": "is",
+          "strongs": "G2064",
+          "lemma": "ἔρχομαι",
+          "translit": "erchetai"
+        },
+        {
+          "text": "coming,",
+          "strongs": "G2064",
+          "lemma": "ἔρχομαι",
+          "translit": null
+        },
+        {
+          "text": "when",
+          "strongs": "G3753",
+          "lemma": "ὅτε",
+          "translit": "hote"
+        },
+        {
+          "text": "no",
+          "strongs": "G3762",
+          "lemma": "οὐδείς",
+          "translit": "oudeis"
+        },
+        {
+          "text": "one",
+          "strongs": "G3762",
+          "lemma": "οὐδείς",
+          "translit": null
+        },
+        {
+          "text": "can",
+          "strongs": "G1410",
+          "lemma": "δύναμαι",
+          "translit": "dynatai"
+        },
+        {
+          "text": "work.",
+          "strongs": "G2038",
+          "lemma": "ἐργάζομαι",
+          "translit": "ergazesthai"
+        }
+      ],
+      "text": "'We must work the works of Him who sent Me as long as it is day; night is coming when no one can work."
+    },
+    {
+      "number": 5,
+      "tokens": [
+        {
+          "text": "While",
+          "strongs": "G3752",
+          "lemma": "ὅταν",
+          "translit": "hotan"
+        },
+        {
+          "text": "I",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "ō"
+        },
+        {
+          "text": "am",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tō"
+        },
+        {
+          "text": "world,",
+          "strongs": "G2889",
+          "lemma": "κόσμος",
+          "translit": "kosmō"
+        },
+        {
+          "text": "I",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "eimi"
+        },
+        {
+          "text": "am",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G5457",
+          "lemma": "φῶς",
+          "translit": "phōs"
+        },
+        {
+          "text": "light",
+          "strongs": "G5457",
+          "lemma": "φῶς",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tou"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "world.",
+          "strongs": "G2889",
+          "lemma": "κόσμος",
+          "translit": "kosmou"
+        }
+      ],
+      "text": "'While I am in the world, I am the Light of the world.'"
+    },
+    {
+      "number": 6,
+      "tokens": [
+        {
+          "text": "When",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "eipōn"
+        },
+        {
+          "text": "Jesus",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": null
+        },
+        {
+          "text": "had",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": null
+        },
+        {
+          "text": "said",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": null
+        },
+        {
+          "text": "this,",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": "Tauta"
+        },
+        {
+          "text": "He",
+          "strongs": "G4429",
+          "lemma": "πτύω",
+          "translit": "eptysen"
+        },
+        {
+          "text": "spat",
+          "strongs": "G4429",
+          "lemma": "πτύω",
+          "translit": null
+        },
+        {
+          "text": "on",
+          "strongs": "G5476",
+          "lemma": "χαμαί",
+          "translit": "chamai"
+        },
+        {
+          "text": "the",
+          "strongs": "G5476",
+          "lemma": "χαμαί",
+          "translit": null
+        },
+        {
+          "text": "ground,",
+          "strongs": "G5476",
+          "lemma": "χαμαί",
+          "translit": null
+        },
+        {
+          "text": "made",
+          "strongs": "G4160",
+          "lemma": "ποιέω",
+          "translit": "epoiēsen"
+        },
+        {
+          "text": "some",
+          "strongs": "G4081",
+          "lemma": "πηλός",
+          "translit": "pēlon"
+        },
+        {
+          "text": "mud",
+          "strongs": "G4081",
+          "lemma": "πηλός",
+          "translit": null
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "applied",
+          "strongs": "G2025",
+          "lemma": "ἐπιχρίω",
+          "translit": "epechrisen"
+        },
+        {
+          "text": "it",
+          "strongs": "G4081",
+          "lemma": "πηλός",
+          "translit": "pēlon"
+        },
+        {
+          "text": "to",
+          "strongs": "G1909",
+          "lemma": "ἐπί",
+          "translit": "epi"
+        },
+        {
+          "text": "the",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "man’s",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": null
+        },
+        {
+          "text": "eyes.",
+          "strongs": "G3788",
+          "lemma": "ὀφθαλμός",
+          "translit": "ophthalmous"
+        }
+      ],
+      "text": "When He had said this, He spat on the ground, and made clay of the spittle, and applied the clay to his eyes,"
+    },
+    {
+      "number": 7,
+      "tokens": [
+        {
+          "text": "Then",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "He",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "eipen"
+        },
+        {
+          "text": "told",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": null
+        },
+        {
+          "text": "him,",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autō"
+        },
+        {
+          "text": "“Go,",
+          "strongs": "G5217",
+          "lemma": "ὑπάγω",
+          "translit": "Hypage"
+        },
+        {
+          "text": "wash",
+          "strongs": "G3538",
+          "lemma": "νίπτω",
+          "translit": "nipsai"
+        },
+        {
+          "text": "in",
+          "strongs": "G1519",
+          "lemma": "εἰς",
+          "translit": "eis"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēn"
+        },
+        {
+          "text": "pool",
+          "strongs": "G2861",
+          "lemma": "κολυμβήθρα",
+          "translit": "kolymbēthran"
+        },
+        {
+          "text": "of",
+          "strongs": "G4611",
+          "lemma": "Σιλωάμ",
+          "translit": "Silōam"
+        },
+        {
+          "text": "Siloam",
+          "strongs": "G4611",
+          "lemma": "Σιλωάμ",
+          "translit": null
+        },
+        {
+          "text": "(which",
+          "strongs": "G3739",
+          "lemma": "ὅς",
+          "translit": "ho"
+        },
+        {
+          "text": "means",
+          "strongs": "G2059",
+          "lemma": "ἑρμηνεύω",
+          "translit": "hermēneuetai"
+        },
+        {
+          "text": "Sent",
+          "strongs": "G649",
+          "lemma": "ἀποστέλλω",
+          "translit": "Apestalmenos"
+        },
+        {
+          "text": ").",
+          "strongs": "G649",
+          "lemma": "ἀποστέλλω",
+          "translit": null
+        },
+        {
+          "text": "So",
+          "strongs": "G3767",
+          "lemma": "οὖν",
+          "translit": "oun"
+        },
+        {
+          "text": "the",
+          "strongs": "G565",
+          "lemma": "ἀπέρχομαι",
+          "translit": "apēlthen"
+        },
+        {
+          "text": "man",
+          "strongs": "G565",
+          "lemma": "ἀπέρχομαι",
+          "translit": null
+        },
+        {
+          "text": "went",
+          "strongs": "G565",
+          "lemma": "ἀπέρχομαι",
+          "translit": null
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "washed,",
+          "strongs": "G3538",
+          "lemma": "νίπτω",
+          "translit": "enipsato"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "came",
+          "strongs": "G2064",
+          "lemma": "ἔρχομαι",
+          "translit": "ēlthen"
+        },
+        {
+          "text": "back",
+          "strongs": "G2064",
+          "lemma": "ἔρχομαι",
+          "translit": null
+        },
+        {
+          "text": "seeing.",
+          "strongs": "G991",
+          "lemma": "βλέπω",
+          "translit": "blepōn"
+        }
+      ],
+      "text": "and said to him, 'Go, wash in the pool of Siloam ' (which is translated, Sent). So he went away and washed, and came [back] seeing."
+    },
+    {
+      "number": 8,
+      "tokens": [
+        {
+          "text": "At",
+          "strongs": "G3767",
+          "lemma": "οὖν",
+          "translit": "oun"
+        },
+        {
+          "text": "this,",
+          "strongs": "G3767",
+          "lemma": "οὖν",
+          "translit": null
+        },
+        {
+          "text": "his",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "Hoi"
+        },
+        {
+          "text": "neighbors",
+          "strongs": "G1069",
+          "lemma": "γείτων",
+          "translit": "geitones"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "those",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "hoi"
+        },
+        {
+          "text": "who",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "had",
+          "strongs": "G2334",
+          "lemma": "θεωρέω",
+          "translit": "theōrountes"
+        },
+        {
+          "text": "formerly",
+          "strongs": "G2334",
+          "lemma": "θεωρέω",
+          "translit": null
+        },
+        {
+          "text": "seen",
+          "strongs": "G2334",
+          "lemma": "θεωρέω",
+          "translit": null
+        },
+        {
+          "text": "him",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "auton"
+        },
+        {
+          "text": "begging",
+          "strongs": "G4319",
+          "lemma": "προσαιτέω",
+          "translit": "prosaitēs"
+        },
+        {
+          "text": "began",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "elegon"
+        },
+        {
+          "text": "to",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": null
+        },
+        {
+          "text": "ask,",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": null
+        },
+        {
+          "text": "“Isn’t",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "this",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": "houtos"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "ho"
+        },
+        {
+          "text": "man",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "who",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "used",
+          "strongs": "G2521",
+          "lemma": "κάθημαι",
+          "translit": "kathēmenos"
+        },
+        {
+          "text": "to",
+          "strongs": "G2521",
+          "lemma": "κάθημαι",
+          "translit": null
+        },
+        {
+          "text": "sit",
+          "strongs": "G2521",
+          "lemma": "κάθημαι",
+          "translit": null
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "beg",
+          "strongs": "G4319",
+          "lemma": "προσαιτέω",
+          "translit": "prosaitōn"
+        },
+        {
+          "text": "?",
+          "strongs": "G4319",
+          "lemma": "προσαιτέω",
+          "translit": null
+        }
+      ],
+      "text": "Therefore the neighbors, and those who previously saw him as a beggar, were saying, 'Is not this the one who used to sit and beg?'"
+    },
+    {
+      "number": 9,
+      "tokens": [
+        {
+          "text": "Some",
+          "strongs": "G243",
+          "lemma": "ἄλλος",
+          "translit": "Alloi"
+        },
+        {
+          "text": "claimed",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "elegon"
+        },
+        {
+          "text": "that",
+          "strongs": "G3754",
+          "lemma": "ὅτι",
+          "translit": "hoti"
+        },
+        {
+          "text": "he",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": "Houtos"
+        },
+        {
+          "text": "was,",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "but",
+          "strongs": "G243",
+          "lemma": "ἄλλος",
+          "translit": "alloi"
+        },
+        {
+          "text": "others",
+          "strongs": "G243",
+          "lemma": "ἄλλος",
+          "translit": null
+        },
+        {
+          "text": "said,",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "elegon"
+        },
+        {
+          "text": "“No,",
+          "strongs": "G3780",
+          "lemma": "οὐχί",
+          "translit": "Ouchi"
+        },
+        {
+          "text": "he",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "just",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        },
+        {
+          "text": "looks",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        },
+        {
+          "text": "like",
+          "strongs": "G3664",
+          "lemma": "ὅμοιος",
+          "translit": "homoios"
+        },
+        {
+          "text": "him.",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autō"
+        },
+        {
+          "text": "But",
+          "strongs": "G1565",
+          "lemma": "ἐκεῖνος",
+          "translit": "Ekeinos"
+        },
+        {
+          "text": "the",
+          "strongs": "G1565",
+          "lemma": "ἐκεῖνος",
+          "translit": null
+        },
+        {
+          "text": "man",
+          "strongs": "G1565",
+          "lemma": "ἐκεῖνος",
+          "translit": null
+        },
+        {
+          "text": "kept",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "elegen"
+        },
+        {
+          "text": "saying",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": null
+        },
+        {
+          "text": "“I",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "Egō"
+        },
+        {
+          "text": "am",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "eimi"
+        },
+        {
+          "text": "the",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        },
+        {
+          "text": "one.",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        }
+      ],
+      "text": "Others were saying, 'This is he,' [still] others were saying, 'No, but he is like him.' He kept saying, 'I am the one.'"
+    },
+    {
+      "number": 10,
+      "tokens": [
+        {
+          "text": "“How",
+          "strongs": "G4459",
+          "lemma": "πῶς",
+          "translit": "Pōs"
+        },
+        {
+          "text": "then",
+          "strongs": "G3767",
+          "lemma": "οὖν",
+          "translit": "oun"
+        },
+        {
+          "text": "were",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "sou"
+        },
+        {
+          "text": "your",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": null
+        },
+        {
+          "text": "eyes",
+          "strongs": "G3788",
+          "lemma": "ὀφθαλμός",
+          "translit": "ophthalmoi"
+        },
+        {
+          "text": "opened",
+          "strongs": "G455",
+          "lemma": "ἀνοίγω",
+          "translit": "ēneōchthēsan"
+        },
+        {
+          "text": "?",
+          "strongs": "G455",
+          "lemma": "ἀνοίγω",
+          "translit": null
+        },
+        {
+          "text": "they",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "Elegon"
+        },
+        {
+          "text": "asked",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": null
+        }
+      ],
+      "text": "So they were saying to him, 'How then were your eyes opened?'"
+    },
+    {
+      "number": 11,
+      "tokens": [
+        {
+          "text": "He",
+          "strongs": "G1565",
+          "lemma": "ἐκεῖνος",
+          "translit": "ekeinos"
+        },
+        {
+          "text": "answered,",
+          "strongs": "G611",
+          "lemma": "ἀποκρίνομαι",
+          "translit": "Apekrithē"
+        },
+        {
+          "text": "“The",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "Ho"
+        },
+        {
+          "text": "man",
+          "strongs": "G444",
+          "lemma": "ἄνθρωπος",
+          "translit": "anthrōpos"
+        },
+        {
+          "text": "they",
+          "strongs": "G3004",
+          "lemma": "λέγω",
+          "translit": "legomenos"
+        },
+        {
+          "text": "call",
+          "strongs": "G3004",
+          "lemma": "λέγω",
+          "translit": null
+        },
+        {
+          "text": "Jesus",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": "Iēsous"
+        },
+        {
+          "text": "made",
+          "strongs": "G4160",
+          "lemma": "ποιέω",
+          "translit": "epoiēsen"
+        },
+        {
+          "text": "some",
+          "strongs": "G4081",
+          "lemma": "πηλός",
+          "translit": "pēlon"
+        },
+        {
+          "text": "mud",
+          "strongs": "G4081",
+          "lemma": "πηλός",
+          "translit": null
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "anointed",
+          "strongs": "G2025",
+          "lemma": "ἐπιχρίω",
+          "translit": "epechrisen"
+        },
+        {
+          "text": "my",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "mou"
+        },
+        {
+          "text": "eyes,",
+          "strongs": "G3788",
+          "lemma": "ὀφθαλμός",
+          "translit": "ophthalmous"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "He",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "eipen"
+        },
+        {
+          "text": "told",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": null
+        },
+        {
+          "text": "me",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "moi"
+        },
+        {
+          "text": "to",
+          "strongs": "G3754",
+          "lemma": "ὅτι",
+          "translit": "hoti"
+        },
+        {
+          "text": "go",
+          "strongs": "G5217",
+          "lemma": "ὑπάγω",
+          "translit": "Hypage"
+        },
+        {
+          "text": "to",
+          "strongs": "G1519",
+          "lemma": "εἰς",
+          "translit": "eis"
+        },
+        {
+          "text": "Siloam",
+          "strongs": "G4611",
+          "lemma": "Σιλωάμ",
+          "translit": "Silōam"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "wash.",
+          "strongs": "G3538",
+          "lemma": "νίπτω",
+          "translit": "nipsai"
+        },
+        {
+          "text": "So",
+          "strongs": "G3767",
+          "lemma": "οὖν",
+          "translit": "oun"
+        },
+        {
+          "text": "I",
+          "strongs": "G565",
+          "lemma": "ἀπέρχομαι",
+          "translit": "apelthōn"
+        },
+        {
+          "text": "went",
+          "strongs": "G565",
+          "lemma": "ἀπέρχομαι",
+          "translit": null
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "washed",
+          "strongs": "G3538",
+          "lemma": "νίπτω",
+          "translit": "nipsamenos"
+        },
+        {
+          "text": "and",
+          "strongs": "G308",
+          "lemma": "ἀναβλέπω",
+          "translit": "aneblepsa"
+        },
+        {
+          "text": "received",
+          "strongs": "G308",
+          "lemma": "ἀναβλέπω",
+          "translit": null
+        },
+        {
+          "text": "my",
+          "strongs": "G308",
+          "lemma": "ἀναβλέπω",
+          "translit": null
+        },
+        {
+          "text": "sight.",
+          "strongs": "G308",
+          "lemma": "ἀναβλέπω",
+          "translit": null
+        }
+      ],
+      "text": "He answered, 'The man who is called Jesus made clay, and anointed my eyes, and said to me, 'Go to Siloam and wash'; so I went away and washed, and I received sight.'"
+    },
+    {
+      "number": 12,
+      "tokens": [
+        {
+          "text": "“Where",
+          "strongs": "G4226",
+          "lemma": "ποῦ",
+          "translit": "Pou"
+        },
+        {
+          "text": "is",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "He",
+          "strongs": "G1565",
+          "lemma": "ἐκεῖνος",
+          "translit": "ekeinos"
+        },
+        {
+          "text": "?",
+          "strongs": "G1565",
+          "lemma": "ἐκεῖνος",
+          "translit": null
+        },
+        {
+          "text": "they",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "eipan"
+        },
+        {
+          "text": "asked",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": null
+        },
+        {
+          "text": "I",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": "oida"
+        },
+        {
+          "text": "do",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": null
+        },
+        {
+          "text": "not",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": null
+        },
+        {
+          "text": "know,",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": null
+        },
+        {
+          "text": "he",
+          "strongs": "G3004",
+          "lemma": "λέγω",
+          "translit": "Legei"
+        },
+        {
+          "text": "answered.",
+          "strongs": "G3004",
+          "lemma": "λέγω",
+          "translit": null
+        }
+      ],
+      "text": "They said to him, 'Where is He?' He said, 'I do not know.'"
+    },
+    {
+      "number": 13,
+      "tokens": [
+        {
+          "text": "They",
+          "strongs": "G71",
+          "lemma": "ἄγω",
+          "translit": "Agousin"
+        },
+        {
+          "text": "brought",
+          "strongs": "G71",
+          "lemma": "ἄγω",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G4314",
+          "lemma": "πρός",
+          "translit": "pros"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tous"
+        },
+        {
+          "text": "Pharisees",
+          "strongs": "G5330",
+          "lemma": "Φαρισαῖος",
+          "translit": "Pharisaious"
+        },
+        {
+          "text": "the",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "auton"
+        },
+        {
+          "text": "man",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": null
+        },
+        {
+          "text": "who",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "ton"
+        },
+        {
+          "text": "had",
+          "strongs": "G4218",
+          "lemma": "ποτέ",
+          "translit": "pote"
+        },
+        {
+          "text": "been",
+          "strongs": "G4218",
+          "lemma": "ποτέ",
+          "translit": null
+        },
+        {
+          "text": "blind.",
+          "strongs": "G5185",
+          "lemma": "τυφλός",
+          "translit": "typhlon"
+        }
+      ],
+      "text": "They brought to the Pharisees the man who was formerly blind."
+    },
+    {
+      "number": 14,
+      "tokens": [
+        {
+          "text": "Now",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "the",
+          "strongs": "G2250",
+          "lemma": "ἡμέρα",
+          "translit": "hēmera"
+        },
+        {
+          "text": "day",
+          "strongs": "G2250",
+          "lemma": "ἡμέρα",
+          "translit": null
+        },
+        {
+          "text": "on",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "which",
+          "strongs": "G3739",
+          "lemma": "ὅς",
+          "translit": "hē"
+        },
+        {
+          "text": "Jesus",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": "Iēsous"
+        },
+        {
+          "text": "had",
+          "strongs": "G4160",
+          "lemma": "ποιέω",
+          "translit": "epoiēsen"
+        },
+        {
+          "text": "made",
+          "strongs": "G4160",
+          "lemma": "ποιέω",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "ton"
+        },
+        {
+          "text": "mud",
+          "strongs": "G4081",
+          "lemma": "πηλός",
+          "translit": "pēlon"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "opened",
+          "strongs": "G455",
+          "lemma": "ἀνοίγω",
+          "translit": "aneōxen"
+        },
+        {
+          "text": "his",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "eyes",
+          "strongs": "G3788",
+          "lemma": "ὀφθαλμός",
+          "translit": "ophthalmous"
+        },
+        {
+          "text": "was",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "ēn"
+        },
+        {
+          "text": "a",
+          "strongs": "G4521",
+          "lemma": "σάββατον",
+          "translit": "sabbaton"
+        },
+        {
+          "text": "Sabbath.",
+          "strongs": "G4521",
+          "lemma": "σάββατον",
+          "translit": null
+        }
+      ],
+      "text": "Now it was a Sabbath on the day when Jesus made the clay and opened his eyes."
+    },
+    {
+      "number": 15,
+      "tokens": [
+        {
+          "text": "So",
+          "strongs": "G3767",
+          "lemma": "οὖν",
+          "translit": "oun"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "hoi"
+        },
+        {
+          "text": "Pharisees",
+          "strongs": "G5330",
+          "lemma": "Φαρισαῖος",
+          "translit": "Pharisaioi"
+        },
+        {
+          "text": "also",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "asked",
+          "strongs": "G2065",
+          "lemma": "ἐρωτάω",
+          "translit": "ērōtōn"
+        },
+        {
+          "text": "him",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "auton"
+        },
+        {
+          "text": "how",
+          "strongs": "G4459",
+          "lemma": "πῶς",
+          "translit": "pōs"
+        },
+        {
+          "text": "he",
+          "strongs": "G308",
+          "lemma": "ἀναβλέπω",
+          "translit": "aneblepsen"
+        },
+        {
+          "text": "had",
+          "strongs": "G308",
+          "lemma": "ἀναβλέπω",
+          "translit": null
+        },
+        {
+          "text": "received",
+          "strongs": "G308",
+          "lemma": "ἀναβλέπω",
+          "translit": null
+        },
+        {
+          "text": "his",
+          "strongs": "G308",
+          "lemma": "ἀναβλέπω",
+          "translit": null
+        },
+        {
+          "text": "sight.",
+          "strongs": "G308",
+          "lemma": "ἀναβλέπω",
+          "translit": null
+        },
+        {
+          "text": "The",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "eipen"
+        },
+        {
+          "text": "man",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": null
+        },
+        {
+          "text": "answered",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": null
+        },
+        {
+          "text": "“He",
+          "strongs": "G2007",
+          "lemma": "ἐπιτίθημι",
+          "translit": "epethēken"
+        },
+        {
+          "text": "put",
+          "strongs": "G2007",
+          "lemma": "ἐπιτίθημι",
+          "translit": null
+        },
+        {
+          "text": "mud",
+          "strongs": "G4081",
+          "lemma": "πηλός",
+          "translit": "Pēlon"
+        },
+        {
+          "text": "on",
+          "strongs": "G1909",
+          "lemma": "ἐπί",
+          "translit": "epi"
+        },
+        {
+          "text": "my",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "mou"
+        },
+        {
+          "text": "eyes,",
+          "strongs": "G3788",
+          "lemma": "ὀφθαλμός",
+          "translit": "ophthalmous"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "I",
+          "strongs": "G3538",
+          "lemma": "νίπτω",
+          "translit": "enipsamēn"
+        },
+        {
+          "text": "washed,",
+          "strongs": "G3538",
+          "lemma": "νίπτω",
+          "translit": null
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "now",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": null
+        },
+        {
+          "text": "I",
+          "strongs": "G991",
+          "lemma": "βλέπω",
+          "translit": "blepō"
+        },
+        {
+          "text": "can",
+          "strongs": "G991",
+          "lemma": "βλέπω",
+          "translit": null
+        },
+        {
+          "text": "see.",
+          "strongs": "G991",
+          "lemma": "βλέπω",
+          "translit": null
+        }
+      ],
+      "text": "Then the Pharisees also were asking him again how he received his sight. And he said to them, 'He applied clay to my eyes, and I washed, and I see.'"
+    },
+    {
+      "number": 16,
+      "tokens": [
+        {
+          "text": "Because",
+          "strongs": "G3767",
+          "lemma": "οὖν",
+          "translit": "oun"
+        },
+        {
+          "text": "of",
+          "strongs": "G3767",
+          "lemma": "οὖν",
+          "translit": null
+        },
+        {
+          "text": "this,",
+          "strongs": "G3767",
+          "lemma": "οὖν",
+          "translit": null
+        },
+        {
+          "text": "some",
+          "strongs": "G5100",
+          "lemma": "τὶς",
+          "translit": "tines"
+        },
+        {
+          "text": "of",
+          "strongs": "G1537",
+          "lemma": "ἐκ",
+          "translit": "ek"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tōn"
+        },
+        {
+          "text": "Pharisees",
+          "strongs": "G5330",
+          "lemma": "Φαρισαῖος",
+          "translit": "Pharisaiōn"
+        },
+        {
+          "text": "said,",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "Elegon"
+        },
+        {
+          "text": "“This",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": "houtos"
+        },
+        {
+          "text": "man",
+          "strongs": "G444",
+          "lemma": "ἄνθρωπος",
+          "translit": "anthrōpos"
+        },
+        {
+          "text": "is",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "not",
+          "strongs": "G3756",
+          "lemma": "οὐ",
+          "translit": "Ouk"
+        },
+        {
+          "text": "from",
+          "strongs": "G3844",
+          "lemma": "παρά",
+          "translit": "para"
+        },
+        {
+          "text": "God,",
+          "strongs": "G2316",
+          "lemma": "θεός",
+          "translit": "Theou"
+        },
+        {
+          "text": "for",
+          "strongs": "G3754",
+          "lemma": "ὅτι",
+          "translit": "hoti"
+        },
+        {
+          "text": "He",
+          "strongs": "G5083",
+          "lemma": "τηρέω",
+          "translit": "tērei"
+        },
+        {
+          "text": "does",
+          "strongs": "G5083",
+          "lemma": "τηρέω",
+          "translit": null
+        },
+        {
+          "text": "not",
+          "strongs": "G5083",
+          "lemma": "τηρέω",
+          "translit": null
+        },
+        {
+          "text": "keep",
+          "strongs": "G5083",
+          "lemma": "τηρέω",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "to"
+        },
+        {
+          "text": "Sabbath.",
+          "strongs": "G4521",
+          "lemma": "σάββατον",
+          "translit": "sabbaton"
+        },
+        {
+          "text": "But",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "others",
+          "strongs": "G243",
+          "lemma": "ἄλλος",
+          "translit": "Alloi"
+        },
+        {
+          "text": "said,",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "elegon"
+        },
+        {
+          "text": "“How",
+          "strongs": "G4459",
+          "lemma": "πῶς",
+          "translit": "Pōs"
+        },
+        {
+          "text": "can",
+          "strongs": "G1410",
+          "lemma": "δύναμαι",
+          "translit": "dynatai"
+        },
+        {
+          "text": "a",
+          "strongs": "G268",
+          "lemma": "ἁμαρτωλός",
+          "translit": "hamartōlos"
+        },
+        {
+          "text": "sinful",
+          "strongs": "G268",
+          "lemma": "ἁμαρτωλός",
+          "translit": null
+        },
+        {
+          "text": "man",
+          "strongs": "G444",
+          "lemma": "ἄνθρωπος",
+          "translit": "anthrōpos"
+        },
+        {
+          "text": "perform",
+          "strongs": "G4160",
+          "lemma": "ποιέω",
+          "translit": "poiein"
+        },
+        {
+          "text": "such",
+          "strongs": "G5108",
+          "lemma": "τοιοῦτος",
+          "translit": "toiauta"
+        },
+        {
+          "text": "signs",
+          "strongs": "G4592",
+          "lemma": "σημεῖον",
+          "translit": "sēmeia"
+        },
+        {
+          "text": "?",
+          "strongs": "G4592",
+          "lemma": "σημεῖον",
+          "translit": null
+        },
+        {
+          "text": "And",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "Kai"
+        },
+        {
+          "text": "there",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "ēn"
+        },
+        {
+          "text": "was",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        },
+        {
+          "text": "division",
+          "strongs": "G4978",
+          "lemma": "σχίσμα",
+          "translit": "schisma"
+        },
+        {
+          "text": "among",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "them.",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autois"
+        }
+      ],
+      "text": "Therefore some of the Pharisees were saying, 'This man is not from God, because He does not keep the Sabbath.' But others were saying, 'How can a man who is a sinner perform such signs?' And there was a division among them."
+    },
+    {
+      "number": 17,
+      "tokens": [
+        {
+          "text": "So",
+          "strongs": "G3767",
+          "lemma": "οὖν",
+          "translit": "oun"
+        },
+        {
+          "text": "once",
+          "strongs": "G3825",
+          "lemma": "πάλιν",
+          "translit": "palin"
+        },
+        {
+          "text": "again",
+          "strongs": "G3825",
+          "lemma": "πάλιν",
+          "translit": null
+        },
+        {
+          "text": "they",
+          "strongs": "G3004",
+          "lemma": "λέγω",
+          "translit": "legousin"
+        },
+        {
+          "text": "asked",
+          "strongs": "G3004",
+          "lemma": "λέγω",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tō"
+        },
+        {
+          "text": "man",
+          "strongs": "G5185",
+          "lemma": "τυφλός",
+          "translit": "typhlō"
+        },
+        {
+          "text": "who",
+          "strongs": "G5185",
+          "lemma": "τυφλός",
+          "translit": null
+        },
+        {
+          "text": "had",
+          "strongs": "G5185",
+          "lemma": "τυφλός",
+          "translit": null
+        },
+        {
+          "text": "been",
+          "strongs": "G5185",
+          "lemma": "τυφλός",
+          "translit": null
+        },
+        {
+          "text": "blind,",
+          "strongs": "G5185",
+          "lemma": "τυφλός",
+          "translit": null
+        },
+        {
+          "text": "“What",
+          "strongs": "G5101",
+          "lemma": "τίς",
+          "translit": "Ti"
+        },
+        {
+          "text": "do",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "sy"
+        },
+        {
+          "text": "you",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": null
+        },
+        {
+          "text": "say",
+          "strongs": "G3004",
+          "lemma": "λέγω",
+          "translit": "legeis"
+        },
+        {
+          "text": "about",
+          "strongs": "G4012",
+          "lemma": "περί",
+          "translit": "peri"
+        },
+        {
+          "text": "Him,",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "since",
+          "strongs": "G3754",
+          "lemma": "ὅτι",
+          "translit": "hoti"
+        },
+        {
+          "text": "it",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "sou"
+        },
+        {
+          "text": "was",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": null
+        },
+        {
+          "text": "your",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": null
+        },
+        {
+          "text": "eyes",
+          "strongs": "G3788",
+          "lemma": "ὀφθαλμός",
+          "translit": "ophthalmous"
+        },
+        {
+          "text": "He",
+          "strongs": "G455",
+          "lemma": "ἀνοίγω",
+          "translit": "ēneōxen"
+        },
+        {
+          "text": "opened",
+          "strongs": "G455",
+          "lemma": "ἀνοίγω",
+          "translit": null
+        },
+        {
+          "text": "?",
+          "strongs": "G455",
+          "lemma": "ἀνοίγω",
+          "translit": null
+        },
+        {
+          "text": "“He",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "is",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        },
+        {
+          "text": "a",
+          "strongs": "G4396",
+          "lemma": "προφήτης",
+          "translit": "Prophētēs"
+        },
+        {
+          "text": "prophet,",
+          "strongs": "G4396",
+          "lemma": "προφήτης",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "eipen"
+        },
+        {
+          "text": "man",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": null
+        },
+        {
+          "text": "replied.",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": null
+        }
+      ],
+      "text": "So they said to the blind man again, 'What do you say about Him, since He opened your eyes?' And he said, 'He is a prophet.'"
+    },
+    {
+      "number": 18,
+      "tokens": [
+        {
+          "text": "The",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "hoi"
+        },
+        {
+          "text": "Jews",
+          "strongs": "G2453",
+          "lemma": "Ἰουδαῖος",
+          "translit": "Ioudaioi"
+        },
+        {
+          "text": "still",
+          "strongs": "G3767",
+          "lemma": "οὖν",
+          "translit": "oun"
+        },
+        {
+          "text": "did",
+          "strongs": "G3756",
+          "lemma": "οὐ",
+          "translit": "Ouk"
+        },
+        {
+          "text": "not",
+          "strongs": "G3756",
+          "lemma": "οὐ",
+          "translit": null
+        },
+        {
+          "text": "believe",
+          "strongs": "G4100",
+          "lemma": "πιστεύω",
+          "translit": "episteusan"
+        },
+        {
+          "text": "that",
+          "strongs": "G3754",
+          "lemma": "ὅτι",
+          "translit": "hoti"
+        },
+        {
+          "text": "the",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "ēn"
+        },
+        {
+          "text": "man",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        },
+        {
+          "text": "had",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        },
+        {
+          "text": "been",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        },
+        {
+          "text": "blind",
+          "strongs": "G5185",
+          "lemma": "τυφλός",
+          "translit": "typhlos"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "had",
+          "strongs": "G308",
+          "lemma": "ἀναβλέπω",
+          "translit": "aneblepsen"
+        },
+        {
+          "text": "received",
+          "strongs": "G308",
+          "lemma": "ἀναβλέπω",
+          "translit": null
+        },
+        {
+          "text": "his",
+          "strongs": "G308",
+          "lemma": "ἀναβλέπω",
+          "translit": null
+        },
+        {
+          "text": "sight",
+          "strongs": "G308",
+          "lemma": "ἀναβλέπω",
+          "translit": null
+        },
+        {
+          "text": "until",
+          "strongs": "G2193",
+          "lemma": "ἕως",
+          "translit": "heōs"
+        },
+        {
+          "text": "they",
+          "strongs": "G5455",
+          "lemma": "φωνέω",
+          "translit": "ephōnēsan"
+        },
+        {
+          "text": "summoned",
+          "strongs": "G5455",
+          "lemma": "φωνέω",
+          "translit": null
+        },
+        {
+          "text": "his",
+          "strongs": "G308",
+          "lemma": "ἀναβλέπω",
+          "translit": "anablepsantos"
+        },
+        {
+          "text": "parents",
+          "strongs": "G1118",
+          "lemma": "γονεύς",
+          "translit": "goneis"
+        }
+      ],
+      "text": "The Jews then did not believe [it] of him, that he had been blind and had received sight, until they called the parents of the very one who had received his sight,"
+    },
+    {
+      "number": 19,
+      "tokens": [
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "asked",
+          "strongs": "G2065",
+          "lemma": "ἐρωτάω",
+          "translit": "ērōtēsan"
+        },
+        {
+          "text": "“Is",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "this",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": "Houtos"
+        },
+        {
+          "text": "your",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "hymōn"
+        },
+        {
+          "text": "son,",
+          "strongs": "G5207",
+          "lemma": "υἱός",
+          "translit": "huios"
+        },
+        {
+          "text": "the",
+          "strongs": "G3739",
+          "lemma": "ὅς",
+          "translit": "hon"
+        },
+        {
+          "text": "one",
+          "strongs": "G3739",
+          "lemma": "ὅς",
+          "translit": null
+        },
+        {
+          "text": "you",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "hymeis"
+        },
+        {
+          "text": "say",
+          "strongs": "G3004",
+          "lemma": "λέγω",
+          "translit": "legete"
+        },
+        {
+          "text": "was",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēthē"
+        },
+        {
+          "text": "born",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "blind",
+          "strongs": "G5185",
+          "lemma": "τυφλός",
+          "translit": "typhlos"
+        },
+        {
+          "text": "?",
+          "strongs": "G5185",
+          "lemma": "τυφλός",
+          "translit": null
+        },
+        {
+          "text": "So",
+          "strongs": "G3767",
+          "lemma": "οὖν",
+          "translit": "oun"
+        },
+        {
+          "text": "how",
+          "strongs": "G4459",
+          "lemma": "πῶς",
+          "translit": "pōs"
+        },
+        {
+          "text": "is",
+          "strongs": "G4459",
+          "lemma": "πῶς",
+          "translit": null
+        },
+        {
+          "text": "it",
+          "strongs": "G4459",
+          "lemma": "πῶς",
+          "translit": null
+        },
+        {
+          "text": "that",
+          "strongs": "G4459",
+          "lemma": "πῶς",
+          "translit": null
+        },
+        {
+          "text": "he",
+          "strongs": "G991",
+          "lemma": "βλέπω",
+          "translit": "blepei"
+        },
+        {
+          "text": "can",
+          "strongs": "G991",
+          "lemma": "βλέπω",
+          "translit": null
+        },
+        {
+          "text": "now",
+          "strongs": "G991",
+          "lemma": "βλέπω",
+          "translit": null
+        },
+        {
+          "text": "see",
+          "strongs": "G991",
+          "lemma": "βλέπω",
+          "translit": null
+        }
+      ],
+      "text": "and questioned them, saying, 'Is this your son, who you say was born blind? Then how does he now see?'"
+    },
+    {
+      "number": 20,
+      "tokens": [
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "parents",
+          "strongs": "G1118",
+          "lemma": "γονεύς",
+          "translit": "goneis"
+        },
+        {
+          "text": "answered",
+          "strongs": "G611",
+          "lemma": "ἀποκρίνομαι",
+          "translit": "Apekrithēsan"
+        },
+        {
+          "text": "“We",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": "Oidamen"
+        },
+        {
+          "text": "know",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": null
+        },
+        {
+          "text": "he",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": "houtos"
+        },
+        {
+          "text": "is",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "our",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "hēmōn"
+        },
+        {
+          "text": "son,",
+          "strongs": "G5207",
+          "lemma": "υἱός",
+          "translit": "huios"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "we",
+          "strongs": "G3754",
+          "lemma": "ὅτι",
+          "translit": "hoti"
+        },
+        {
+          "text": "know",
+          "strongs": "G3754",
+          "lemma": "ὅτι",
+          "translit": null
+        },
+        {
+          "text": "he",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēthē"
+        },
+        {
+          "text": "was",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "born",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "blind.",
+          "strongs": "G5185",
+          "lemma": "τυφλός",
+          "translit": "typhlos"
+        }
+      ],
+      "text": "His parents answered them and said, 'We know that this is our son, and that he was born blind;"
+    },
+    {
+      "number": 21,
+      "tokens": [
+        {
+          "text": "But",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "how",
+          "strongs": "G4459",
+          "lemma": "πῶς",
+          "translit": "pōs"
+        },
+        {
+          "text": "he",
+          "strongs": "G991",
+          "lemma": "βλέπω",
+          "translit": "blepei"
+        },
+        {
+          "text": "can",
+          "strongs": "G991",
+          "lemma": "βλέπω",
+          "translit": null
+        },
+        {
+          "text": "now",
+          "strongs": "G991",
+          "lemma": "βλέπω",
+          "translit": null
+        },
+        {
+          "text": "see",
+          "strongs": "G991",
+          "lemma": "βλέπω",
+          "translit": null
+        },
+        {
+          "text": "or",
+          "strongs": "G2228",
+          "lemma": "ἤ",
+          "translit": "ē"
+        },
+        {
+          "text": "who",
+          "strongs": "G5101",
+          "lemma": "τίς",
+          "translit": "tis"
+        },
+        {
+          "text": "opened",
+          "strongs": "G455",
+          "lemma": "ἀνοίγω",
+          "translit": "ēnoixen"
+        },
+        {
+          "text": "his",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "eyes,",
+          "strongs": "G3788",
+          "lemma": "ὀφθαλμός",
+          "translit": "ophthalmous"
+        },
+        {
+          "text": "we",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "hēmeis"
+        },
+        {
+          "text": "do",
+          "strongs": "G3756",
+          "lemma": "οὐ",
+          "translit": "ouk"
+        },
+        {
+          "text": "not",
+          "strongs": "G3756",
+          "lemma": "οὐ",
+          "translit": null
+        },
+        {
+          "text": "know.",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": "oidamen"
+        },
+        {
+          "text": "Ask",
+          "strongs": "G2065",
+          "lemma": "ἐρωτάω",
+          "translit": "erōtēsate"
+        },
+        {
+          "text": "him.",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "auton"
+        },
+        {
+          "text": "He",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autos"
+        },
+        {
+          "text": "is",
+          "strongs": "G2192",
+          "lemma": "ἔχω",
+          "translit": "echei"
+        },
+        {
+          "text": "old",
+          "strongs": "G2244",
+          "lemma": "ἡλικία",
+          "translit": "hēlikian"
+        },
+        {
+          "text": "enough",
+          "strongs": "G2244",
+          "lemma": "ἡλικία",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G2980",
+          "lemma": "λαλέω",
+          "translit": "lalēsei"
+        },
+        {
+          "text": "speak",
+          "strongs": "G2980",
+          "lemma": "λαλέω",
+          "translit": null
+        },
+        {
+          "text": "for",
+          "strongs": "G4012",
+          "lemma": "περί",
+          "translit": "peri"
+        },
+        {
+          "text": "himself.",
+          "strongs": "G1438",
+          "lemma": "ἑαυτοῦ",
+          "translit": "heautou"
+        }
+      ],
+      "text": "but how he now sees, we do not know; or who opened his eyes, we do not know. Ask him; he is of age, he will speak for himself.'"
+    },
+    {
+      "number": 22,
+      "tokens": [
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "parents",
+          "strongs": "G1118",
+          "lemma": "γονεύς",
+          "translit": "goneis"
+        },
+        {
+          "text": "said",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "eipan"
+        },
+        {
+          "text": "this",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": "Tauta"
+        },
+        {
+          "text": "because",
+          "strongs": "G3754",
+          "lemma": "ὅτι",
+          "translit": "hoti"
+        },
+        {
+          "text": "they",
+          "strongs": "G5399",
+          "lemma": "φοβέω",
+          "translit": "ephobounto"
+        },
+        {
+          "text": "were",
+          "strongs": "G5399",
+          "lemma": "φοβέω",
+          "translit": null
+        },
+        {
+          "text": "afraid",
+          "strongs": "G5399",
+          "lemma": "φοβέω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tous"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "Jews.",
+          "strongs": "G2453",
+          "lemma": "Ἰουδαῖος",
+          "translit": "Ioudaious"
+        },
+        {
+          "text": "For",
+          "strongs": "G1063",
+          "lemma": "γάρ",
+          "translit": "gar"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "hoi"
+        },
+        {
+          "text": "Jews",
+          "strongs": "G2453",
+          "lemma": "Ἰουδαῖος",
+          "translit": "Ioudaioi"
+        },
+        {
+          "text": "had",
+          "strongs": "G4934",
+          "lemma": "συντίθεμαι",
+          "translit": "synetetheinto"
+        },
+        {
+          "text": "already",
+          "strongs": "G4934",
+          "lemma": "συντίθεμαι",
+          "translit": null
+        },
+        {
+          "text": "determined",
+          "strongs": "G4934",
+          "lemma": "συντίθεμαι",
+          "translit": null
+        },
+        {
+          "text": "that",
+          "strongs": "G2443",
+          "lemma": "ἵνα",
+          "translit": "hina"
+        },
+        {
+          "text": "anyone",
+          "strongs": "G5100",
+          "lemma": "τὶς",
+          "translit": "tis"
+        },
+        {
+          "text": "who",
+          "strongs": "G5100",
+          "lemma": "τὶς",
+          "translit": null
+        },
+        {
+          "text": "confessed",
+          "strongs": "G3670",
+          "lemma": "ὁμολογέω",
+          "translit": "homologēsē"
+        },
+        {
+          "text": "Jesus",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "auton"
+        },
+        {
+          "text": "as",
+          "strongs": "G5547",
+          "lemma": "Χριστός",
+          "translit": "Christon"
+        },
+        {
+          "text": "the",
+          "strongs": "G5547",
+          "lemma": "Χριστός",
+          "translit": null
+        },
+        {
+          "text": "Christ",
+          "strongs": "G5547",
+          "lemma": "Χριστός",
+          "translit": null
+        },
+        {
+          "text": "would",
+          "strongs": "G1096",
+          "lemma": "γίνομαι",
+          "translit": "genētai"
+        },
+        {
+          "text": "be",
+          "strongs": "G1096",
+          "lemma": "γίνομαι",
+          "translit": null
+        },
+        {
+          "text": "put",
+          "strongs": "G656",
+          "lemma": "ἀποσυνάγωγος",
+          "translit": "aposynagōgos"
+        },
+        {
+          "text": "out",
+          "strongs": "G656",
+          "lemma": "ἀποσυνάγωγος",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G656",
+          "lemma": "ἀποσυνάγωγος",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G656",
+          "lemma": "ἀποσυνάγωγος",
+          "translit": null
+        },
+        {
+          "text": "synagogue.",
+          "strongs": "G656",
+          "lemma": "ἀποσυνάγωγος",
+          "translit": null
+        }
+      ],
+      "text": "His parents said this because they were afraid of the Jews; for the Jews had already agreed that if anyone confessed Him to be Christ, he was to be put out of the synagogue."
+    },
+    {
+      "number": 23,
+      "tokens": [
+        {
+          "text": "That",
+          "strongs": "G1223",
+          "lemma": "διά",
+          "translit": "dia"
+        },
+        {
+          "text": "was",
+          "strongs": "G1223",
+          "lemma": "διά",
+          "translit": null
+        },
+        {
+          "text": "why",
+          "strongs": "G1223",
+          "lemma": "διά",
+          "translit": null
+        },
+        {
+          "text": "his",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "parents",
+          "strongs": "G1118",
+          "lemma": "γονεύς",
+          "translit": "goneis"
+        },
+        {
+          "text": "said",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "eipan"
+        },
+        {
+          "text": "“He",
+          "strongs": "G2192",
+          "lemma": "ἔχω",
+          "translit": "echei"
+        },
+        {
+          "text": "is",
+          "strongs": "G2192",
+          "lemma": "ἔχω",
+          "translit": null
+        },
+        {
+          "text": "old",
+          "strongs": "G2244",
+          "lemma": "ἡλικία",
+          "translit": "Hēlikian"
+        },
+        {
+          "text": "enough.",
+          "strongs": "G2244",
+          "lemma": "ἡλικία",
+          "translit": null
+        },
+        {
+          "text": "Ask",
+          "strongs": "G1905",
+          "lemma": "ἐπερωτάω",
+          "translit": "eperōtēsate"
+        },
+        {
+          "text": "him.",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "auton"
+        }
+      ],
+      "text": "For this reason his parents said, 'He is of age; ask him.'"
+    },
+    {
+      "number": 24,
+      "tokens": [
+        {
+          "text": "So",
+          "strongs": "G3767",
+          "lemma": "οὖν",
+          "translit": "oun"
+        },
+        {
+          "text": "a",
+          "strongs": "G1208",
+          "lemma": "δεύτερος",
+          "translit": "deuterou"
+        },
+        {
+          "text": "second",
+          "strongs": "G1208",
+          "lemma": "δεύτερος",
+          "translit": null
+        },
+        {
+          "text": "time",
+          "strongs": "G1208",
+          "lemma": "δεύτερος",
+          "translit": null
+        },
+        {
+          "text": "they",
+          "strongs": "G5455",
+          "lemma": "φωνέω",
+          "translit": "Ephōnēsan"
+        },
+        {
+          "text": "called",
+          "strongs": "G5455",
+          "lemma": "φωνέω",
+          "translit": null
+        },
+        {
+          "text": "for",
+          "strongs": "G1537",
+          "lemma": "ἐκ",
+          "translit": "ek"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "ton"
+        },
+        {
+          "text": "man",
+          "strongs": "G444",
+          "lemma": "ἄνθρωπος",
+          "translit": "anthrōpon"
+        },
+        {
+          "text": "who",
+          "strongs": "G3739",
+          "lemma": "ὅς",
+          "translit": "hos"
+        },
+        {
+          "text": "had",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "ēn"
+        },
+        {
+          "text": "been",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        },
+        {
+          "text": "blind",
+          "strongs": "G5185",
+          "lemma": "τυφλός",
+          "translit": "typhlos"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "said",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "eipan"
+        },
+        {
+          "text": "“Give",
+          "strongs": "G1325",
+          "lemma": "δίδωμι",
+          "translit": "Dos"
+        },
+        {
+          "text": "glory",
+          "strongs": "G1391",
+          "lemma": "δόξα",
+          "translit": "doxan"
+        },
+        {
+          "text": "to",
+          "strongs": "G2316",
+          "lemma": "θεός",
+          "translit": "Theō"
+        },
+        {
+          "text": "God",
+          "strongs": "G2316",
+          "lemma": "θεός",
+          "translit": null
+        },
+        {
+          "text": "!",
+          "strongs": "G2316",
+          "lemma": "θεός",
+          "translit": null
+        },
+        {
+          "text": "We",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "hēmeis"
+        },
+        {
+          "text": "know",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": "oidamen"
+        },
+        {
+          "text": "that",
+          "strongs": "G3754",
+          "lemma": "ὅτι",
+          "translit": "hoti"
+        },
+        {
+          "text": "this",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": "houtos"
+        },
+        {
+          "text": "man",
+          "strongs": "G444",
+          "lemma": "ἄνθρωπος",
+          "translit": "anthrōpos"
+        },
+        {
+          "text": "is",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "a",
+          "strongs": "G268",
+          "lemma": "ἁμαρτωλός",
+          "translit": "hamartōlos"
+        },
+        {
+          "text": "sinner.",
+          "strongs": "G268",
+          "lemma": "ἁμαρτωλός",
+          "translit": null
+        }
+      ],
+      "text": "So a second time they called the man who had been blind, and said to him, 'Give glory to God; we know that this man is a sinner.'"
+    },
+    {
+      "number": 25,
+      "tokens": [
+        {
+          "text": "He",
+          "strongs": "G1565",
+          "lemma": "ἐκεῖνος",
+          "translit": "ekeinos"
+        },
+        {
+          "text": "answered,",
+          "strongs": "G611",
+          "lemma": "ἀποκρίνομαι",
+          "translit": "Apekrithē"
+        },
+        {
+          "text": "“Whether",
+          "strongs": "G1487",
+          "lemma": "εἰ",
+          "translit": "Ei"
+        },
+        {
+          "text": "He",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "is",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        },
+        {
+          "text": "a",
+          "strongs": "G268",
+          "lemma": "ἁμαρτωλός",
+          "translit": "hamartōlos"
+        },
+        {
+          "text": "sinner",
+          "strongs": "G268",
+          "lemma": "ἁμαρτωλός",
+          "translit": null
+        },
+        {
+          "text": "I",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": "oida"
+        },
+        {
+          "text": "do",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": null
+        },
+        {
+          "text": "not",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": null
+        },
+        {
+          "text": "know.",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": null
+        },
+        {
+          "text": "There",
+          "strongs": "G1520",
+          "lemma": "εἷς",
+          "translit": "hen"
+        },
+        {
+          "text": "is",
+          "strongs": "G1520",
+          "lemma": "εἷς",
+          "translit": null
+        },
+        {
+          "text": "one",
+          "strongs": "G1520",
+          "lemma": "εἷς",
+          "translit": null
+        },
+        {
+          "text": "thing",
+          "strongs": "G1520",
+          "lemma": "εἷς",
+          "translit": null
+        },
+        {
+          "text": "I",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": "oida"
+        },
+        {
+          "text": "do",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": null
+        },
+        {
+          "text": "know:",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": null
+        },
+        {
+          "text": "I",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "ōn"
+        },
+        {
+          "text": "was",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        },
+        {
+          "text": "blind,",
+          "strongs": "G5185",
+          "lemma": "τυφλός",
+          "translit": "typhlos"
+        },
+        {
+          "text": "but",
+          "strongs": "G737",
+          "lemma": "ἄρτι",
+          "translit": "arti"
+        },
+        {
+          "text": "now",
+          "strongs": "G737",
+          "lemma": "ἄρτι",
+          "translit": null
+        },
+        {
+          "text": "I",
+          "strongs": "G991",
+          "lemma": "βλέπω",
+          "translit": "blepō"
+        },
+        {
+          "text": "see",
+          "strongs": "G991",
+          "lemma": "βλέπω",
+          "translit": null
+        },
+        {
+          "text": "!",
+          "strongs": "G991",
+          "lemma": "βλέπω",
+          "translit": null
+        }
+      ],
+      "text": "He then answered, 'Whether He is a sinner, I do not know; one thing I do know, that though I was blind, now I see.'"
+    },
+    {
+      "number": 26,
+      "tokens": [
+        {
+          "text": "“What",
+          "strongs": "G5101",
+          "lemma": "τίς",
+          "translit": "Ti"
+        },
+        {
+          "text": "did",
+          "strongs": "G4160",
+          "lemma": "ποιέω",
+          "translit": "epoiēsen"
+        },
+        {
+          "text": "He",
+          "strongs": "G4160",
+          "lemma": "ποιέω",
+          "translit": null
+        },
+        {
+          "text": "do",
+          "strongs": "G4160",
+          "lemma": "ποιέω",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "soi"
+        },
+        {
+          "text": "you",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": null
+        },
+        {
+          "text": "?",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": null
+        },
+        {
+          "text": "they",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "Eipon"
+        },
+        {
+          "text": "asked",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": null
+        },
+        {
+          "text": "“How",
+          "strongs": "G4459",
+          "lemma": "πῶς",
+          "translit": "pōs"
+        },
+        {
+          "text": "did",
+          "strongs": "G455",
+          "lemma": "ἀνοίγω",
+          "translit": "ēnoixen"
+        },
+        {
+          "text": "He",
+          "strongs": "G455",
+          "lemma": "ἀνοίγω",
+          "translit": null
+        },
+        {
+          "text": "open",
+          "strongs": "G455",
+          "lemma": "ἀνοίγω",
+          "translit": null
+        },
+        {
+          "text": "your",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "sou"
+        },
+        {
+          "text": "eyes",
+          "strongs": "G3788",
+          "lemma": "ὀφθαλμός",
+          "translit": "ophthalmous"
+        },
+        {
+          "text": "?",
+          "strongs": "G3788",
+          "lemma": "ὀφθαλμός",
+          "translit": null
+        }
+      ],
+      "text": "So they said to him, 'What did He do to you? How did He open your eyes?'"
+    },
+    {
+      "number": 27,
+      "tokens": [
+        {
+          "text": "He",
+          "strongs": "G611",
+          "lemma": "ἀποκρίνομαι",
+          "translit": "Apekrithē"
+        },
+        {
+          "text": "replied",
+          "strongs": "G611",
+          "lemma": "ἀποκρίνομαι",
+          "translit": null
+        },
+        {
+          "text": "“I",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "Eipon"
+        },
+        {
+          "text": "already",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": null
+        },
+        {
+          "text": "told",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": null
+        },
+        {
+          "text": "you",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "hymin"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "you",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": "ēkousate"
+        },
+        {
+          "text": "did",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": null
+        },
+        {
+          "text": "not",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": null
+        },
+        {
+          "text": "listen.",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": null
+        },
+        {
+          "text": "Why",
+          "strongs": "G5101",
+          "lemma": "τίς",
+          "translit": "ti"
+        },
+        {
+          "text": "do",
+          "strongs": "G2309",
+          "lemma": "θέλω",
+          "translit": "thelete"
+        },
+        {
+          "text": "you",
+          "strongs": "G2309",
+          "lemma": "θέλω",
+          "translit": null
+        },
+        {
+          "text": "want",
+          "strongs": "G2309",
+          "lemma": "θέλω",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": "akouein"
+        },
+        {
+          "text": "hear",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": null
+        },
+        {
+          "text": "it",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": null
+        },
+        {
+          "text": "again",
+          "strongs": "G3825",
+          "lemma": "πάλιν",
+          "translit": "palin"
+        },
+        {
+          "text": "?",
+          "strongs": "G3825",
+          "lemma": "πάλιν",
+          "translit": null
+        },
+        {
+          "text": "Do",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "hymeis"
+        },
+        {
+          "text": "you",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": null
+        },
+        {
+          "text": "also",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "want",
+          "strongs": "G2309",
+          "lemma": "θέλω",
+          "translit": "thelete"
+        },
+        {
+          "text": "to",
+          "strongs": "G1096",
+          "lemma": "γίνομαι",
+          "translit": "genesthai"
+        },
+        {
+          "text": "become",
+          "strongs": "G1096",
+          "lemma": "γίνομαι",
+          "translit": null
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "disciples",
+          "strongs": "G3101",
+          "lemma": "μαθητής",
+          "translit": "mathētai"
+        },
+        {
+          "text": "?",
+          "strongs": "G3101",
+          "lemma": "μαθητής",
+          "translit": null
+        }
+      ],
+      "text": "He answered them, 'I told you already and you did not listen; why do you want to hear [it] again? You do not want to become His disciples too, do you?'"
+    },
+    {
+      "number": 28,
+      "tokens": [
+        {
+          "text": "Then",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "Kai"
+        },
+        {
+          "text": "they",
+          "strongs": "G3058",
+          "lemma": "λοιδορέω",
+          "translit": "eloidorēsan"
+        },
+        {
+          "text": "heaped",
+          "strongs": "G3058",
+          "lemma": "λοιδορέω",
+          "translit": null
+        },
+        {
+          "text": "insults",
+          "strongs": "G3058",
+          "lemma": "λοιδορέω",
+          "translit": null
+        },
+        {
+          "text": "on",
+          "strongs": "G3058",
+          "lemma": "λοιδορέω",
+          "translit": null
+        },
+        {
+          "text": "him",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "auton"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "said,",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "eipon"
+        },
+        {
+          "text": "“You",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "Sy"
+        },
+        {
+          "text": "are",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "ei"
+        },
+        {
+          "text": "His",
+          "strongs": "G1565",
+          "lemma": "ἐκεῖνος",
+          "translit": "ekeinou"
+        },
+        {
+          "text": "disciple;",
+          "strongs": "G3101",
+          "lemma": "μαθητής",
+          "translit": "mathētēs"
+        },
+        {
+          "text": "we",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "hēmeis"
+        },
+        {
+          "text": "are",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "esmen"
+        },
+        {
+          "text": "disciples",
+          "strongs": "G3101",
+          "lemma": "μαθητής",
+          "translit": "mathētai"
+        },
+        {
+          "text": "of",
+          "strongs": "G3475",
+          "lemma": "Μωσεύς",
+          "translit": "Mōuseōs"
+        },
+        {
+          "text": "Moses.",
+          "strongs": "G3475",
+          "lemma": "Μωσεύς",
+          "translit": null
+        }
+      ],
+      "text": "They reviled him and said, 'You are His disciple, but we are disciples of Moses."
+    },
+    {
+      "number": 29,
+      "tokens": [
+        {
+          "text": "We",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "hēmeis"
+        },
+        {
+          "text": "know",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": "oidamen"
+        },
+        {
+          "text": "that",
+          "strongs": "G3754",
+          "lemma": "ὅτι",
+          "translit": "hoti"
+        },
+        {
+          "text": "God",
+          "strongs": "G2316",
+          "lemma": "θεός",
+          "translit": "Theos"
+        },
+        {
+          "text": "spoke",
+          "strongs": "G2980",
+          "lemma": "λαλέω",
+          "translit": "lelalēken"
+        },
+        {
+          "text": "to",
+          "strongs": "G3475",
+          "lemma": "Μωσεύς",
+          "translit": "Mōusei"
+        },
+        {
+          "text": "Moses,",
+          "strongs": "G3475",
+          "lemma": "Μωσεύς",
+          "translit": null
+        },
+        {
+          "text": "but",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "we",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": "oidamen"
+        },
+        {
+          "text": "do",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": null
+        },
+        {
+          "text": "not",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": null
+        },
+        {
+          "text": "know",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": null
+        },
+        {
+          "text": "where",
+          "strongs": "G4159",
+          "lemma": "πόθεν",
+          "translit": "pothen"
+        },
+        {
+          "text": "this",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": "touton"
+        },
+        {
+          "text": "man",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": null
+        },
+        {
+          "text": "is",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "from.",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        }
+      ],
+      "text": "'We know that God has spoken to Moses, but as for this man, we do not know where He is from.'"
+    },
+    {
+      "number": 30,
+      "tokens": [
+        {
+          "text": "“That",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": "toutō"
+        },
+        {
+          "text": "is",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "remarkable",
+          "strongs": "G2298",
+          "lemma": "θαυμαστός",
+          "translit": "thaumaston"
+        },
+        {
+          "text": "indeed",
+          "strongs": "G1063",
+          "lemma": "γάρ",
+          "translit": "gar"
+        },
+        {
+          "text": "!",
+          "strongs": "G1063",
+          "lemma": "γάρ",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "ho"
+        },
+        {
+          "text": "man",
+          "strongs": "G444",
+          "lemma": "ἄνθρωπος",
+          "translit": "anthrōpos"
+        },
+        {
+          "text": "said",
+          "strongs": "G611",
+          "lemma": "ἀποκρίνομαι",
+          "translit": "Apekrithē"
+        },
+        {
+          "text": "You",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "hymeis"
+        },
+        {
+          "text": "do",
+          "strongs": "G3756",
+          "lemma": "οὐ",
+          "translit": "ouk"
+        },
+        {
+          "text": "not",
+          "strongs": "G3756",
+          "lemma": "οὐ",
+          "translit": null
+        },
+        {
+          "text": "know",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": "oidate"
+        },
+        {
+          "text": "where",
+          "strongs": "G4159",
+          "lemma": "πόθεν",
+          "translit": "pothen"
+        },
+        {
+          "text": "He",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "is",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        },
+        {
+          "text": "from,",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "yet",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": null
+        },
+        {
+          "text": "He",
+          "strongs": "G455",
+          "lemma": "ἀνοίγω",
+          "translit": "ēnoixen"
+        },
+        {
+          "text": "opened",
+          "strongs": "G455",
+          "lemma": "ἀνοίγω",
+          "translit": null
+        },
+        {
+          "text": "my",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "mou"
+        },
+        {
+          "text": "eyes.",
+          "strongs": "G3788",
+          "lemma": "ὀφθαλμός",
+          "translit": "ophthalmous"
+        }
+      ],
+      "text": "The man answered and said to them, 'Well, here is an amazing thing, that you do not know where He is from, and [yet] He opened my eyes."
+    },
+    {
+      "number": 31,
+      "tokens": [
+        {
+          "text": "We",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": "oidamen"
+        },
+        {
+          "text": "know",
+          "strongs": "G1492",
+          "lemma": "εἴδω",
+          "translit": null
+        },
+        {
+          "text": "that",
+          "strongs": "G3754",
+          "lemma": "ὅτι",
+          "translit": "hoti"
+        },
+        {
+          "text": "God",
+          "strongs": "G2316",
+          "lemma": "θεός",
+          "translit": "Theos"
+        },
+        {
+          "text": "does",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": "akouei"
+        },
+        {
+          "text": "not",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": null
+        },
+        {
+          "text": "listen",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": null
+        },
+        {
+          "text": "sinners,",
+          "strongs": "G268",
+          "lemma": "ἁμαρτωλός",
+          "translit": "hamartōlōn"
+        },
+        {
+          "text": "but",
+          "strongs": "G235",
+          "lemma": "ἀλλά",
+          "translit": "all’"
+        },
+        {
+          "text": "He",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": "akouei"
+        },
+        {
+          "text": "does",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": null
+        },
+        {
+          "text": "listen",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": "toutou"
+        },
+        {
+          "text": "one",
+          "strongs": "G5100",
+          "lemma": "τὶς",
+          "translit": "tis"
+        },
+        {
+          "text": "who",
+          "strongs": "G5100",
+          "lemma": "τὶς",
+          "translit": null
+        },
+        {
+          "text": "worships",
+          "strongs": "G2318",
+          "lemma": "θεοσεβής",
+          "translit": "theosebēs"
+        },
+        {
+          "text": "Him",
+          "strongs": "G2318",
+          "lemma": "θεοσεβής",
+          "translit": null
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "does",
+          "strongs": "G4160",
+          "lemma": "ποιέω",
+          "translit": "poiē"
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "will.",
+          "strongs": "G2307",
+          "lemma": "θέλημα",
+          "translit": "thelēma"
+        }
+      ],
+      "text": "'We know that God does not hear sinners; but if anyone is God-fearing and does His will, He hears him."
+    },
+    {
+      "number": 32,
+      "tokens": [
+        {
+          "text": "Never",
+          "strongs": "G3756",
+          "lemma": "οὐ",
+          "translit": "ouk"
+        },
+        {
+          "text": "before",
+          "strongs": "G165",
+          "lemma": "αἰών",
+          "translit": "aiōnos"
+        },
+        {
+          "text": "has",
+          "strongs": "G5100",
+          "lemma": "τὶς",
+          "translit": "tis"
+        },
+        {
+          "text": "anyone",
+          "strongs": "G5100",
+          "lemma": "τὶς",
+          "translit": null
+        },
+        {
+          "text": "heard",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": "ēkousthē"
+        },
+        {
+          "text": "of",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": null
+        },
+        {
+          "text": "opening",
+          "strongs": "G455",
+          "lemma": "ἀνοίγω",
+          "translit": "ēneōxen"
+        },
+        {
+          "text": "the",
+          "strongs": "G3788",
+          "lemma": "ὀφθαλμός",
+          "translit": "ophthalmous"
+        },
+        {
+          "text": "eyes",
+          "strongs": "G3788",
+          "lemma": "ὀφθαλμός",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "gegennēmenou"
+        },
+        {
+          "text": "a",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "man",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "born",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "blind.",
+          "strongs": "G5185",
+          "lemma": "τυφλός",
+          "translit": "typhlou"
+        }
+      ],
+      "text": "'Since the beginning of time it has never been heard that anyone opened the eyes of a person born blind."
+    },
+    {
+      "number": 33,
+      "tokens": [
+        {
+          "text": "If",
+          "strongs": "G1487",
+          "lemma": "εἰ",
+          "translit": "ei"
+        },
+        {
+          "text": "this",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": "houtos"
+        },
+        {
+          "text": "man",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": null
+        },
+        {
+          "text": "were",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "ēn"
+        },
+        {
+          "text": "not",
+          "strongs": "G3361",
+          "lemma": "μή",
+          "translit": "mē"
+        },
+        {
+          "text": "from",
+          "strongs": "G3844",
+          "lemma": "παρά",
+          "translit": "para"
+        },
+        {
+          "text": "God,",
+          "strongs": "G2316",
+          "lemma": "θεός",
+          "translit": "Theou"
+        },
+        {
+          "text": "He",
+          "strongs": "G1410",
+          "lemma": "δύναμαι",
+          "translit": "ēdynato"
+        },
+        {
+          "text": "could",
+          "strongs": "G1410",
+          "lemma": "δύναμαι",
+          "translit": null
+        },
+        {
+          "text": "do",
+          "strongs": "G4160",
+          "lemma": "ποιέω",
+          "translit": "poiein"
+        },
+        {
+          "text": "no",
+          "strongs": "G3762",
+          "lemma": "οὐδείς",
+          "translit": "ouden"
+        },
+        {
+          "text": "such",
+          "strongs": "G3762",
+          "lemma": "οὐδείς",
+          "translit": null
+        },
+        {
+          "text": "thing.",
+          "strongs": "G3762",
+          "lemma": "οὐδείς",
+          "translit": null
+        }
+      ],
+      "text": "'If this man were not from God, He could do nothing.'"
+    },
+    {
+      "number": 34,
+      "tokens": [
+        {
+          "text": "They",
+          "strongs": "G611",
+          "lemma": "ἀποκρίνομαι",
+          "translit": "Apekrithēsan"
+        },
+        {
+          "text": "replied",
+          "strongs": "G611",
+          "lemma": "ἀποκρίνομαι",
+          "translit": null
+        },
+        {
+          "text": "“You",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "sy"
+        },
+        {
+          "text": "were",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": "egennēthēs"
+        },
+        {
+          "text": "born",
+          "strongs": "G1080",
+          "lemma": "γεννάω",
+          "translit": null
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "En"
+        },
+        {
+          "text": "utter",
+          "strongs": "G3650",
+          "lemma": "ὅλος",
+          "translit": "holos"
+        },
+        {
+          "text": "sin,",
+          "strongs": "G266",
+          "lemma": "ἁμαρτία",
+          "translit": "hamartiais"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "you",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "sy"
+        },
+        {
+          "text": "are",
+          "strongs": "G1321",
+          "lemma": "διδάσκω",
+          "translit": "didaskeis"
+        },
+        {
+          "text": "instructing",
+          "strongs": "G1321",
+          "lemma": "διδάσκω",
+          "translit": null
+        },
+        {
+          "text": "us",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "hēmas"
+        },
+        {
+          "text": "?",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": null
+        },
+        {
+          "text": "And",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "they",
+          "strongs": "G1544",
+          "lemma": "ἐκβάλλω",
+          "translit": "exebalon"
+        },
+        {
+          "text": "threw",
+          "strongs": "G1544",
+          "lemma": "ἐκβάλλω",
+          "translit": null
+        },
+        {
+          "text": "him",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "auton"
+        },
+        {
+          "text": "out.",
+          "strongs": "G1854",
+          "lemma": "ἔξω",
+          "translit": "exō"
+        }
+      ],
+      "text": "They answered him, 'You were born entirely in sins, and are you teaching us?' So they put him out."
+    },
+    {
+      "number": 35,
+      "tokens": [
+        {
+          "text": "When",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": "Iēsous"
+        },
+        {
+          "text": "Jesus",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": null
+        },
+        {
+          "text": "heard",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": "Ēkousen"
+        },
+        {
+          "text": "that",
+          "strongs": "G3754",
+          "lemma": "ὅτι",
+          "translit": "hoti"
+        },
+        {
+          "text": "they",
+          "strongs": "G1544",
+          "lemma": "ἐκβάλλω",
+          "translit": "exebalon"
+        },
+        {
+          "text": "had",
+          "strongs": "G1544",
+          "lemma": "ἐκβάλλω",
+          "translit": null
+        },
+        {
+          "text": "thrown",
+          "strongs": "G1544",
+          "lemma": "ἐκβάλλω",
+          "translit": null
+        },
+        {
+          "text": "him",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "auton"
+        },
+        {
+          "text": "out,",
+          "strongs": "G1854",
+          "lemma": "ἔξω",
+          "translit": "exō"
+        },
+        {
+          "text": "He",
+          "strongs": "G2147",
+          "lemma": "εὑρίσκω",
+          "translit": "heurōn"
+        },
+        {
+          "text": "found",
+          "strongs": "G2147",
+          "lemma": "εὑρίσκω",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "auton"
+        },
+        {
+          "text": "man",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": null
+        },
+        {
+          "text": "and",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "eipen"
+        },
+        {
+          "text": "said,",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": null
+        },
+        {
+          "text": "“Do",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "Sy"
+        },
+        {
+          "text": "you",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": null
+        },
+        {
+          "text": "believe",
+          "strongs": "G4100",
+          "lemma": "πιστεύω",
+          "translit": "pisteueis"
+        },
+        {
+          "text": "in",
+          "strongs": "G1519",
+          "lemma": "εἰς",
+          "translit": "eis"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "ton"
+        },
+        {
+          "text": "Son",
+          "strongs": "G5207",
+          "lemma": "υἱός",
+          "translit": "Huion"
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tou"
+        },
+        {
+          "text": "Man",
+          "strongs": "G444",
+          "lemma": "ἄνθρωπος",
+          "translit": "anthrōpou"
+        },
+        {
+          "text": "?”",
+          "strongs": "G444",
+          "lemma": "ἄνθρωπος",
+          "translit": null
+        }
+      ],
+      "text": "Jesus heard that they had put him out, and finding him, He said, 'Do you believe in the Son of Man?'"
+    },
+    {
+      "number": 36,
+      "tokens": [
+        {
+          "text": "“Who",
+          "strongs": "G5101",
+          "lemma": "τίς",
+          "translit": "tis"
+        },
+        {
+          "text": "is",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "He,",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        },
+        {
+          "text": "Sir",
+          "strongs": "G2962",
+          "lemma": "κύριος",
+          "translit": "Kyrie"
+        },
+        {
+          "text": "?",
+          "strongs": "G2962",
+          "lemma": "κύριος",
+          "translit": null
+        },
+        {
+          "text": "he",
+          "strongs": "G1565",
+          "lemma": "ἐκεῖνος",
+          "translit": "ekeinos"
+        },
+        {
+          "text": "replied",
+          "strongs": "G611",
+          "lemma": "ἀποκρίνομαι",
+          "translit": "Apekrithē"
+        },
+        {
+          "text": "“Tell",
+          "strongs": "G2443",
+          "lemma": "ἵνα",
+          "translit": "hina"
+        },
+        {
+          "text": "me",
+          "strongs": "G2443",
+          "lemma": "ἵνα",
+          "translit": null
+        },
+        {
+          "text": "so",
+          "strongs": "G2443",
+          "lemma": "ἵνα",
+          "translit": null
+        },
+        {
+          "text": "that",
+          "strongs": "G2443",
+          "lemma": "ἵνα",
+          "translit": null
+        },
+        {
+          "text": "I",
+          "strongs": "G4100",
+          "lemma": "πιστεύω",
+          "translit": "pisteusō"
+        },
+        {
+          "text": "may",
+          "strongs": "G4100",
+          "lemma": "πιστεύω",
+          "translit": null
+        },
+        {
+          "text": "believe",
+          "strongs": "G4100",
+          "lemma": "πιστεύω",
+          "translit": null
+        },
+        {
+          "text": "in",
+          "strongs": "G1519",
+          "lemma": "εἰς",
+          "translit": "eis"
+        },
+        {
+          "text": "Him.",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "auton"
+        }
+      ],
+      "text": "He answered, 'Who is He, Lord, that I may believe in Him?'"
+    },
+    {
+      "number": 37,
+      "tokens": [
+        {
+          "text": "“You",
+          "strongs": "G3708",
+          "lemma": "ὁράω",
+          "translit": "heōrakas"
+        },
+        {
+          "text": "have",
+          "strongs": "G3708",
+          "lemma": "ὁράω",
+          "translit": null
+        },
+        {
+          "text": "already",
+          "strongs": "G3708",
+          "lemma": "ὁράω",
+          "translit": null
+        },
+        {
+          "text": "seen",
+          "strongs": "G3708",
+          "lemma": "ὁράω",
+          "translit": null
+        },
+        {
+          "text": "Him,",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "auton"
+        },
+        {
+          "text": "Jesus",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": "Iēsous"
+        },
+        {
+          "text": "answered",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "Eipen"
+        },
+        {
+          "text": "“He",
+          "strongs": "G1565",
+          "lemma": "ἐκεῖνος",
+          "translit": "ekeinos"
+        },
+        {
+          "text": "is",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "ho"
+        },
+        {
+          "text": "One",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "speaking",
+          "strongs": "G2980",
+          "lemma": "λαλέω",
+          "translit": "lalōn"
+        },
+        {
+          "text": "with",
+          "strongs": "G3326",
+          "lemma": "μετά",
+          "translit": "meta"
+        },
+        {
+          "text": "you.",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "sou"
+        }
+      ],
+      "text": "Jesus said to him, 'You have both seen Him, and He is the one who is talking with you.'"
+    },
+    {
+      "number": 38,
+      "tokens": [
+        {
+          "text": "“Lord,",
+          "strongs": "G2962",
+          "lemma": "κύριος",
+          "translit": "Kyrie"
+        },
+        {
+          "text": "I",
+          "strongs": "G4100",
+          "lemma": "πιστεύω",
+          "translit": "Pisteuō"
+        },
+        {
+          "text": "believe,",
+          "strongs": "G4100",
+          "lemma": "πιστεύω",
+          "translit": null
+        },
+        {
+          "text": "he",
+          "strongs": "G5346",
+          "lemma": "φημί",
+          "translit": "ephē"
+        },
+        {
+          "text": "said.",
+          "strongs": "G5346",
+          "lemma": "φημί",
+          "translit": null
+        },
+        {
+          "text": "And",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "he",
+          "strongs": "G4352",
+          "lemma": "προσκυνέω",
+          "translit": "prosekynēsen"
+        },
+        {
+          "text": "worshiped",
+          "strongs": "G4352",
+          "lemma": "προσκυνέω",
+          "translit": null
+        },
+        {
+          "text": "Jesus.",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autō"
+        }
+      ],
+      "text": "And he said, 'Lord, I believe.' And he worshiped Him."
+    },
+    {
+      "number": 39,
+      "tokens": [
+        {
+          "text": "Then",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "Kai"
+        },
+        {
+          "text": "Jesus",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": "Iēsous"
+        },
+        {
+          "text": "declared,",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "eipen"
+        },
+        {
+          "text": "“For",
+          "strongs": "G1519",
+          "lemma": "εἰς",
+          "translit": "Eis"
+        },
+        {
+          "text": "judgment",
+          "strongs": "G2917",
+          "lemma": "κρίμα",
+          "translit": "krima"
+        },
+        {
+          "text": "I",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "egō"
+        },
+        {
+          "text": "have",
+          "strongs": "G2064",
+          "lemma": "ἔρχομαι",
+          "translit": "ēlthon"
+        },
+        {
+          "text": "come",
+          "strongs": "G2064",
+          "lemma": "ἔρχομαι",
+          "translit": null
+        },
+        {
+          "text": "into",
+          "strongs": "G1519",
+          "lemma": "εἰς",
+          "translit": "eis"
+        },
+        {
+          "text": "this",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": "touton"
+        },
+        {
+          "text": "world,",
+          "strongs": "G2889",
+          "lemma": "κόσμος",
+          "translit": "kosmon"
+        },
+        {
+          "text": "so",
+          "strongs": "G2443",
+          "lemma": "ἵνα",
+          "translit": "hina"
+        },
+        {
+          "text": "that",
+          "strongs": "G2443",
+          "lemma": "ἵνα",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G991",
+          "lemma": "βλέπω",
+          "translit": "blepontes"
+        },
+        {
+          "text": "blind",
+          "strongs": "G991",
+          "lemma": "βλέπω",
+          "translit": null
+        },
+        {
+          "text": "may",
+          "strongs": "G991",
+          "lemma": "βλέπω",
+          "translit": "blepōsin"
+        },
+        {
+          "text": "see",
+          "strongs": "G991",
+          "lemma": "βλέπω",
+          "translit": null
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "those",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "hoi"
+        },
+        {
+          "text": "who",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "see",
+          "strongs": "G991",
+          "lemma": "βλέπω",
+          "translit": "blepontes"
+        },
+        {
+          "text": "may",
+          "strongs": "G1096",
+          "lemma": "γίνομαι",
+          "translit": "genōntai"
+        },
+        {
+          "text": "become",
+          "strongs": "G1096",
+          "lemma": "γίνομαι",
+          "translit": null
+        },
+        {
+          "text": "blind.”",
+          "strongs": "G5185",
+          "lemma": "τυφλός",
+          "translit": "typhloi"
+        }
+      ],
+      "text": "And Jesus said, 'For judgment I came into this world, so that those who do not see may see, and that those who see may become blind.'"
+    },
+    {
+      "number": 40,
+      "tokens": [
+        {
+          "text": "Some",
+          "strongs": "G1537",
+          "lemma": "ἐκ",
+          "translit": "ek"
+        },
+        {
+          "text": "of",
+          "strongs": "G1537",
+          "lemma": "ἐκ",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tōn"
+        },
+        {
+          "text": "Pharisees",
+          "strongs": "G5330",
+          "lemma": "Φαρισαῖος",
+          "translit": "Pharisaiōn"
+        },
+        {
+          "text": "who",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "hoi"
+        },
+        {
+          "text": "were",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "ontes"
+        },
+        {
+          "text": "with",
+          "strongs": "G3326",
+          "lemma": "μετά",
+          "translit": "met’"
+        },
+        {
+          "text": "Him",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "heard",
+          "strongs": "G191",
+          "lemma": "ἀκούω",
+          "translit": "Ēkousan"
+        },
+        {
+          "text": "this,",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": "tauta"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "they",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "eipon"
+        },
+        {
+          "text": "asked",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": null
+        },
+        {
+          "text": "Him,",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autō"
+        },
+        {
+          "text": "“Are",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "esmen"
+        },
+        {
+          "text": "we",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "hēmeis"
+        },
+        {
+          "text": "blind",
+          "strongs": "G5185",
+          "lemma": "τυφλός",
+          "translit": "typhloi"
+        },
+        {
+          "text": "too",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "?",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": null
+        }
+      ],
+      "text": "Those of the Pharisees who were with Him heard these things and said to Him, 'We are not blind too, are we?'"
+    },
+    {
+      "number": 41,
+      "tokens": [
+        {
+          "text": "“If",
+          "strongs": "G1487",
+          "lemma": "εἰ",
+          "translit": "Ei"
+        },
+        {
+          "text": "you",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "ēte"
+        },
+        {
+          "text": "were",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        },
+        {
+          "text": "blind,",
+          "strongs": "G5185",
+          "lemma": "τυφλός",
+          "translit": "typhloi"
+        },
+        {
+          "text": "Jesus",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": "Iēsous"
+        },
+        {
+          "text": "replied",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "Eipen"
+        },
+        {
+          "text": "“you",
+          "strongs": "G2192",
+          "lemma": "ἔχω",
+          "translit": "eichete"
+        },
+        {
+          "text": "would",
+          "strongs": "G2192",
+          "lemma": "ἔχω",
+          "translit": null
+        },
+        {
+          "text": "not",
+          "strongs": "G2192",
+          "lemma": "ἔχω",
+          "translit": null
+        },
+        {
+          "text": "be",
+          "strongs": "G2192",
+          "lemma": "ἔχω",
+          "translit": null
+        },
+        {
+          "text": "guilty",
+          "strongs": "G266",
+          "lemma": "ἁμαρτία",
+          "translit": "hamartian"
+        },
+        {
+          "text": "of",
+          "strongs": "G266",
+          "lemma": "ἁμαρτία",
+          "translit": null
+        },
+        {
+          "text": "sin.",
+          "strongs": "G266",
+          "lemma": "ἁμαρτία",
+          "translit": null
+        },
+        {
+          "text": "But",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "since",
+          "strongs": "G3568",
+          "lemma": "νῦν",
+          "translit": "nyn"
+        },
+        {
+          "text": "you",
+          "strongs": "G3004",
+          "lemma": "λέγω",
+          "translit": "legete"
+        },
+        {
+          "text": "claim",
+          "strongs": "G3004",
+          "lemma": "λέγω",
+          "translit": null
+        },
+        {
+          "text": "you",
+          "strongs": "G991",
+          "lemma": "βλέπω",
+          "translit": "Blepomen"
+        },
+        {
+          "text": "can",
+          "strongs": "G991",
+          "lemma": "βλέπω",
+          "translit": null
+        },
+        {
+          "text": "see,",
+          "strongs": "G991",
+          "lemma": "βλέπω",
+          "translit": null
+        },
+        {
+          "text": "your",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "hymōn"
+        },
+        {
+          "text": "guilt",
+          "strongs": "G266",
+          "lemma": "ἁμαρτία",
+          "translit": "hamartia"
+        },
+        {
+          "text": "remains.",
+          "strongs": "G3306",
+          "lemma": "μένω",
+          "translit": "menei"
+        }
+      ],
+      "text": "Jesus said to them, 'If you were blind, you would have no sin; but since you say, 'We see,' your sin remains."
+    }
+  ]
+}

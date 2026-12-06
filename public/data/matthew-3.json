@@ -1,0 +1,2379 @@
+{
+  "reference": {
+    "book": "Matthew",
+    "chapter": 3
+  },
+  "translation": "NASB",
+  "verses": [
+    {
+      "number": 1,
+      "tokens": [
+        {
+          "text": "In",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "En"
+        },
+        {
+          "text": "those",
+          "strongs": "G1565",
+          "lemma": "ἐκεῖνος",
+          "translit": "ekeinais"
+        },
+        {
+          "text": "days",
+          "strongs": "G2250",
+          "lemma": "ἡμέρα",
+          "translit": "hēmerais"
+        },
+        {
+          "text": "John",
+          "strongs": "G2491",
+          "lemma": "Ἰωάννης",
+          "translit": "Iōannēs"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "ho"
+        },
+        {
+          "text": "Baptist",
+          "strongs": "G910",
+          "lemma": "Βαπτιστής",
+          "translit": "baptistēs"
+        },
+        {
+          "text": "came,",
+          "strongs": "G3854",
+          "lemma": "παραγίνομαι",
+          "translit": "paraginetai"
+        },
+        {
+          "text": "preaching",
+          "strongs": "G2784",
+          "lemma": "κηρύσσω",
+          "translit": "kēryssōn"
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tē"
+        },
+        {
+          "text": "wilderness",
+          "strongs": "G2048",
+          "lemma": "ἔρημος",
+          "translit": "erēmō"
+        },
+        {
+          "text": "of",
+          "strongs": "G2449",
+          "lemma": "Ἰουδαία",
+          "translit": "Ioudaias"
+        },
+        {
+          "text": "Judea",
+          "strongs": "G2449",
+          "lemma": "Ἰουδαία",
+          "translit": null
+        }
+      ],
+      "text": "Now in those days John the Baptist came, preaching in the wilderness of Judea, saying,"
+    },
+    {
+      "number": 2,
+      "tokens": [
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "saying,",
+          "strongs": "G3004",
+          "lemma": "λέγω",
+          "translit": "legōn"
+        },
+        {
+          "text": "“Repent,",
+          "strongs": "G3340",
+          "lemma": "μετανοέω",
+          "translit": "Metanoeite"
+        },
+        {
+          "text": "for",
+          "strongs": "G1063",
+          "lemma": "γάρ",
+          "translit": "gar"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "hē"
+        },
+        {
+          "text": "kingdom",
+          "strongs": "G932",
+          "lemma": "βασιλεία",
+          "translit": "basileia"
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tōn"
+        },
+        {
+          "text": "heaven",
+          "strongs": "G3772",
+          "lemma": "οὐρανός",
+          "translit": "ouranōn"
+        },
+        {
+          "text": "is",
+          "strongs": "G1448",
+          "lemma": "ἐγγίζω",
+          "translit": "ēngiken"
+        },
+        {
+          "text": "near.",
+          "strongs": "G1448",
+          "lemma": "ἐγγίζω",
+          "translit": null
+        }
+      ],
+      "text": "'Repent, for the kingdom of heaven is at hand.'"
+    },
+    {
+      "number": 3,
+      "tokens": [
+        {
+          "text": "This",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": "houtos"
+        },
+        {
+          "text": "is",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "he",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "ho"
+        },
+        {
+          "text": "who",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "was",
+          "strongs": "G2046",
+          "lemma": "ἐρέω",
+          "translit": "rhētheis"
+        },
+        {
+          "text": "spoken",
+          "strongs": "G2046",
+          "lemma": "ἐρέω",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G2046",
+          "lemma": "ἐρέω",
+          "translit": null
+        },
+        {
+          "text": "through",
+          "strongs": "G1223",
+          "lemma": "διά",
+          "translit": "dia"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tou"
+        },
+        {
+          "text": "prophet",
+          "strongs": "G4396",
+          "lemma": "προφήτης",
+          "translit": "prophētou"
+        },
+        {
+          "text": "Isaiah",
+          "strongs": "G2268",
+          "lemma": "Ἡσαΐας",
+          "translit": "Ēsaiou"
+        },
+        {
+          "text": "“A",
+          "strongs": "G5456",
+          "lemma": "φωνή",
+          "translit": "Phōnē"
+        },
+        {
+          "text": "voice",
+          "strongs": "G5456",
+          "lemma": "φωνή",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G994",
+          "lemma": "βοάω",
+          "translit": "boōntos"
+        },
+        {
+          "text": "one",
+          "strongs": "G994",
+          "lemma": "βοάω",
+          "translit": null
+        },
+        {
+          "text": "calling",
+          "strongs": "G994",
+          "lemma": "βοάω",
+          "translit": null
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tē"
+        },
+        {
+          "text": "wilderness,",
+          "strongs": "G2048",
+          "lemma": "ἔρημος",
+          "translit": "erēmō"
+        },
+        {
+          "text": "‘Prepare",
+          "strongs": "G2090",
+          "lemma": "ἑτοιμάζω",
+          "translit": "Hetoimasate"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēn"
+        },
+        {
+          "text": "way",
+          "strongs": "G3598",
+          "lemma": "ὁδός",
+          "translit": "hodon"
+        },
+        {
+          "text": "for",
+          "strongs": "G2962",
+          "lemma": "κύριος",
+          "translit": "Kyriou"
+        },
+        {
+          "text": "the",
+          "strongs": "G2962",
+          "lemma": "κύριος",
+          "translit": null
+        },
+        {
+          "text": "Lord,",
+          "strongs": "G2962",
+          "lemma": "κύριος",
+          "translit": null
+        },
+        {
+          "text": "make",
+          "strongs": "G4160",
+          "lemma": "ποιέω",
+          "translit": "poieite"
+        },
+        {
+          "text": "straight",
+          "strongs": "G2117",
+          "lemma": "εὐθύς",
+          "translit": "eutheias"
+        },
+        {
+          "text": "paths",
+          "strongs": "G5147",
+          "lemma": "τρίβος",
+          "translit": "tribous"
+        },
+        {
+          "text": "for",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "Him.’”",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": null
+        }
+      ],
+      "text": "For this is the one referred to by Isaiah the prophet when he said, 'THE VOICE OF ONE CRYING IN THE WILDERNESS, 'MAKE READY THE WAY OF THE LORD, MAKE HIS PATHS STRAIGHT!''"
+    },
+    {
+      "number": 4,
+      "tokens": [
+        {
+          "text": "John",
+          "strongs": "G2491",
+          "lemma": "Ἰωάννης",
+          "translit": "Iōannēs"
+        },
+        {
+          "text": "wore",
+          "strongs": "G2192",
+          "lemma": "ἔχω",
+          "translit": "eichen"
+        },
+        {
+          "text": "a",
+          "strongs": "G1742",
+          "lemma": "ἔνδυμα",
+          "translit": "endyma"
+        },
+        {
+          "text": "garment",
+          "strongs": "G1742",
+          "lemma": "ἔνδυμα",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G575",
+          "lemma": "ἀπό",
+          "translit": "apo"
+        },
+        {
+          "text": "camel’s",
+          "strongs": "G2574",
+          "lemma": "κάμηλος",
+          "translit": "kamēlou"
+        },
+        {
+          "text": "hair,",
+          "strongs": "G2359",
+          "lemma": "θρίξ",
+          "translit": "trichōn"
+        },
+        {
+          "text": "with",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "a",
+          "strongs": "G1193",
+          "lemma": "δερμάτινος",
+          "translit": "dermatinēn"
+        },
+        {
+          "text": "leather",
+          "strongs": "G1193",
+          "lemma": "δερμάτινος",
+          "translit": null
+        },
+        {
+          "text": "belt",
+          "strongs": "G2223",
+          "lemma": "ζώνη",
+          "translit": "zōnēn"
+        },
+        {
+          "text": "around",
+          "strongs": "G4012",
+          "lemma": "περί",
+          "translit": "peri"
+        },
+        {
+          "text": "his",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "waist.",
+          "strongs": "G3751",
+          "lemma": "ὀσφῦς",
+          "translit": "osphyn"
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "food",
+          "strongs": "G5160",
+          "lemma": "τροφή",
+          "translit": "trophē"
+        },
+        {
+          "text": "was",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "ēn"
+        },
+        {
+          "text": "locusts",
+          "strongs": "G200",
+          "lemma": "ἀκρίς",
+          "translit": "akrides"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "wild",
+          "strongs": "G66",
+          "lemma": "ἄγριος",
+          "translit": "agrion"
+        },
+        {
+          "text": "honey.",
+          "strongs": "G3192",
+          "lemma": "μέλι",
+          "translit": "meli"
+        }
+      ],
+      "text": "Now John himself had a garment of camel's hair and a leather belt around his waist; and his food was locusts and wild honey."
+    },
+    {
+      "number": 5,
+      "tokens": [
+        {
+          "text": "People",
+          "strongs": "G1607",
+          "lemma": "ἐκπορεύομαι",
+          "translit": "exeporeueto"
+        },
+        {
+          "text": "went",
+          "strongs": "G1607",
+          "lemma": "ἐκπορεύομαι",
+          "translit": null
+        },
+        {
+          "text": "out",
+          "strongs": "G1607",
+          "lemma": "ἐκπορεύομαι",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G4314",
+          "lemma": "πρός",
+          "translit": "pros"
+        },
+        {
+          "text": "him",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "auton"
+        },
+        {
+          "text": "from",
+          "strongs": "G2414",
+          "lemma": "Ἱεροσόλυμα",
+          "translit": "Hierosolyma"
+        },
+        {
+          "text": "Jerusalem",
+          "strongs": "G2414",
+          "lemma": "Ἱεροσόλυμα",
+          "translit": null
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "all",
+          "strongs": "G3956",
+          "lemma": "πᾶς",
+          "translit": "pasa"
+        },
+        {
+          "text": "Judea",
+          "strongs": "G2449",
+          "lemma": "Ἰουδαία",
+          "translit": "Ioudaia"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "hē"
+        },
+        {
+          "text": "whole",
+          "strongs": "G3956",
+          "lemma": "πᾶς",
+          "translit": "pasa"
+        },
+        {
+          "text": "region",
+          "strongs": "G4066",
+          "lemma": "περίχωρος",
+          "translit": "perichōros"
+        },
+        {
+          "text": "around",
+          "strongs": "G4066",
+          "lemma": "περίχωρος",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tou"
+        },
+        {
+          "text": "Jordan.",
+          "strongs": "G2446",
+          "lemma": "Ἰορδάνης",
+          "translit": "Iordanou"
+        }
+      ],
+      "text": "Then Jerusalem was going out to him, and all Judea and all the district around the Jordan;"
+    },
+    {
+      "number": 6,
+      "tokens": [
+        {
+          "text": "Confessing",
+          "strongs": "G1843",
+          "lemma": "ἐξομολογέω",
+          "translit": "exomologoumenoi"
+        },
+        {
+          "text": "their",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autōn"
+        },
+        {
+          "text": "sins,",
+          "strongs": "G266",
+          "lemma": "ἁμαρτία",
+          "translit": "hamartias"
+        },
+        {
+          "text": "they",
+          "strongs": "G907",
+          "lemma": "βαπτίζω",
+          "translit": "ebaptizonto"
+        },
+        {
+          "text": "were",
+          "strongs": "G907",
+          "lemma": "βαπτίζω",
+          "translit": null
+        },
+        {
+          "text": "baptized",
+          "strongs": "G907",
+          "lemma": "βαπτίζω",
+          "translit": null
+        },
+        {
+          "text": "by",
+          "strongs": "G5259",
+          "lemma": "ὑπό",
+          "translit": "hyp’"
+        },
+        {
+          "text": "him",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tō"
+        },
+        {
+          "text": "Jordan",
+          "strongs": "G2446",
+          "lemma": "Ἰορδάνης",
+          "translit": "Iordanē"
+        },
+        {
+          "text": "River.",
+          "strongs": "G4215",
+          "lemma": "ποταμός",
+          "translit": "potamō"
+        }
+      ],
+      "text": "and they were being baptized by him in the Jordan River, as they confessed their sins."
+    },
+    {
+      "number": 7,
+      "tokens": [
+        {
+          "text": "But",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "when",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": null
+        },
+        {
+          "text": "John",
+          "strongs": "G3708",
+          "lemma": "ὁράω",
+          "translit": "Idōn"
+        },
+        {
+          "text": "saw",
+          "strongs": "G3708",
+          "lemma": "ὁράω",
+          "translit": null
+        },
+        {
+          "text": "many",
+          "strongs": "G4183",
+          "lemma": "πολύς",
+          "translit": "pollous"
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tōn"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "Pharisees",
+          "strongs": "G5330",
+          "lemma": "Φαρισαῖος",
+          "translit": "Pharisaiōn"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "Sadducees",
+          "strongs": "G4523",
+          "lemma": "Σαδδουκαῖος",
+          "translit": "Saddoukaiōn"
+        },
+        {
+          "text": "coming",
+          "strongs": "G2064",
+          "lemma": "ἔρχομαι",
+          "translit": "erchomenous"
+        },
+        {
+          "text": "to",
+          "strongs": "G1909",
+          "lemma": "ἐπί",
+          "translit": "epi"
+        },
+        {
+          "text": "his",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "place",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": null
+        },
+        {
+          "text": "baptism,",
+          "strongs": "G908",
+          "lemma": "βάπτισμα",
+          "translit": "baptisma"
+        },
+        {
+          "text": "he",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": "eipen"
+        },
+        {
+          "text": "said",
+          "strongs": "G2036",
+          "lemma": "ἔπω",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autois"
+        },
+        {
+          "text": "them,",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": null
+        },
+        {
+          "text": "“You",
+          "strongs": "G1081",
+          "lemma": "γέννημα",
+          "translit": "Gennēmata"
+        },
+        {
+          "text": "brood",
+          "strongs": "G1081",
+          "lemma": "γέννημα",
+          "translit": null
+        },
+        {
+          "text": "of",
+          "strongs": "G2191",
+          "lemma": "ἔχιδνα",
+          "translit": "echidnōn"
+        },
+        {
+          "text": "vipers,",
+          "strongs": "G2191",
+          "lemma": "ἔχιδνα",
+          "translit": null
+        },
+        {
+          "text": "who",
+          "strongs": "G5101",
+          "lemma": "τίς",
+          "translit": "tis"
+        },
+        {
+          "text": "warned",
+          "strongs": "G5263",
+          "lemma": "ὑποδείκνυμι",
+          "translit": "hypedeixen"
+        },
+        {
+          "text": "you",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "hymin"
+        },
+        {
+          "text": "to",
+          "strongs": "G5343",
+          "lemma": "φεύγω",
+          "translit": "phygein"
+        },
+        {
+          "text": "flee",
+          "strongs": "G5343",
+          "lemma": "φεύγω",
+          "translit": null
+        },
+        {
+          "text": "from",
+          "strongs": "G575",
+          "lemma": "ἀπό",
+          "translit": "apo"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēs"
+        },
+        {
+          "text": "coming",
+          "strongs": "G3195",
+          "lemma": "μέλλω",
+          "translit": "mellousēs"
+        },
+        {
+          "text": "wrath",
+          "strongs": "G3709",
+          "lemma": "ὀργή",
+          "translit": "orgēs"
+        },
+        {
+          "text": "?",
+          "strongs": "G3709",
+          "lemma": "ὀργή",
+          "translit": null
+        }
+      ],
+      "text": "But when he saw many of the Pharisees and Sadducees coming for baptism, he said to them, 'You brood of vipers, who warned you to flee from the wrath to come?"
+    },
+    {
+      "number": 8,
+      "tokens": [
+        {
+          "text": "Produce",
+          "strongs": "G4160",
+          "lemma": "ποιέω",
+          "translit": "poiēsate"
+        },
+        {
+          "text": "fruit",
+          "strongs": "G2590",
+          "lemma": "καρπός",
+          "translit": "karpon"
+        },
+        {
+          "text": "worthy",
+          "strongs": "G514",
+          "lemma": "ἄξιος",
+          "translit": "axion"
+        },
+        {
+          "text": "of",
+          "strongs": "G3341",
+          "lemma": "μετάνοια",
+          "translit": "metanoias"
+        },
+        {
+          "text": "repentance.",
+          "strongs": "G3341",
+          "lemma": "μετάνοια",
+          "translit": null
+        }
+      ],
+      "text": "'Therefore bear fruit in keeping with repentance;"
+    },
+    {
+      "number": 9,
+      "tokens": [
+        {
+          "text": "And",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "do",
+          "strongs": "G3361",
+          "lemma": "μή",
+          "translit": "mē"
+        },
+        {
+          "text": "not",
+          "strongs": "G3361",
+          "lemma": "μή",
+          "translit": null
+        },
+        {
+          "text": "presume",
+          "strongs": "G1380",
+          "lemma": "δοκέω",
+          "translit": "doxēte"
+        },
+        {
+          "text": "to",
+          "strongs": "G3004",
+          "lemma": "λέγω",
+          "translit": "legein"
+        },
+        {
+          "text": "say",
+          "strongs": "G3004",
+          "lemma": "λέγω",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "yourselves,",
+          "strongs": "G1438",
+          "lemma": "ἑαυτοῦ",
+          "translit": "heautois"
+        },
+        {
+          "text": "‘We",
+          "strongs": "G2192",
+          "lemma": "ἔχω",
+          "translit": "echomen"
+        },
+        {
+          "text": "have",
+          "strongs": "G2192",
+          "lemma": "ἔχω",
+          "translit": null
+        },
+        {
+          "text": "Abraham",
+          "strongs": "G11",
+          "lemma": "Ἀβραάμ",
+          "translit": "Abraam"
+        },
+        {
+          "text": "as",
+          "strongs": "G3962",
+          "lemma": "πατήρ",
+          "translit": "Patera"
+        },
+        {
+          "text": "our",
+          "strongs": "G3962",
+          "lemma": "πατήρ",
+          "translit": null
+        },
+        {
+          "text": "father.",
+          "strongs": "G3962",
+          "lemma": "πατήρ",
+          "translit": null
+        },
+        {
+          "text": "For",
+          "strongs": "G1063",
+          "lemma": "γάρ",
+          "translit": "gar"
+        },
+        {
+          "text": "I",
+          "strongs": "G3004",
+          "lemma": "λέγω",
+          "translit": "legō"
+        },
+        {
+          "text": "tell",
+          "strongs": "G3004",
+          "lemma": "λέγω",
+          "translit": null
+        },
+        {
+          "text": "you",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "hymin"
+        },
+        {
+          "text": "that",
+          "strongs": "G3754",
+          "lemma": "ὅτι",
+          "translit": "hoti"
+        },
+        {
+          "text": "out",
+          "strongs": "G1537",
+          "lemma": "ἐκ",
+          "translit": "ek"
+        },
+        {
+          "text": "of",
+          "strongs": "G1537",
+          "lemma": "ἐκ",
+          "translit": null
+        },
+        {
+          "text": "these",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": "toutōn"
+        },
+        {
+          "text": "stones",
+          "strongs": "G3037",
+          "lemma": "λίθος",
+          "translit": "lithōn"
+        },
+        {
+          "text": "God",
+          "strongs": "G2316",
+          "lemma": "θεός",
+          "translit": "Theos"
+        },
+        {
+          "text": "can",
+          "strongs": "G1410",
+          "lemma": "δύναμαι",
+          "translit": "dynatai"
+        },
+        {
+          "text": "raise",
+          "strongs": "G1453",
+          "lemma": "ἐγείρω",
+          "translit": "egeirai"
+        },
+        {
+          "text": "up",
+          "strongs": "G1453",
+          "lemma": "ἐγείρω",
+          "translit": null
+        },
+        {
+          "text": "children",
+          "strongs": "G5043",
+          "lemma": "τέκνον",
+          "translit": "tekna"
+        },
+        {
+          "text": "for",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tō"
+        },
+        {
+          "text": "Abraham.",
+          "strongs": "G11",
+          "lemma": "Ἀβραάμ",
+          "translit": "Abraam"
+        }
+      ],
+      "text": "and do not suppose that you can say to yourselves, 'We have Abraham for our father'; for I say to you that from these stones God is able to raise up children to Abraham."
+    },
+    {
+      "number": 10,
+      "tokens": [
+        {
+          "text": "The",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "hē"
+        },
+        {
+          "text": "ax",
+          "strongs": "G513",
+          "lemma": "ἀξίνη",
+          "translit": "axinē"
+        },
+        {
+          "text": "lies",
+          "strongs": "G2749",
+          "lemma": "κεῖμαι",
+          "translit": "keitai"
+        },
+        {
+          "text": "ready",
+          "strongs": "G2749",
+          "lemma": "κεῖμαι",
+          "translit": null
+        },
+        {
+          "text": "at",
+          "strongs": "G4314",
+          "lemma": "πρός",
+          "translit": "pros"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēn"
+        },
+        {
+          "text": "root",
+          "strongs": "G4491",
+          "lemma": "ῥίζα",
+          "translit": "rhizan"
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tōn"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": null
+        },
+        {
+          "text": "trees,",
+          "strongs": "G1186",
+          "lemma": "δένδρον",
+          "translit": "dendrōn"
+        },
+        {
+          "text": "and",
+          "strongs": "G3767",
+          "lemma": "οὖν",
+          "translit": "oun"
+        },
+        {
+          "text": "every",
+          "strongs": "G3956",
+          "lemma": "πᾶς",
+          "translit": "pan"
+        },
+        {
+          "text": "tree",
+          "strongs": "G1186",
+          "lemma": "δένδρον",
+          "translit": "dendron"
+        },
+        {
+          "text": "that",
+          "strongs": "G4160",
+          "lemma": "ποιέω",
+          "translit": "poioun"
+        },
+        {
+          "text": "does",
+          "strongs": "G4160",
+          "lemma": "ποιέω",
+          "translit": null
+        },
+        {
+          "text": "not",
+          "strongs": "G4160",
+          "lemma": "ποιέω",
+          "translit": null
+        },
+        {
+          "text": "produce",
+          "strongs": "G4160",
+          "lemma": "ποιέω",
+          "translit": null
+        },
+        {
+          "text": "good",
+          "strongs": "G2570",
+          "lemma": "καλός",
+          "translit": "kalon"
+        },
+        {
+          "text": "fruit",
+          "strongs": "G2590",
+          "lemma": "καρπός",
+          "translit": "karpon"
+        },
+        {
+          "text": "will",
+          "strongs": "G1581",
+          "lemma": "ἐκκόπτω",
+          "translit": "ekkoptetai"
+        },
+        {
+          "text": "be",
+          "strongs": "G1581",
+          "lemma": "ἐκκόπτω",
+          "translit": null
+        },
+        {
+          "text": "cut",
+          "strongs": "G1581",
+          "lemma": "ἐκκόπτω",
+          "translit": null
+        },
+        {
+          "text": "down",
+          "strongs": "G1581",
+          "lemma": "ἐκκόπτω",
+          "translit": null
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "thrown",
+          "strongs": "G906",
+          "lemma": "βάλλω",
+          "translit": "balletai"
+        },
+        {
+          "text": "into",
+          "strongs": "G1519",
+          "lemma": "εἰς",
+          "translit": "eis"
+        },
+        {
+          "text": "the",
+          "strongs": "G4442",
+          "lemma": "πῦρ",
+          "translit": "pyr"
+        },
+        {
+          "text": "fire.",
+          "strongs": "G4442",
+          "lemma": "πῦρ",
+          "translit": null
+        }
+      ],
+      "text": "'The axe is already laid at the root of the trees; therefore every tree that does not bear good fruit is cut down and thrown into the fire."
+    },
+    {
+      "number": 11,
+      "tokens": [
+        {
+          "text": "I",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "Egō"
+        },
+        {
+          "text": "baptize",
+          "strongs": "G907",
+          "lemma": "βαπτίζω",
+          "translit": "baptizō"
+        },
+        {
+          "text": "you",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "hymas"
+        },
+        {
+          "text": "with",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "water",
+          "strongs": "G5204",
+          "lemma": "ὕδωρ",
+          "translit": "hydati"
+        },
+        {
+          "text": "for",
+          "strongs": "G1519",
+          "lemma": "εἰς",
+          "translit": "eis"
+        },
+        {
+          "text": "repentance,",
+          "strongs": "G3341",
+          "lemma": "μετάνοια",
+          "translit": "metanoian"
+        },
+        {
+          "text": "but",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "after",
+          "strongs": "G3694",
+          "lemma": "ὀπίσω",
+          "translit": "opisō"
+        },
+        {
+          "text": "me",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "mou"
+        },
+        {
+          "text": "will",
+          "strongs": "G2064",
+          "lemma": "ἔρχομαι",
+          "translit": "erchomenos"
+        },
+        {
+          "text": "come",
+          "strongs": "G2064",
+          "lemma": "ἔρχομαι",
+          "translit": null
+        },
+        {
+          "text": "One",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "more",
+          "strongs": "G2478",
+          "lemma": "ἰσχυρός",
+          "translit": "ischyroteros"
+        },
+        {
+          "text": "powerful",
+          "strongs": "G2478",
+          "lemma": "ἰσχυρός",
+          "translit": null
+        },
+        {
+          "text": "than",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "mou"
+        },
+        {
+          "text": "I,",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": null
+        },
+        {
+          "text": "whose",
+          "strongs": "G3739",
+          "lemma": "ὅς",
+          "translit": "hou"
+        },
+        {
+          "text": "sandals",
+          "strongs": "G5266",
+          "lemma": "ὑπόδημα",
+          "translit": "hypodēmata"
+        },
+        {
+          "text": "I",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "eimi"
+        },
+        {
+          "text": "am",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        },
+        {
+          "text": "not",
+          "strongs": "G3756",
+          "lemma": "οὐ",
+          "translit": "ouk"
+        },
+        {
+          "text": "worthy",
+          "strongs": "G2425",
+          "lemma": "ἱκανός",
+          "translit": "hikanos"
+        },
+        {
+          "text": "to",
+          "strongs": "G941",
+          "lemma": "βαστάζω",
+          "translit": "bastasai"
+        },
+        {
+          "text": "carry.",
+          "strongs": "G941",
+          "lemma": "βαστάζω",
+          "translit": null
+        },
+        {
+          "text": "He",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autos"
+        },
+        {
+          "text": "will",
+          "strongs": "G907",
+          "lemma": "βαπτίζω",
+          "translit": "baptisei"
+        },
+        {
+          "text": "baptize",
+          "strongs": "G907",
+          "lemma": "βαπτίζω",
+          "translit": null
+        },
+        {
+          "text": "you",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "hymas"
+        },
+        {
+          "text": "with",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "the",
+          "strongs": "G40",
+          "lemma": "ἅγιος",
+          "translit": "Hagiō"
+        },
+        {
+          "text": "Holy",
+          "strongs": "G40",
+          "lemma": "ἅγιος",
+          "translit": null
+        },
+        {
+          "text": "Spirit",
+          "strongs": "G4151",
+          "lemma": "πνεῦμα",
+          "translit": "Pneumati"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "with",
+          "strongs": "G4442",
+          "lemma": "πῦρ",
+          "translit": "pyri"
+        },
+        {
+          "text": "fire.",
+          "strongs": "G4442",
+          "lemma": "πῦρ",
+          "translit": null
+        }
+      ],
+      "text": "'As for me, I baptize you with water for repentance, but He who is coming after me is mightier than I, and I am not fit to remove His sandals; He will baptize you with the Holy Spirit and fire."
+    },
+    {
+      "number": 12,
+      "tokens": [
+        {
+          "text": "His",
+          "strongs": "G3739",
+          "lemma": "ὅς",
+          "translit": "hou"
+        },
+        {
+          "text": "winnowing",
+          "strongs": "G4425",
+          "lemma": "πτύον",
+          "translit": "ptyon"
+        },
+        {
+          "text": "fork",
+          "strongs": "G4425",
+          "lemma": "πτύον",
+          "translit": null
+        },
+        {
+          "text": "is",
+          "strongs": "G4425",
+          "lemma": "πτύον",
+          "translit": null
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "hand",
+          "strongs": "G5495",
+          "lemma": "χείρ",
+          "translit": "cheiri"
+        },
+        {
+          "text": "to",
+          "strongs": "G1245",
+          "lemma": "διακαθαρίζω",
+          "translit": "diakathariei"
+        },
+        {
+          "text": "clear",
+          "strongs": "G1245",
+          "lemma": "διακαθαρίζω",
+          "translit": null
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "threshing",
+          "strongs": "G257",
+          "lemma": "ἅλων",
+          "translit": "halōna"
+        },
+        {
+          "text": "floor",
+          "strongs": "G257",
+          "lemma": "ἅλων",
+          "translit": null
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "to",
+          "strongs": "G4863",
+          "lemma": "συνάγω",
+          "translit": "synaxei"
+        },
+        {
+          "text": "gather",
+          "strongs": "G4863",
+          "lemma": "συνάγω",
+          "translit": null
+        },
+        {
+          "text": "His",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        },
+        {
+          "text": "wheat",
+          "strongs": "G4621",
+          "lemma": "σῖτος",
+          "translit": "siton"
+        },
+        {
+          "text": "into",
+          "strongs": "G1519",
+          "lemma": "εἰς",
+          "translit": "eis"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tēn"
+        },
+        {
+          "text": "barn;",
+          "strongs": "G596",
+          "lemma": "ἀποθήκη",
+          "translit": "apothēkēn"
+        },
+        {
+          "text": "but",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "He",
+          "strongs": "G2618",
+          "lemma": "κατακαίω",
+          "translit": "katakausei"
+        },
+        {
+          "text": "will",
+          "strongs": "G2618",
+          "lemma": "κατακαίω",
+          "translit": null
+        },
+        {
+          "text": "burn",
+          "strongs": "G2618",
+          "lemma": "κατακαίω",
+          "translit": null
+        },
+        {
+          "text": "up",
+          "strongs": "G2618",
+          "lemma": "κατακαίω",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "to"
+        },
+        {
+          "text": "chaff",
+          "strongs": "G892",
+          "lemma": "ἄχυρον",
+          "translit": "achyron"
+        },
+        {
+          "text": "with",
+          "strongs": "G762",
+          "lemma": "ἄσβεστος",
+          "translit": "asbestō"
+        },
+        {
+          "text": "unquenchable",
+          "strongs": "G762",
+          "lemma": "ἄσβεστος",
+          "translit": null
+        },
+        {
+          "text": "fire.",
+          "strongs": "G4442",
+          "lemma": "πῦρ",
+          "translit": "pyri"
+        }
+      ],
+      "text": "'His winnowing fork is in His hand, and He will thoroughly clear His threshing floor; and He will gather His wheat into the barn, but He will burn up the chaff with unquenchable fire.'"
+    },
+    {
+      "number": 13,
+      "tokens": [
+        {
+          "text": "At",
+          "strongs": "G5119",
+          "lemma": "τότε",
+          "translit": "Tote"
+        },
+        {
+          "text": "that",
+          "strongs": "G5119",
+          "lemma": "τότε",
+          "translit": null
+        },
+        {
+          "text": "time",
+          "strongs": "G5119",
+          "lemma": "τότε",
+          "translit": null
+        },
+        {
+          "text": "Jesus",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": "Iēsous"
+        },
+        {
+          "text": "came",
+          "strongs": "G3854",
+          "lemma": "παραγίνομαι",
+          "translit": "paraginetai"
+        },
+        {
+          "text": "from",
+          "strongs": "G575",
+          "lemma": "ἀπό",
+          "translit": "apo"
+        },
+        {
+          "text": "Galilee",
+          "strongs": "G1056",
+          "lemma": "Γαλιλαία",
+          "translit": "Galilaias"
+        },
+        {
+          "text": "to",
+          "strongs": "G1909",
+          "lemma": "ἐπί",
+          "translit": "epi"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "ton"
+        },
+        {
+          "text": "Jordan",
+          "strongs": "G2446",
+          "lemma": "Ἰορδάνης",
+          "translit": "Iordanēn"
+        },
+        {
+          "text": "to",
+          "strongs": "G907",
+          "lemma": "βαπτίζω",
+          "translit": "baptisthēnai"
+        },
+        {
+          "text": "be",
+          "strongs": "G907",
+          "lemma": "βαπτίζω",
+          "translit": null
+        },
+        {
+          "text": "baptized",
+          "strongs": "G907",
+          "lemma": "βαπτίζω",
+          "translit": null
+        },
+        {
+          "text": "by",
+          "strongs": "G5259",
+          "lemma": "ὑπό",
+          "translit": "hyp’"
+        },
+        {
+          "text": "John.",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autou"
+        }
+      ],
+      "text": "Then Jesus arrived from Galilee at the Jordan [coming] to John, to be baptized by him."
+    },
+    {
+      "number": 14,
+      "tokens": [
+        {
+          "text": "But",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "John",
+          "strongs": "G2491",
+          "lemma": "Ἰωάννης",
+          "translit": "Iōannēs"
+        },
+        {
+          "text": "tried",
+          "strongs": "G1254",
+          "lemma": "διακωλύω",
+          "translit": "diekōlyen"
+        },
+        {
+          "text": "to",
+          "strongs": "G1254",
+          "lemma": "διακωλύω",
+          "translit": null
+        },
+        {
+          "text": "prevent",
+          "strongs": "G1254",
+          "lemma": "διακωλύω",
+          "translit": null
+        },
+        {
+          "text": "Him,",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "auton"
+        },
+        {
+          "text": "saying,",
+          "strongs": "G3004",
+          "lemma": "λέγω",
+          "translit": "legōn"
+        },
+        {
+          "text": "“I",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "Egō"
+        },
+        {
+          "text": "need",
+          "strongs": "G5532",
+          "lemma": "χρεία",
+          "translit": "chreian"
+        },
+        {
+          "text": "to",
+          "strongs": "G907",
+          "lemma": "βαπτίζω",
+          "translit": "baptisthēnai"
+        },
+        {
+          "text": "be",
+          "strongs": "G907",
+          "lemma": "βαπτίζω",
+          "translit": null
+        },
+        {
+          "text": "baptized",
+          "strongs": "G907",
+          "lemma": "βαπτίζω",
+          "translit": null
+        },
+        {
+          "text": "by",
+          "strongs": "G5259",
+          "lemma": "ὑπό",
+          "translit": "hypo"
+        },
+        {
+          "text": "You,",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "sou"
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "do",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": "sy"
+        },
+        {
+          "text": "You",
+          "strongs": "G4771",
+          "lemma": "σύ",
+          "translit": null
+        },
+        {
+          "text": "come",
+          "strongs": "G2064",
+          "lemma": "ἔρχομαι",
+          "translit": "erchē"
+        },
+        {
+          "text": "to",
+          "strongs": "G4314",
+          "lemma": "πρός",
+          "translit": "pros"
+        },
+        {
+          "text": "me",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "me"
+        },
+        {
+          "text": "?",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": null
+        }
+      ],
+      "text": "But John tried to prevent Him, saying, 'I have need to be baptized by You, and do You come to me?'"
+    },
+    {
+      "number": 15,
+      "tokens": [
+        {
+          "text": "“Let",
+          "strongs": "G863",
+          "lemma": "ἀφίημι",
+          "translit": "Aphes"
+        },
+        {
+          "text": "it",
+          "strongs": "G863",
+          "lemma": "ἀφίημι",
+          "translit": null
+        },
+        {
+          "text": "be",
+          "strongs": "G863",
+          "lemma": "ἀφίημι",
+          "translit": null
+        },
+        {
+          "text": "so",
+          "strongs": "G863",
+          "lemma": "ἀφίημι",
+          "translit": null
+        },
+        {
+          "text": "now,",
+          "strongs": "G737",
+          "lemma": "ἄρτι",
+          "translit": "arti"
+        },
+        {
+          "text": "Jesus",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": "Iēsous"
+        },
+        {
+          "text": "replied",
+          "strongs": "G611",
+          "lemma": "ἀποκρίνομαι",
+          "translit": "Apokritheis"
+        },
+        {
+          "text": "“It",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "is",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": null
+        },
+        {
+          "text": "fitting",
+          "strongs": "G4241",
+          "lemma": "πρέπω",
+          "translit": "prepon"
+        },
+        {
+          "text": "for",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "hēmin"
+        },
+        {
+          "text": "us",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G4137",
+          "lemma": "πληρόω",
+          "translit": "plērōsai"
+        },
+        {
+          "text": "fulfill",
+          "strongs": "G4137",
+          "lemma": "πληρόω",
+          "translit": null
+        },
+        {
+          "text": "all",
+          "strongs": "G3956",
+          "lemma": "πᾶς",
+          "translit": "pasan"
+        },
+        {
+          "text": "righteousness",
+          "strongs": "G1343",
+          "lemma": "δικαιοσύνη",
+          "translit": "dikaiosynēn"
+        },
+        {
+          "text": "in",
+          "strongs": "G3779",
+          "lemma": "οὕτω",
+          "translit": "houtōs"
+        },
+        {
+          "text": "this",
+          "strongs": "G3779",
+          "lemma": "οὕτω",
+          "translit": null
+        },
+        {
+          "text": "way.",
+          "strongs": "G3779",
+          "lemma": "οὕτω",
+          "translit": null
+        },
+        {
+          "text": "Then",
+          "strongs": "G5119",
+          "lemma": "τότε",
+          "translit": "tote"
+        },
+        {
+          "text": "John",
+          "strongs": "G863",
+          "lemma": "ἀφίημι",
+          "translit": "aphiēsin"
+        },
+        {
+          "text": "permitted",
+          "strongs": "G863",
+          "lemma": "ἀφίημι",
+          "translit": null
+        },
+        {
+          "text": "Him.",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "auton"
+        }
+      ],
+      "text": "But Jesus answering said to him, 'Permit [it] at this time; for in this way it is fitting for us to fulfill all righteousness.' Then he permitted Him."
+    },
+    {
+      "number": 16,
+      "tokens": [
+        {
+          "text": "As",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": "de"
+        },
+        {
+          "text": "soon",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": null
+        },
+        {
+          "text": "as",
+          "strongs": "G1161",
+          "lemma": "δέ",
+          "translit": null
+        },
+        {
+          "text": "Jesus",
+          "strongs": "G907",
+          "lemma": "βαπτίζω",
+          "translit": "Baptistheis"
+        },
+        {
+          "text": "was",
+          "strongs": "G907",
+          "lemma": "βαπτίζω",
+          "translit": null
+        },
+        {
+          "text": "baptized,",
+          "strongs": "G907",
+          "lemma": "βαπτίζω",
+          "translit": null
+        },
+        {
+          "text": "He",
+          "strongs": "G2424",
+          "lemma": "Ἰησοῦς",
+          "translit": "Iēsous"
+        },
+        {
+          "text": "went",
+          "strongs": "G305",
+          "lemma": "ἀναβαίνω",
+          "translit": "anebē"
+        },
+        {
+          "text": "up",
+          "strongs": "G305",
+          "lemma": "ἀναβαίνω",
+          "translit": null
+        },
+        {
+          "text": "out",
+          "strongs": "G575",
+          "lemma": "ἀπό",
+          "translit": "apo"
+        },
+        {
+          "text": "of",
+          "strongs": "G575",
+          "lemma": "ἀπό",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tou"
+        },
+        {
+          "text": "water.",
+          "strongs": "G5204",
+          "lemma": "ὕδωρ",
+          "translit": "hydatos"
+        },
+        {
+          "text": "Suddenly",
+          "strongs": "G2400",
+          "lemma": "ἰδού",
+          "translit": "idou"
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "hoi"
+        },
+        {
+          "text": "heavens",
+          "strongs": "G3772",
+          "lemma": "οὐρανός",
+          "translit": "ouranoi"
+        },
+        {
+          "text": "were",
+          "strongs": "G455",
+          "lemma": "ἀνοίγω",
+          "translit": "ēneōchthēsan"
+        },
+        {
+          "text": "opened,",
+          "strongs": "G455",
+          "lemma": "ἀνοίγω",
+          "translit": null
+        },
+        {
+          "text": "to",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "autō"
+        },
+        {
+          "text": "him,",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": null
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "he",
+          "strongs": "G3708",
+          "lemma": "ὁράω",
+          "translit": "eiden"
+        },
+        {
+          "text": "saw",
+          "strongs": "G3708",
+          "lemma": "ὁράω",
+          "translit": null
+        },
+        {
+          "text": "the",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "to"
+        },
+        {
+          "text": "Spirit",
+          "strongs": "G4151",
+          "lemma": "πνεῦμα",
+          "translit": "Pneuma"
+        },
+        {
+          "text": "of",
+          "strongs": "G3588",
+          "lemma": "ὁ",
+          "translit": "tou"
+        },
+        {
+          "text": "God",
+          "strongs": "G2316",
+          "lemma": "θεός",
+          "translit": "Theou"
+        },
+        {
+          "text": "descending",
+          "strongs": "G2597",
+          "lemma": "καταβαίνω",
+          "translit": "katabainon"
+        },
+        {
+          "text": "like",
+          "strongs": "G5616",
+          "lemma": "ὡσεί",
+          "translit": "hōsei"
+        },
+        {
+          "text": "a",
+          "strongs": "G4058",
+          "lemma": "περιστερά",
+          "translit": "peristeran"
+        },
+        {
+          "text": "dove",
+          "strongs": "G4058",
+          "lemma": "περιστερά",
+          "translit": null
+        },
+        {
+          "text": "and",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "resting",
+          "strongs": "G2064",
+          "lemma": "ἔρχομαι",
+          "translit": "erchomenon"
+        },
+        {
+          "text": "on",
+          "strongs": "G1909",
+          "lemma": "ἐπί",
+          "translit": "ep’"
+        },
+        {
+          "text": "Him.",
+          "strongs": "G846",
+          "lemma": "αὐτός",
+          "translit": "auton"
+        }
+      ],
+      "text": "After being baptized, Jesus came up immediately from the water; and behold, the heavens were opened, and he saw the Spirit of God descending as a dove [and] lighting on Him,"
+    },
+    {
+      "number": 17,
+      "tokens": [
+        {
+          "text": "And",
+          "strongs": "G2532",
+          "lemma": "καί",
+          "translit": "kai"
+        },
+        {
+          "text": "a",
+          "strongs": "G5456",
+          "lemma": "φωνή",
+          "translit": "phōnē"
+        },
+        {
+          "text": "voice",
+          "strongs": "G5456",
+          "lemma": "φωνή",
+          "translit": null
+        },
+        {
+          "text": "from",
+          "strongs": "G1537",
+          "lemma": "ἐκ",
+          "translit": "ek"
+        },
+        {
+          "text": "heaven",
+          "strongs": "G3772",
+          "lemma": "οὐρανός",
+          "translit": "ouranōn"
+        },
+        {
+          "text": "said,",
+          "strongs": "G3004",
+          "lemma": "λέγω",
+          "translit": "legousa"
+        },
+        {
+          "text": "“This",
+          "strongs": "G3778",
+          "lemma": "οὗτος",
+          "translit": "Houtos"
+        },
+        {
+          "text": "is",
+          "strongs": "G1510",
+          "lemma": "εἰμί",
+          "translit": "estin"
+        },
+        {
+          "text": "My",
+          "strongs": "G1473",
+          "lemma": "ἐγώ",
+          "translit": "mou"
+        },
+        {
+          "text": "beloved",
+          "strongs": "G27",
+          "lemma": "ἀγαπητός",
+          "translit": "agapētos"
+        },
+        {
+          "text": "Son,",
+          "strongs": "G5207",
+          "lemma": "υἱός",
+          "translit": "Huios"
+        },
+        {
+          "text": "in",
+          "strongs": "G1722",
+          "lemma": "ἐν",
+          "translit": "en"
+        },
+        {
+          "text": "whom",
+          "strongs": "G3739",
+          "lemma": "ὅς",
+          "translit": "hō"
+        },
+        {
+          "text": "I",
+          "strongs": "G2106",
+          "lemma": "εὐδοκέω",
+          "translit": "eudokēsa"
+        },
+        {
+          "text": "am",
+          "strongs": "G2106",
+          "lemma": "εὐδοκέω",
+          "translit": null
+        },
+        {
+          "text": "well",
+          "strongs": "G2106",
+          "lemma": "εὐδοκέω",
+          "translit": null
+        },
+        {
+          "text": "pleased",
+          "strongs": "G2106",
+          "lemma": "εὐδοκέω",
+          "translit": null
+        },
+        {
+          "text": "!",
+          "strongs": "G2106",
+          "lemma": "εὐδοκέω",
+          "translit": null
+        }
+      ],
+      "text": "and behold, a voice out of the heavens said, 'This is My beloved Son, in whom I am well-pleased.'"
+    }
+  ]
+}

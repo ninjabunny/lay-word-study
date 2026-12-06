@@ -4,7 +4,7 @@
  * Entries are matched to our kittel-lemmas.json via transliteration.
  *
  * Requires: pdftotext (brew install poppler)
- * Output:   public/data/kittel-defs.json
+ * Output:   lexicon/kittel-defs.json
  *
  * Usage: npm run extract-kittel
  */
@@ -20,9 +20,9 @@ const ROOT = join(__dirname, '..');
 const PDF_PATH = join(ROOT, 'pdfcoffee.com_theological-dictionary-of-the-new-testament-pdf-free.pdf');
 const RAW_DIR  = join(ROOT, 'raw');
 const CACHE    = join(RAW_DIR, 'kittel-full.txt');
-const OUTPUT   = join(ROOT, 'public', 'data', 'kittel-defs.json');
-const LEMMAS   = join(ROOT, 'public', 'data', 'kittel-lemmas.json');
-const BDAG     = join(ROOT, 'public', 'data', 'bdag-defs.json');
+const OUTPUT   = join(ROOT, 'lexicon', 'kittel-defs.json');
+const LEMMAS   = join(ROOT, 'lexicon', 'kittel-lemmas.json');
+const BDAG     = join(ROOT, 'lexicon', 'bdag-defs.json');
 
 mkdirSync(RAW_DIR, { recursive: true });
 

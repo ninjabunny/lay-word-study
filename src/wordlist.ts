@@ -104,11 +104,15 @@ export function renderWordList(
   bsBackdrop.className = 'bs-backdrop';
   const bsPanel = document.createElement('div');
   bsPanel.className = 'bs-panel';
-  const bsHandle = document.createElement('div');
-  bsHandle.className = 'bs-handle';
+  const bsClose = document.createElement('button');
+  bsClose.className = 'bs-close';
+  bsClose.type = 'button';
+  bsClose.textContent = '×';
+  bsClose.setAttribute('aria-label', 'Close definition');
+  bsClose.addEventListener('click', (e) => { e.stopPropagation(); clearSelection(); });
   const bsContent = document.createElement('div');
   bsContent.className = 'bs-content';
-  bsPanel.appendChild(bsHandle);
+  bsPanel.appendChild(bsClose);
   bsPanel.appendChild(bsContent);
   bottomSheet.appendChild(bsBackdrop);
   bottomSheet.appendChild(bsPanel);

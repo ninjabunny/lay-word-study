@@ -1,7 +1,7 @@
 export class Minimap {
   private el: HTMLElement;
 
-  constructor(container: HTMLElement) {
+  constructor(container: HTMLElement, signal?: AbortSignal) {
     this.el = document.createElement('div');
     this.el.className = 'minimap';
     container.appendChild(this.el);
@@ -17,7 +17,7 @@ export class Minimap {
       viewport.style.top    = `${scrollFrac * 100}%`;
       viewport.style.height = `${heightFrac * 100}%`;
     };
-    window.addEventListener('scroll', updateViewport, { passive: true });
+    window.addEventListener('scroll', updateViewport, { passive: true, signal });
     updateViewport();
 
     this.el.addEventListener('click', (e) => {

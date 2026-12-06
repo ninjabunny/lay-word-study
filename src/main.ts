@@ -102,72 +102,69 @@ function buildModeButton(): HTMLButtonElement {
   return btn;
 }
 
-function mountChapterNav(slug: string): void {
-  const idx = CHAPTERS.findIndex(c => c.slug === slug);
+function go(slug: string): void {
+  location.hash = slug;
+}
+
+/** Builds the bottom nav once; returns a function that syncs it to a chapter. */
+function mountChapterNav(): (slug: string) => void {
   const nav = document.createElement('nav');
   nav.className = 'chapter-nav';
-
-  const go = (s: string) => { location.hash = s; };
 
   const prev = document.createElement('button');
   prev.className = 'nav-btn';
   prev.textContent = '‹';
   prev.title = 'Previous chapter';
-  prev.disabled = idx <= 0;
-  prev.addEventListener('click', () => go(CHAPTERS[idx - 1].slug));
-
-  const cur = CHAPTERS[idx];
 
   const bookSelect = document.createElement('select');
   bookSelect.className = 'nav-select nav-book';
   bookSelect.setAttribute('aria-label', 'Book');
-  for (const [b, name] of BOOKS) bookSelect.add(new Option(name, b, false, b === cur.book));
-  bookSelect.addEventListener('change', () => go(`${bookSelect.value}-1`));
+  for (const [b, name] of BOOKS) bookSelect.add(new Option(name, b));
 
   const chapterSelect = document.createElement('select');
   chapterSelect.className = 'nav-select nav-chapter';
   chapterSelect.setAttribute('aria-label', 'Chapter');
-  const count = BOOKS.find(([b]) => b === cur.book)![2];
-  for (let n = 1; n <= count; n++) chapterSelect.add(new Option(String(n), String(n), false, n === cur.n));
-  chapterSelect.addEventListener('change', () => go(`${cur.book}-${chapterSelect.value}`));
 
   const next = document.createElement('button');
   next.className = 'nav-btn';
   next.textContent = '›';
   next.title = 'Next chapter';
-  next.disabled = idx >= CHAPTERS.length - 1;
-  next.addEventListener('click', () => go(CHAPTERS[idx + 1].slug));
+
+  let idx = 0;
+  prev.addEventListener('click', () => { if (idx > 0) go(CHAPTERS[idx - 1].slug); });
+  next.addEventListener('click', () => { if (idx < CHAPTERS.length - 1) go(CHAPTERS[idx + 1].slug); });
+  bookSelect.addEventListener('change', () => go(`${bookSelect.value}-1`));
+  chapterSelect.addEventListener('change', () => go(`${CHAPTERS[idx].book}-${chapterSelect.value}`));
 
   nav.append(prev, bookSelect, chapterSelect, next, buildModeButton());
   document.body.appendChild(nav);
+
+  return (slug: string) => {
+    idx = CHAPTERS.findIndex(c => c.slug === slug);
+    const cur = CHAPTERS[idx];
+    prev.disabled = idx <= 0;
+    next.disabled = idx >= CHAPTERS.length - 1;
+    bookSelect.value = cur.book;
+    const count = BOOKS.find(([b]) => b === cur.book)![2];
+    if (chapterSelect.options.length !== count || chapterSelect.dataset.book !== cur.book) {
+      chapterSelect.replaceChildren(...Array.from({ length: count }, (_, i) => new Option(String(i + 1), String(i + 1))));
+      chapterSelect.dataset.book = cur.book;
+    }
+    chapterSelect.value = String(cur.n);
+  };
 }
 
-// Components register document-level listeners, so a full reload is the
-// simplest clean way to switch chapters.
-window.addEventListener('hashchange', () => location.reload());
-
-async function main(): Promise<void> {
-  mountFontControls();
-  const slug = currentSlug();
-  mountChapterNav(slug);
-  document.title = `${CHAPTERS.find(c => c.slug === slug)!.label} · Word Study`;
-  const app = document.getElementById('app')!;
-
-  try {
-    const [chapterRes, indexRes] = await Promise.all([
-      fetch(`./data/${slug}.json`),
-      fetch('./data/lex-index.json'),
-    ]);
-    if (!chapterRes.ok) throw new Error(`chapter HTTP ${chapterRes.status}`);
-    if (!indexRes.ok) throw new Error(`lex-index HTTP ${indexRes.status}`);
-
-    const chapter = await chapterRes.json() as Chapter;
-    const index = await indexRes.json() as Record<string, LexIndexEntry>;
-
+// The word index is shared by every chapter: fetch it once.
+let lexPromise: Promise<LexiconData> | null = null;
+function loadLexicon(): Promise<LexiconData> {
+  return lexPromise ??= (async () => {
+    const res = await fetch('./data/lex-index.json');
+    if (!res.ok) throw new Error(`lex-index HTTP ${res.status}`);
+    const index = await res.json() as Record<string, LexIndexEntry>;
     const shardCache = new Map<string, Promise<Record<string, FullEntry>>>();
-    const lex: LexiconData = {
+    return {
       index,
-      full: (lemma) => {
+      full: (lemma: string) => {
         const name = shardOf(lemma);
         let p = shardCache.get(name);
         if (!p) {
@@ -181,6 +178,34 @@ async function main(): Promise<void> {
         return p.then(s => s[lemma] ?? {});
       },
     };
+  })().catch(err => { lexPromise = null; throw err; });
+}
+
+let current: AbortController | null = null;
+
+/** Swap the page to a chapter without reloading. Old content stays until the new one is ready. */
+async function showChapter(slug: string, syncNav: (slug: string) => void): Promise<void> {
+  current?.abort();
+  const ctl = new AbortController();
+  current = ctl;
+  const { signal } = ctl;
+
+  syncNav(slug);
+  document.title = `${CHAPTERS.find(c => c.slug === slug)!.label} · Word Study`;
+  const app = document.getElementById('app')!;
+
+  try {
+    const [chapter, lex] = await Promise.all([
+      fetch(`./data/${slug}.json`, { signal }).then(r => {
+        if (!r.ok) throw new Error(`chapter HTTP ${r.status}`);
+        return r.json() as Promise<Chapter>;
+      }),
+      loadLexicon(),
+    ]);
+    if (signal.aborted) return; // a newer navigation won
+
+    app.replaceChildren();
+    window.scrollTo(0, 0);
 
     const wordListEl = document.createElement('div');
     wordListEl.className = 'word-list-panel';
@@ -216,9 +241,9 @@ async function main(): Promise<void> {
     app.appendChild(chapterBody);
     app.appendChild(minimapEl);
 
-    const minimap = new Minimap(minimapEl);
+    const minimap = new Minimap(minimapEl, signal);
 
-    const selectByLemma = renderWordList(chapter, wordListEl, lex, minimap);
+    const selectByLemma = renderWordList(chapter, wordListEl, lex, minimap, signal);
     const colors = buildColorMap(chapter, lex);
     const varied = findVariedLemmas(chapter, lex);
     renderChapter(chapter, chapterBody, lex, selectByLemma, colors, varied);
@@ -228,8 +253,16 @@ async function main(): Promise<void> {
       if (varied.has(li.dataset.wlLemma!)) li.dataset.varied = '';
     });
   } catch (err) {
+    if (signal.aborted) return;
     app.innerHTML = `<p class="error">Could not load data: ${err instanceof Error ? err.message : String(err)}</p>`;
   }
+}
+
+function main(): void {
+  mountFontControls();
+  const syncNav = mountChapterNav();
+  window.addEventListener('hashchange', () => showChapter(currentSlug(), syncNav));
+  showChapter(currentSlug(), syncNav);
 }
 
 main();

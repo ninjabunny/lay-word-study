@@ -49,6 +49,7 @@ export function renderWordList(
   container: HTMLElement,
   lex: LexiconData,
   minimap: Minimap,
+  signal?: AbortSignal,
 ): (lemma: string) => void {
   const counts     = new Map<string, number>();
   const hasContent = new Map<string, boolean>();
@@ -112,6 +113,7 @@ export function renderWordList(
   bottomSheet.appendChild(bsBackdrop);
   bottomSheet.appendChild(bsPanel);
   document.body.appendChild(bottomSheet);
+  signal?.addEventListener('abort', () => bottomSheet.remove());
 
   bsBackdrop.addEventListener('click', () => clearSelection());
 
@@ -236,7 +238,7 @@ export function renderWordList(
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') clearSelection();
-  });
+  }, { signal });
 
   const liByLemma = new Map<string, HTMLElement>();
 
